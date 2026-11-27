@@ -254,3 +254,15 @@ None of these changes a hypothesis, a decision rule, a model or the Johor lock (
   e08b223), scored and reported in full; the rule is not changed.
 - **v3** was registered and pushed in e08b223 and has been live on the server since 2026-11-20, before the Malacca
   visit; the v3_1280, S3 and R2 hashes are in the same commit.
+
+## D15 — Malacca fell through; a farm near Labis (Johor) is site 4 and the last new farm (recorded 2026-11-27, the day of the visit, before any of its photographs were renamed, corrected, locked or scored)
+
+- The Malacca visit could not take place: the grower was abroad. The same day (2026-11-27) a farm near Labis (Segamat
+  district, Johor), not in any training data, was visited instead.
+- **Site 4 is Labis** with v3, which had been registered and pushed (e08b223) and live on the server since 2026-11-20,
+  so the Labis photographs were pre-labelled by v3 as D13 required for site 4. Every role D13 gave Malacca now goes to
+  Labis: H1's third paired difference is v3 − v2 at Labis; H2 compares Labis with Pahang; H3 step 3 (S3 vs the v2 recipe)
+  and the v3_1280 shadow are scored at Labis. Labis is the last new-farm site; the field records D14 promised from
+  "Malacca on" (QC hours, hours on site, travel, weather, recent spraying) apply to Labis.
+- Labis is in the same state as site 3 (Tangkak, Johor) but is a different farm in a different district. Nothing else
+  in the protocol changes.

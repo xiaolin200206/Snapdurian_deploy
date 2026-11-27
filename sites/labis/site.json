@@ -1,0 +1,16 @@
+{
+  "site": "labis",
+  "state": "Johor",
+  "order": 4,
+  "prefix": "lb1",
+  "deployed_version": "v3",
+  "previous_version": "v2",
+  "versions_to_score": [
+    "v0",
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "scratch_seed": 0,
+  "deviation": "D15 (sequential/deviations.md): Malacca fell through; a farm near Labis (Segamat, Johor) is site 4 with v3 and the last new farm; recorded on the day of the visit, before any processing"
+}
