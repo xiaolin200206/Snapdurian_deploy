@@ -1471,6 +1471,28 @@ def cmd_summary(a):
     if steps:
         verdict = ("supported" if wins >= 2 else "not supported") if steps == 3 or wins >= 2 or steps - wins >= 2 else "undecided so far"
         L.append(f"- **H3 {verdict}**: S wins at {wins} of {steps} steps (needs >= 2 of 3)")
+    L += ["", "## D6 (exploratory: 640 vs 1280 shadow models; decision rule in sequential/deviations.md)"]
+    d6, d6b = [], []
+    for s in order:
+        sc = S[s].get("scores", {})
+        for p in sc.get("pairs", []):
+            if p["a"].endswith("_1280") and p["b"] == p["a"][:-5]:
+                d6.append(p["diff"])
+                L.append(f"- {s}: {p['a']} - {p['b']} = {p['diff']:+.4f} (95% CI {p['diff_ci95'][0]:+.4f} to {p['diff_ci95'][1]:+.4f})")
+                bj = RESULTS / s / "bootstrap.json"
+                if bj.exists():
+                    b = json.loads(bj.read_text(encoding="utf-8"))["mAP50_core"]
+                    if p["a"] in b and p["b"] in b:
+                        d6b.append(np.array(b[p["a"]]) - np.array(b[p["b"]]))
+    if d6:
+        L.append(f"- mean of {len(d6)} paired differences: {np.mean(d6):+.4f}")
+        ci = None
+        if len(d6b) == len(d6):
+            m = np.mean(np.stack(d6b), 0); ci = (np.nanpercentile(m, 2.5), np.nanpercentile(m, 97.5))
+            L.append(f"- bootstrap 95% CI of the mean (sites resampled independently): {ci[0]:+.4f} to {ci[1]:+.4f}")
+        ok = np.mean(d6) > 0 and ci is not None and ci[0] > 0
+        L.append(f"- **accuracy condition {'met' if ok else 'not met'}** (needs mean > 0 with the CI excluding 0); "
+                 + ("1280 still needs the server-speed condition (<= 3x the 640 time)" if ok else "640 stays for the product"))
     L += ["", "## H4", "- dropped before any H4 data were collected or locked (D4, sequential/deviations.md)"]
     RESULTS.mkdir(exist_ok=True)
     (RESULTS / "summary.md").write_text("\n".join(L) + "\n", encoding="utf-8")

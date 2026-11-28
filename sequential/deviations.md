@@ -266,3 +266,26 @@ None of these changes a hypothesis, a decision rule, a model or the Johor lock (
   "Malacca on" (QC hours, hours on site, travel, weather, recent spraying) apply to Labis.
 - Labis is in the same state as site 3 (Tangkak, Johor) but is a different farm in a different district. Nothing else
   in the protocol changes.
+
+## D16 — End of data collection: records not kept as planned, and the D6 decision (recorded 2026-11-28, after Labis was locked and scored)
+
+None of these changes a hypothesis, a decision rule, a lock or a score.
+
+- **Labis was the last site.** It was locked on 2026-11-28 before any scoring (lock SHA-256 `b64d093a…`, e-mailed the
+  same day); 169 photographs, 10 trees, 88 photographs on the 5 even-numbered test trees, all five core classes with
+  ≥ 10 test boxes. There is no revisit within this study, so v5 is not trained. v4 was trained on all trees of the four
+  sites plus merged_v5 (2378 images) for the app only and is not scored (D13); its hash and that of v4_1280 are in
+  `versions_log.md` and `shadow_models.md`. v4_1280 was resumed from epoch 41 after a Colab GPU change.
+- **D2 (two-phone comparison) was not carried out at any site.** There are no D2 results.
+- **Field records promised in D14/D15 were not kept at Labis.** QC hours, hours on site, travel time and recent spraying
+  were not recorded; only the start and end time of every tree (13:14–14:12, `sites/labis/trees.csv`) and hot, dry weather
+  were noted. QC time is therefore known only for Pahang (15 h); H2 rests on box changes per image (`dl.py qc`), as
+  pre-registered.
+- **Two Labis photographs entered as Null.** One of them was deleted in Roboflow during QC as too blurry and so came in
+  as an image without boxes (`--missing-as-empty`); D5 says images are not removed for blur. It is kept as locked.
+- **Pre-label anchoring (D14) applies to Labis as well.** Labis was corrected from v3 pre-labels with 5.54 box changes
+  per image (Johor 5.63; Pahang 11.69; Penang 13.18). The H2 result (Labis < Pahang) is reported with this caveat. Unlike
+  Johor, v3's lead at Labis is not concentrated on the larger-lesion half (0.499 vs 0.482 for the next model there).
+- **D6 decision.** Pooled over the four sites the mean paired difference 1280 − 640 is −0.0058 (per-site values in
+  `shadow_models.md`), so the accuracy condition is not met and the product keeps 640. The server-speed condition is
+  therefore not needed for the decision; if measured, it is reported as a note only.

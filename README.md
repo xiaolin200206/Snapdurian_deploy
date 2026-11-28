@@ -10,8 +10,11 @@ human correction effort changes as the model improves.
 
 **The protocol is fixed in [`sequential/prelock_note.md`](sequential/prelock_note.md)** (with
 [`sequential/seq_prelock.json`](sequential/seq_prelock.json)), committed before the first site was visited.
-Every later change of plan is in [`sequential/deviations.md`](sequential/deviations.md) (D1–D15 so far), recorded
+Every later change of plan is in [`sequential/deviations.md`](sequential/deviations.md) (D1–D16), recorded
 before the data it affects exist. If this README disagrees with the prelock plus deviations, those win.
+
+**Status (2026-11-28): data collection is complete** — four sites, all locked and scored; results in
+[`results/summary.md`](results/summary.md). H1, H2 and H3 are supported; the 640-vs-1280 comparison keeps 640 (D6, D16).
 
 ## Hypotheses (summary; exact criteria in the prelock and deviations)
 
@@ -61,8 +64,10 @@ python dl.py register --version v0 --onnx freeze/v0/durian_11cls_640_v5.onnx   #
 ```
 
 Then follow `sites/<site>/steps.md` for each site, in order. Scoring runs on CPU (ONNX Runtime). Training runs
-in Colab with Ultralytics 8.4.182 (`notebooks/train_version_colab.ipynb`). The evaluator is checked once against
-Ultralytics validation of v0 (`notebooks/check_evaluator_colab.ipynb`, result in `results/evaluator_check.json`).
+in Colab with Ultralytics 8.4.182 (`notebooks/train_version_colab.ipynb`). The evaluator was checked against
+Ultralytics validation of v0 (`notebooks/check_evaluator_colab.ipynb`); the checks and the diagnosis are in
+`results/evaluator_check_v1_failed.json`, `results/evaluator_check_v2_failed.json` and `results/evaluator_diagnosis.json`
+(D10–D12: implementation verified; the remaining difference is the pre-registered server pre-processing).
 
 ## Data and model availability
 
