@@ -1,0 +1,25 @@
+site labis  merge-qc 2026-11-28T14:43:06+08:00
+export: labis.v1i.yolov8.zip
+images: 169 renamed, 169 with QC labels
+images with no box (Null): 2
+labels in the export that match no renamed image (ignored): 1, e.g. ['README.roboflow']
+class names in the export (boxes): algal_missing=152, algal_spot=1979, leaf_hopper_damage_missing=1, leaf_rot=411, leaf_rot_missing=126, leaf_rot_modify=6, leaf_spot_blight=60, leafhopper_damage=47, leafhopper_damage_missing=15, leafhopper_damage_modify=22, phomopsis=484, phomopsis_missing=313, phomopsis_modify=3, psyllid=10, psyllid_damage=180, psyllid_damage_missing=66, psyllid_damage_modify=1, psyllid_missing=19, scale_insect=4, web_blight=1, weevil_damage=7, weevil_damage_missing=1
+
+per class (product names; leaf_rot + phomopsis counted as leaf_spot_blight; pre-labels by v3):
+  class                 final     v3  v3 kept  v3 found  _missing  _modify
+  algal_spot             2131   1994      99%       92%       152        0
+  leaf_spot_blight       1403   1010      94%       67%       439        9
+  leafhopper_damage        85     58      81%       55%        16       22
+  pink_disease              0      2       0%         -         0        0
+  psyllid                  29     23      43%       34%        19        0
+  psyllid_damage          247    269      65%       70%        66        1
+  scale_insect              4      6      67%      100%         0        0
+  web_blight                1      5      20%      100%         0        0
+  weevil_damage             8     16      44%       88%         1        0
+  final = boxes after QC; v3 = v3 pre-labels (conf >= 0.25); v3 kept = share of v3 boxes you kept (same class, IoU >= 0.5); v3 found = share of your final boxes v3 had found
+all boxes vs v3 pre-labels: unchanged 3158, relabelled 38, added 712, removed 187  (per image: 5.54 changes)
+
+CEA side (odd trees):
+  boxes not split into Phomopsis / leaf_rot (leaf_spot_blight or web_blight): 9 on odd trees (61 on all trees); dropped from the CEA copy: 9 odd-tree, 52 even-tree boxes
+  numbers for the CEA 3_lock.sh: N_PHOTOS=169 (all photos in the PWA export), N_ANNOTATED=81 (odd-tree photos), N_ADDED=259, N_REMOVED=68, N_RELABELLED=11
+written: C:\Users\Lim Ding Shan\Desktop\conference_preparation\data\sites\labis\final (11 product classes, for dl.py split) and C:\Users\Lim Ding Shan\Desktop\conference_preparation\data\sites\labis\cea_export (split names, for the CEA prepare step)

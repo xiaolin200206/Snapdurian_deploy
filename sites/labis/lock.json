@@ -1,0 +1,33 @@
+{
+  "stage": "lock",
+  "site": "labis",
+  "order": 4,
+  "created": "2026-11-28T14:43:48+08:00",
+  "prelock_sha256": "eb622a3b6f787961c596f0b221908636cea3c026b0fe9cf53eaf561d690f5364",
+  "deployed_version": "v3",
+  "deployed_sha256": "9798636121b6c4a95a77ed90dfbe8b7da06d8b88f8a28d7756639a2730fbb566",
+  "versions_log_sha256": "4bbf39bb259cf9553e4c70f4dd2f7ff2191193c94ea7d5a9f5908a8c44f9de35",
+  "test_set": {
+    "fingerprint": "1ccee82a8a43e928ffc2df3a8437e7f6ab277945765c399f04557b2ca97e7699",
+    "n_files": 176,
+    "n_images": 88
+  },
+  "all_images": {
+    "fingerprint": "6485f7958c6bd9f1aa224156a8577e09ad0f157b9f20a4cc560142b4407ae9d3",
+    "n": 169
+  },
+  "final_labels_all": {
+    "fingerprint": "a9b994e791c8dee6ef3f3071124964aeb927e88e2c8245815192b5545b46c4d5",
+    "n": 169
+  },
+  "prelabels_all": {
+    "fingerprint": "b27b5d8c7568442fe0560cb13624b9bc42a16398a5545cca00fc8f9c1bfa147e",
+    "n": 169
+  },
+  "scratch_lock_sha256": null,
+  "split_report": "site labis  split 2026-11-28T14:43:12+08:00\nimages: all trees 169, even-tree test set 88 (5 trees: [2, 4, 6, 8, 10])\nboxes, even-tree test set: algal_spot=1303, leaf_spot_blight=801, leafhopper_damage=53, psyllid=19, psyllid_damage=172, web_blight=1, weevil_damage=3\nboxes, all trees (training data for the next version): algal_spot=2131, leaf_spot_blight=1403, leafhopper_damage=85, psyllid=29, psyllid_damage=247, scale_insect=4, web_blight=1, weevil_damage=8\ncore classes with >= 10 boxes on the test set (scale_insect merged into psyllid): ['algal_spot', 'leaf_spot_blight', 'leafhopper_damage', 'psyllid', 'psyllid_damage']\ncore classes excluded at this site: []\n",
+  "qc_hours": null,
+  "visit_date": "2026-11-27",
+  "district": "Segamat",
+  "note": ""
+}

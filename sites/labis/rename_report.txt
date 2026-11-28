@@ -1,0 +1,8 @@
+site labis  renamed 2026-11-27T21:44:22+08:00
+export: _export_unzipped  photos in export: 169
+assigned to trees: 169  (odd/CEA 81, even/this study 88)  unassigned: 0
+per tree: t1=21, t2=17, t3=20, t4=16, t5=9, t6=15, t7=19, t8=17, t9=12, t10=23
+pre-labelling model(s) in export: {'durian_11cls_640_v3_20261120_97986361': 169}
+expected deployed model: durian_11cls_640_v3_20261120_97986361
+tree boundaries (cut in the longest pause between photos near each noted change): t1|t2 at 13:22:37 (pause 71 s); t2|t3 at 13:28:14 (pause 72 s); t3|t4 at 13:39:18 (pause 65 s); t4|t5 at 13:44:48 (pause 57 s); t5|t6 at 13:47:58 (pause 48 s); t6|t7 at 13:51:51 (pause 50 s); t7|t8 at 13:58:06 (pause 79 s); t8|t9 at 14:03:13 (pause 90 s); t9|t10 at 14:07:14 (pause 43 s)
+check sheet (first two and last two photos of every tree): tree_check.jpg

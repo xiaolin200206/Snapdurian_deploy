@@ -1,0 +1,6 @@
+site labis  split 2026-11-28T14:43:12+08:00
+images: all trees 169, even-tree test set 88 (5 trees: [2, 4, 6, 8, 10])
+boxes, even-tree test set: algal_spot=1303, leaf_spot_blight=801, leafhopper_damage=53, psyllid=19, psyllid_damage=172, web_blight=1, weevil_damage=3
+boxes, all trees (training data for the next version): algal_spot=2131, leaf_spot_blight=1403, leafhopper_damage=85, psyllid=29, psyllid_damage=247, scale_insect=4, web_blight=1, weevil_damage=8
+core classes with >= 10 boxes on the test set (scale_insect merged into psyllid): ['algal_spot', 'leaf_spot_blight', 'leafhopper_damage', 'psyllid', 'psyllid_damage']
+core classes excluded at this site: []
