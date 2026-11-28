@@ -1,0 +1,21 @@
+{
+  "site": "labis",
+  "created": "2026-11-28T22:17:39+08:00",
+  "n_images": 169,
+  "all_classes": {
+    "unchanged": 3158,
+    "relabelled": 38,
+    "added": 712,
+    "removed": 187
+  },
+  "rate_per_image": 5.544378698224852,
+  "core_classes": {
+    "unchanged": 3150,
+    "relabelled": 35,
+    "added": 714,
+    "removed": 175
+  },
+  "rate_per_image_core": 5.4674556213017755,
+  "qc_hours": null,
+  "prelabel_threshold": "as exported by the PWA (conf >= 0.25)"
+}

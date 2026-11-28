@@ -1,0 +1,54 @@
+{
+  "site": "labis",
+  "created": "2026-11-28T22:17:39+08:00",
+  "photos": 169,
+  "even_only": false,
+  "photos_with_disease": 167,
+  "app_reported_something": 167,
+  "app_named_a_present_disease": 165,
+  "app_named_all": 132,
+  "photos_without_disease": 2,
+  "false_alarm_on_healthy": 2,
+  "per_class": {
+    "algal_spot": {
+      "photos_with_it": 94,
+      "app_said_it": 91,
+      "false_alarms": 4
+    },
+    "leaf_spot_blight": {
+      "photos_with_it": 152,
+      "app_said_it": 144,
+      "false_alarms": 3
+    },
+    "leafhopper_damage": {
+      "photos_with_it": 47,
+      "app_said_it": 31,
+      "false_alarms": 3
+    },
+    "pink_disease": {
+      "photos_with_it": 0,
+      "app_said_it": 0,
+      "false_alarms": 2
+    },
+    "psyllid": {
+      "photos_with_it": 17,
+      "app_said_it": 10,
+      "false_alarms": 10
+    },
+    "psyllid_damage": {
+      "photos_with_it": 51,
+      "app_said_it": 46,
+      "false_alarms": 21
+    },
+    "web_blight": {
+      "photos_with_it": 1,
+      "app_said_it": 1,
+      "false_alarms": 4
+    },
+    "weevil_damage": {
+      "photos_with_it": 7,
+      "app_said_it": 7,
+      "false_alarms": 9
+    }
+  }
+}

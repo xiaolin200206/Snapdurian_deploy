@@ -1,0 +1,481 @@
+{
+  "site": "labis",
+  "created": "2026-11-28T22:09:54+08:00",
+  "lock_sha256": "b64d093ae8b2aabc5533c40bf2bd61a9ca61c3d468b0899e54c7bca76c9f7ca3",
+  "evaluation": {
+    "inference": {
+      "format": "onnx",
+      "imgsz": 640,
+      "conf": 0.001,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "preprocessing": "identical to the deployed server: EXIF transpose, letterbox 640, grey 114 padding, PIL bilinear",
+      "postprocessing": "Ultralytics validation style: multi-label candidates (class score > conf), top 30000, class-aware NMS, max 300"
+    },
+    "class_merge_before_scoring": {
+      "scale_insect": "psyllid"
+    },
+    "ap": "AP50 per class as Ultralytics 8.4 ap_per_class (101-point, IoU 0.5)",
+    "primary_metric": {
+      "name": "mAP50-core",
+      "core_classes": [
+        "algal_spot",
+        "leaf_spot_blight",
+        "leafhopper_damage",
+        "psyllid",
+        "psyllid_damage"
+      ],
+      "min_gt_boxes_per_class_per_site": 10,
+      "same_class_set_for_all_versions_at_a_site": true
+    },
+    "secondary_metric": "mAP50 over all classes with >= 1 GT box (reported, no prediction)",
+    "bootstrap": {
+      "unit": "tree",
+      "within": "site",
+      "replicates": 2000,
+      "seed": 0,
+      "missing_class_in_replicate": "left out of that replicate's mean",
+      "pooled_H1": "sites resampled independently"
+    },
+    "implementation": "dl.py score; checked against Ultralytics 8.4 val of v0 on merged_v5 val before any site is scored (tolerance 0.01 all-class mAP50)"
+  },
+  "evaluator_version": 2,
+  "models": {
+    "v0": {
+      "kind": "registered",
+      "sha256": "420b4c520f98f301b2fbbef7c471372e4091ccdd28692d7f9afbf6dda3d51dce",
+      "imgsz": 640,
+      "mAP50_core": 0.24854074407356955,
+      "mAP50_all": 0.18083267433826397,
+      "AP50": {
+        "algal_spot": 0.579692578193555,
+        "leaf_spot_blight": 0.1872791128981785,
+        "leafhopper_damage": 0.40069205796212176,
+        "psyllid": 0.028411930187589935,
+        "psyllid_damage": 0.0466280411264024,
+        "web_blight": 0.0,
+        "weevil_damage": 0.023124999999999996
+      },
+      "mAP50_core_ci95": [
+        0.19808358980988058,
+        0.28267249611971257
+      ]
+    },
+    "v1": {
+      "kind": "registered",
+      "sha256": "50a84f911ed337bf0f6fb45c967ff681354b6f214c6d928105fb4859e3c2187a",
+      "imgsz": 640,
+      "mAP50_core": 0.3966753082896817,
+      "mAP50_all": 0.32913143138703976,
+      "AP50": {
+        "algal_spot": 0.727398295989522,
+        "leaf_spot_blight": 0.5027661622920043,
+        "leafhopper_damage": 0.4644456087031763,
+        "psyllid": 0.07900010547208366,
+        "psyllid_damage": 0.20976636899162227,
+        "web_blight": 0.0,
+        "weevil_damage": 0.3205434782608696
+      },
+      "mAP50_core_ci95": [
+        0.31499198179755206,
+        0.44711872022799615
+      ]
+    },
+    "v2": {
+      "kind": "registered",
+      "sha256": "0802aeb09d246344571e813b99dad1b06289911009778da0bcd4d6691ebcdc10",
+      "imgsz": 640,
+      "mAP50_core": 0.4506037948221537,
+      "mAP50_all": 0.3468245316233594,
+      "AP50": {
+        "algal_spot": 0.7507532770985442,
+        "leaf_spot_blight": 0.524689959234201,
+        "leafhopper_damage": 0.42717609224720543,
+        "psyllid": 0.24031168775013587,
+        "psyllid_damage": 0.31008795778068204,
+        "web_blight": 0.0,
+        "weevil_damage": 0.17475274725274728
+      },
+      "mAP50_core_ci95": [
+        0.3854113292729956,
+        0.4873879011482389
+      ]
+    },
+    "v3": {
+      "kind": "registered",
+      "sha256": "9798636121b6c4a95a77ed90dfbe8b7da06d8b88f8a28d7756639a2730fbb566",
+      "imgsz": 640,
+      "mAP50_core": 0.52841223714018,
+      "mAP50_all": 0.4287147847704583,
+      "AP50": {
+        "algal_spot": 0.8297140517417606,
+        "leaf_spot_blight": 0.5848821914914459,
+        "leafhopper_damage": 0.5996690965653964,
+        "psyllid": 0.27782776369971496,
+        "psyllid_damage": 0.349968082202583,
+        "web_blight": 0.0,
+        "weevil_damage": 0.3589423076923079
+      },
+      "mAP50_core_ci95": [
+        0.4355105034113248,
+        0.5889128473341324
+      ]
+    },
+    "v3_1280": {
+      "kind": "extra",
+      "sha256": "aeee95ba1e745fe36ca22e0d0d2f7a6ca2feb558aaf7da1801082accb92b02b4",
+      "imgsz": 1280,
+      "mAP50_core": 0.49534486904514685,
+      "mAP50_all": 0.36676878401183954,
+      "AP50": {
+        "algal_spot": 0.7831865848830356,
+        "leaf_spot_blight": 0.6447678530094022,
+        "leafhopper_damage": 0.5077045047206281,
+        "psyllid": 0.18154052491618403,
+        "psyllid_damage": 0.35952487769648456,
+        "web_blight": 0.03979999999999998,
+        "weevil_damage": 0.050857142857142865
+      },
+      "mAP50_core_ci95": [
+        0.4218128501988862,
+        0.5451255946855351
+      ]
+    },
+    "S3_s0": {
+      "kind": "extra",
+      "sha256": "842f2b109542e8c147d8bfdfb73d4544430040dbca48ee3bbe1b880a1c3851f6",
+      "imgsz": 640,
+      "mAP50_core": 0.4531430000867166,
+      "mAP50_all": 0.35822653553327183,
+      "AP50": {
+        "algal_spot": 0.7472961480629945,
+        "leaf_spot_blight": 0.5336715092323663,
+        "leafhopper_damage": 0.5756957074699742,
+        "psyllid": 0.15070968576803254,
+        "psyllid_damage": 0.25834194990021575,
+        "web_blight": 0.0,
+        "weevil_damage": 0.2418707482993198
+      },
+      "mAP50_core_ci95": [
+        0.37536200425651234,
+        0.5128447109875429
+      ]
+    },
+    "S3_s1": {
+      "kind": "extra",
+      "sha256": "519fd7e8b0435dafbc9cdfe93976232343d69582fe90ca0c5e493dc646a71322",
+      "imgsz": 640,
+      "mAP50_core": 0.45357630172503977,
+      "mAP50_all": 0.34223307266074265,
+      "AP50": {
+        "algal_spot": 0.7396205209021666,
+        "leaf_spot_blight": 0.5512656600636339,
+        "leafhopper_damage": 0.537721819010896,
+        "psyllid": 0.1705641136718073,
+        "psyllid_damage": 0.2687093949766953,
+        "web_blight": 0.0,
+        "weevil_damage": 0.12774999999999997
+      },
+      "mAP50_core_ci95": [
+        0.40129448333101714,
+        0.5189459978919534
+      ]
+    },
+    "S3_s2": {
+      "kind": "extra",
+      "sha256": "d02502f3f8f324173cef7cd34d9a0ce01aa58c4a8e1f16ed1a71c4c500d4d9e4",
+      "imgsz": 640,
+      "mAP50_core": 0.4670953591511194,
+      "mAP50_all": 0.36867355585624173,
+      "AP50": {
+        "algal_spot": 0.7307718408240331,
+        "leaf_spot_blight": 0.528340371075871,
+        "leafhopper_damage": 0.545893558080621,
+        "psyllid": 0.28890830105659254,
+        "psyllid_damage": 0.24156272471847914,
+        "web_blight": 0.0,
+        "weevil_damage": 0.24523809523809534
+      },
+      "mAP50_core_ci95": [
+        0.38867689401133826,
+        0.5375651195354819
+      ]
+    },
+    "R2_s1": {
+      "kind": "extra",
+      "sha256": "85604f42715d5a0eac4f320183aa58375c87c5faa456b6e48a401b02a8808dca",
+      "imgsz": 640,
+      "mAP50_core": 0.43032477256733126,
+      "mAP50_all": 0.33222288546291184,
+      "AP50": {
+        "algal_spot": 0.7446313429448751,
+        "leaf_spot_blight": 0.5138405112542654,
+        "leafhopper_damage": 0.4196551939294925,
+        "psyllid": 0.2045316277545029,
+        "psyllid_damage": 0.2689651869535203,
+        "web_blight": 0.0,
+        "weevil_damage": 0.1739363354037267
+      },
+      "mAP50_core_ci95": [
+        0.3704612050412618,
+        0.48309472213533544
+      ]
+    },
+    "R2_s2": {
+      "kind": "extra",
+      "sha256": "d54733f5130d65525ce40097c09c3699ca80a6b3d14441a0ed9ae074a3c44e2d",
+      "imgsz": 640,
+      "mAP50_core": 0.4092711531489819,
+      "mAP50_all": 0.33110277172979224,
+      "AP50": {
+        "algal_spot": 0.7349789760930001,
+        "leaf_spot_blight": 0.5219719047285962,
+        "leafhopper_damage": 0.4251927483471567,
+        "psyllid": 0.05388602392116289,
+        "psyllid_damage": 0.31032611265499355,
+        "web_blight": 0.0,
+        "weevil_damage": 0.2713636363636364
+      },
+      "mAP50_core_ci95": [
+        0.35453073370487787,
+        0.450959423009904
+      ]
+    }
+  },
+  "core_classes_used": [
+    "algal_spot",
+    "leaf_spot_blight",
+    "leafhopper_damage",
+    "psyllid",
+    "psyllid_damage"
+  ],
+  "gt_boxes_merged": {
+    "algal_spot": 1303,
+    "leaf_spot_blight": 801,
+    "leafhopper_damage": 53,
+    "psyllid": 19,
+    "psyllid_damage": 172,
+    "web_blight": 1,
+    "weevil_damage": 3
+  },
+  "n_images": 88,
+  "trees": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "H1_pair": {
+    "deployed": "v3",
+    "previous": "v2",
+    "diff": 0.07780844231802636,
+    "diff_ci95": [
+      0.0496852206323318,
+      0.10587407645088154
+    ]
+  },
+  "pairs": [
+    {
+      "a": "v3_1280",
+      "b": "v3",
+      "diff": -0.03306736809503319,
+      "diff_ci95": [
+        -0.06364149523442042,
+        0.009396602286133093
+      ]
+    }
+  ],
+  "exploratory_size_split": {
+    "threshold_median_relative_box_side": 0.015155444566227676,
+    "images_without_gt_excluded": 1,
+    "subsets": {
+      "near (larger lesions)": {
+        "n_images": 44,
+        "trees": [
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "models": {
+          "v0": {
+            "mAP50_core": 0.26595769886876874,
+            "mAP50_core_ci95": [
+              0.1667149780501929,
+              0.31235274193254964
+            ]
+          },
+          "v1": {
+            "mAP50_core": 0.3988536758446056,
+            "mAP50_core_ci95": [
+              0.3385944943587855,
+              0.47408708957572077
+            ]
+          },
+          "v2": {
+            "mAP50_core": 0.45062069374044017,
+            "mAP50_core_ci95": [
+              0.37865759200801624,
+              0.484110768084404
+            ]
+          },
+          "v3": {
+            "mAP50_core": 0.49921738264323057,
+            "mAP50_core_ci95": [
+              0.4214495396857433,
+              0.5466976128228316
+            ]
+          },
+          "v3_1280": {
+            "mAP50_core": 0.48158139073117956,
+            "mAP50_core_ci95": [
+              0.405156175554142,
+              0.5461359178695908
+            ]
+          },
+          "S3_s0": {
+            "mAP50_core": 0.44599870788720974,
+            "mAP50_core_ci95": [
+              0.3954022085079005,
+              0.5119104449364047
+            ]
+          },
+          "S3_s1": {
+            "mAP50_core": 0.4517256907494155,
+            "mAP50_core_ci95": [
+              0.38384288055676363,
+              0.4908473824957617
+            ]
+          },
+          "S3_s2": {
+            "mAP50_core": 0.44168389617206893,
+            "mAP50_core_ci95": [
+              0.353140001476123,
+              0.5507875768010748
+            ]
+          },
+          "R2_s1": {
+            "mAP50_core": 0.4173293894965795,
+            "mAP50_core_ci95": [
+              0.34616150471311646,
+              0.4655548814681996
+            ]
+          },
+          "R2_s2": {
+            "mAP50_core": 0.4241703721016252,
+            "mAP50_core_ci95": [
+              0.37100494478241797,
+              0.5383324910599784
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "a": "v3_1280",
+            "b": "v3",
+            "diff": -0.017635991912051008,
+            "diff_ci95": [
+              -0.09308123180663574,
+              0.09702952859280176
+            ]
+          }
+        ]
+      },
+      "far (smaller lesions)": {
+        "n_images": 43,
+        "trees": [
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "models": {
+          "v0": {
+            "mAP50_core": 0.263050077224234,
+            "mAP50_core_ci95": [
+              0.20937989749797098,
+              0.331660288313561
+            ]
+          },
+          "v1": {
+            "mAP50_core": 0.4112111896154322,
+            "mAP50_core_ci95": [
+              0.3134040365168437,
+              0.5040444297101042
+            ]
+          },
+          "v2": {
+            "mAP50_core": 0.4572101193725032,
+            "mAP50_core_ci95": [
+              0.357739439778917,
+              0.5332411095457232
+            ]
+          },
+          "v3": {
+            "mAP50_core": 0.5659357282675497,
+            "mAP50_core_ci95": [
+              0.414611462436355,
+              0.6785922380581259
+            ]
+          },
+          "v3_1280": {
+            "mAP50_core": 0.5158631985235295,
+            "mAP50_core_ci95": [
+              0.433727611430443,
+              0.6063567848039331
+            ]
+          },
+          "S3_s0": {
+            "mAP50_core": 0.48327178828395584,
+            "mAP50_core_ci95": [
+              0.35965018602943183,
+              0.5997871866111951
+            ]
+          },
+          "S3_s1": {
+            "mAP50_core": 0.4764234581586339,
+            "mAP50_core_ci95": [
+              0.37506480616738724,
+              0.5821393282353498
+            ]
+          },
+          "S3_s2": {
+            "mAP50_core": 0.4981973953699589,
+            "mAP50_core_ci95": [
+              0.36749128734423914,
+              0.6517605723772111
+            ]
+          },
+          "R2_s1": {
+            "mAP50_core": 0.4504274442408677,
+            "mAP50_core_ci95": [
+              0.3627874480465639,
+              0.5621852579133149
+            ]
+          },
+          "R2_s2": {
+            "mAP50_core": 0.4275824668808741,
+            "mAP50_core_ci95": [
+              0.3241483016492384,
+              0.4991465703069993
+            ]
+          }
+        },
+        "pairs": [
+          {
+            "a": "v3_1280",
+            "b": "v3",
+            "diff": -0.05007252974402021,
+            "diff_ci95": [
+              -0.11724182213833773,
+              0.03562101934032147
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
