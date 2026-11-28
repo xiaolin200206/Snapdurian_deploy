@@ -10,11 +10,12 @@ human correction effort changes as the model improves.
 
 **The protocol is fixed in [`sequential/prelock_note.md`](sequential/prelock_note.md)** (with
 [`sequential/seq_prelock.json`](sequential/seq_prelock.json)), committed before the first site was visited.
-Every later change of plan is in [`sequential/deviations.md`](sequential/deviations.md) (D1–D16), recorded
+Every later change of plan is in [`sequential/deviations.md`](sequential/deviations.md) (D1–D17), recorded
 before the data it affects exist. If this README disagrees with the prelock plus deviations, those win.
 
 **Status (2026-11-28): data collection is complete** — four sites, all locked and scored; results in
-[`results/summary.md`](results/summary.md). H1, H2 and H3 are supported; the 640-vs-1280 comparison keeps 640 (D6, D16).
+[`results/summary.md`](results/summary.md). H1, H2 and H3 are supported; the pre-registered 640-vs-1280 rule did not favour 1280 (D6, D16). After the study the
+product moved to 1280 input from v4, as the base for later versions; this is a product decision outside the D6 rule (D17).
 
 ## Hypotheses (summary; exact criteria in the prelock and deviations)
 
@@ -73,6 +74,8 @@ Ultralytics validation of v0 (`notebooks/check_evaluator_colab.ipynb`); the chec
 
 - Test images (common classes), final labels, raw pre-labels, per-version predictions and all scores will be
   released with the paper. Images containing rare classes are withheld; locations are reported at district level.
+- From v4 the app serves a 1280-input model, and later versions start from the 1280 configuration (D17). v0–v3, the
+  study versions, are all 640.
 - Weights of the deployed versions are **not** released (commercial reasons). Their SHA-256 are public here and
   the files can be provided confidentially to editors and reviewers for verification.
 - Planned but not yet pre-registered: an offline replication on GWHD 2021; its plan will be committed before any
@@ -91,4 +94,5 @@ No license has been chosen yet; until one is added, all rights are reserved.
 3. 回来：服务器导出 → `rename` → Roboflow 逐框 QC（D5 规则）→ `merge-qc` → `split` → `lock`（commit + push + 发邮件）
    → `score`（带上 1280 影子和 H3 的模型）→ `qc` → `farmer` → commit `results/`。
 4. 训练下一版：`pack-train` → Colab 训练 → `register` → **commit + push 之后**才去下一站。
+   研究结束后（D17）：产品从 v4 起用 1280；v5 起的新版本用 `build-train --imgsz 1280 --batch 8`，后续研究另写 prelock。
    同一份数据顺便训 1280 影子和 H3 的模型（`dl.py status` 会显示还差哪些）。

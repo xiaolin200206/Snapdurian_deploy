@@ -1371,8 +1371,9 @@ def cmd_build_train(a):
     added = {}
     for s in a.sites:
         si = site_train_images(s); imgs += si; added[s] = len(si)
-    if (a.imgsz or a.batch or a.cache) and re.fullmatch(r"v\d+", a.name):
-        die("v0/v1/v2/v3 这些部署版本必须用预锁定的配方，不能改 imgsz/batch/cache。影子模型请用别的名字，例如 v0_1280。")
+    if (a.imgsz or a.batch or a.cache) and re.fullmatch(r"v[0-4]", a.name):
+        die("v0–v4（研究期间的版本）必须用预锁定的配方，不能改 imgsz/batch/cache。影子模型请用别的名字，例如 v0_1280。"
+            "v5 起的版本可以用 --imgsz 1280 --batch 8（D17）。")
     write_train_files(a.name, a.merged, imgs, a.seed, a.out, {"kind": "version", "sites_added": added},
                       {"imgsz": a.imgsz, "batch": a.batch, "cache": a.cache})
 
@@ -1492,7 +1493,8 @@ def cmd_summary(a):
             L.append(f"- bootstrap 95% CI of the mean (sites resampled independently): {ci[0]:+.4f} to {ci[1]:+.4f}")
         ok = np.mean(d6) > 0 and ci is not None and ci[0] > 0
         L.append(f"- **accuracy condition {'met' if ok else 'not met'}** (needs mean > 0 with the CI excluding 0); "
-                 + ("1280 still needs the server-speed condition (<= 3x the 640 time)" if ok else "640 stays for the product"))
+                 + ("1280 still needs the server-speed condition (<= 3x the 640 time)" if ok else "640 stays under the D6 rule")
+                 + "; the product moved to 1280 from v4 as a decision outside this rule (D17)")
     L += ["", "## H4", "- dropped before any H4 data were collected or locked (D4, sequential/deviations.md)"]
     RESULTS.mkdir(exist_ok=True)
     (RESULTS / "summary.md").write_text("\n".join(L) + "\n", encoding="utf-8")

@@ -19,3 +19,15 @@ Hashes are recorded here before the site on which the shadow model is scored is 
 Final results (evaluator version 2, D11–D12; all four sites re-scored with it, so the evaluator-1 numbers that stood here earlier are superseded): v0_1280 − v0 at Pahang +0.0444 [−0.0118, +0.0728]; v1_1280 − v1 at Penang +0.0208 [−0.2357, +0.0357]; v2_1280 − v2 at Johor −0.0552 [−0.1005, +0.0857]; v3_1280 − v3 at Labis −0.0331 [−0.0636, +0.0094] (95% tree-bootstrap CIs, `results/<site>/scores.json`). Mean of the four paired differences −0.0058, so the D6 accuracy condition (mean > 0 with the CI excluding 0) is not met and **640 stays for the product** (D16; pooled CI in `results/summary.md`, D6 section). The size split is exploratory; at Labis the smaller-lesion half was −0.0501 [−0.1172, +0.0356].
 
 Note (D13, recorded before the visit): Klang was cancelled; v2_1280 is scored at Johor (site 3) instead, against v2 on the same even-numbered trees.
+
+## After the study (D17)
+
+v4 and v4_1280 were both trained on all trees of the four sites plus merged_v5 (2,378 images; D16). The 640-input v4 is in
+`versions_log.md`; v4_1280 is listed here and, from v4 on, is **the model the app serves** (D17). Neither is scored on any
+study site. The D6 result above is unchanged: the switch to 1280 is a product decision outside the D6 rule (D17).
+
+| name | role | ONNX file | ONNX SHA-256 | best.pt SHA-256 | trained |
+|---|---|---|---|---|---|
+| v4_1280 | served product model from v4 (D17) | durian_11cls_1280_v4_1280_20261128_ba86523a.onnx | ba86523af3ad13e7ef8054ae732216343a8a1925e1dcc4d04c3f0319d49a7b8d | 46e66d3469716e8fab04c437641c90ec414d6ff8372cd9cb432b2b5e3b910b29 | 2026-11-28, 2,378 images; resumed from epoch 41 after a Colab GPU change (D16) |
+
+Hashes recorded 2026-11-28T23:12:15+08:00.

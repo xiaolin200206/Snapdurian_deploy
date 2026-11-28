@@ -289,3 +289,23 @@ None of these changes a hypothesis, a decision rule, a lock or a score.
 - **D6 decision.** Pooled over the four sites the mean paired difference 1280 − 640 is −0.0058 (per-site values in
   `shadow_models.md`), so the accuracy condition is not met and the product keeps 640. The server-speed condition is
   therefore not needed for the decision; if measured, it is reported as a note only.
+
+## D17 — From v4 the product uses 1280 input; later versions start from the 1280 configuration (recorded 2026-11-28, after data collection ended; changes nothing in the study)
+
+- **Decision.** From v4 on, the model served by the app is the 1280-input model `v4_1280` (ONNX SHA-256 `ba86523a…`;
+  trained on all trees of the four sites plus merged_v5, 2,378 images; D16), not the 640-input `v4` (`ce7d71db…`). Any later version, whether for a follow-up study or a
+  product extension, starts from the 1280 configuration (`imgsz` 1280, `batch` 8, otherwise the prelock recipe).
+- **This is a product decision outside the D6 rule.** D6 fixed the rule for adopting 1280 and its accuracy condition was not
+  met (mean 1280 − 640 = −0.0058, D16). The switch is therefore **not** supported by the D6 results and is not reported as
+  such. The reason is practical: to iterate later versions on one input size instead of maintaining two. D16's sentence
+  "the product keeps 640" describes the outcome of the D6 rule and is left as written.
+- **No effect on the study.** Data collection ended with Labis (D16). v0–v3, the locks, all scores, H1–H3 and the D6
+  analysis are unchanged; v4 and v4_1280 are not scored on any study site. The 1280 serving speed was not part of any
+  decision and, if measured, is reported as a note only.
+- **Correction to D16.** D16 states that the hashes of v4 and v4_1280 are in `versions_log.md` and `shadow_models.md`; they
+  were not added in 519d051. They are added now where D16 said: v4 (640) in the v4 row of `versions_log.md`, and v4_1280 in
+  `shadow_models.md`, marked there as the served product model.
+- **Follow-up studies.** A follow-up (for example a revisit of the Pahang farms or further new farms) is pre-registered
+  separately before its visits; its starting model is the then-current 1280 product model, named in that prelock.
+- **Code.** `dl.py build-train` keeps the prelock recipe compulsory for the study versions v0–v4; from v5 on, a version may set
+  `--imgsz 1280 --batch 8`.
