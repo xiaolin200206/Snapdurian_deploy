@@ -51,7 +51,9 @@ sites/<site>/    site.json, steps.md (step-by-step guide), trees.csv, reports an
 dlcore/          inference (server-identical pre-processing), metrics (Ultralytics-style AP50), helpers
 dl.py            one command per step: status, rename, merge-qc, split, lock, score, qc, farmer, export-cea,
                  register, build-train, build-swap, pack-train, eval-folder, preview, summary, release, tidy
-notebooks/       Colab: evaluator check against Ultralytics; training of versions, shadow and H3 models
+notebooks/       Colab: evaluator check against Ultralytics; training of versions, shadow and H3 models;
+                 exploratory checks and the site figure
+results/exploratory/  exploratory analyses for the paper (not pre-registered)
 results/<site>/  scores, bootstrap replicates, QC and per-photo app results; results/summary.md
 data/, models/   local only (not committed): images, labels, ONNX files
 ```
@@ -69,6 +71,24 @@ in Colab with Ultralytics 8.4.182 (`notebooks/train_version_colab.ipynb`). The e
 Ultralytics validation of v0 (`notebooks/check_evaluator_colab.ipynb`); the checks and the diagnosis are in
 `results/evaluator_check_v1_failed.json`, `results/evaluator_check_v2_failed.json` and `results/evaluator_diagnosis.json`
 (D10–D12: implementation verified; the remaining difference is the pre-registered server pre-processing).
+
+## Exploratory analyses (not pre-registered)
+
+Run after the last site; inputs are the locked test sets and the scores above. Outputs in `results/exploratory/`:
+
+- `paper_analyses.py all-class` → `all_class.md`: mAP50 over all classes present, H1 and H3 (H3 stays positive at every
+  step; H1 at Johor is −0.005 because four classes there have 1–4 boxes).
+- `paper_analyses.py per-tree` → `per_tree.md`: per-tree differences, exact sign-flip tests, leave-one-tree-out
+  (pooled over 14 test trees: H1 12 positive, p = 0.006; H3 10 positive, p = 0.011).
+- `paper_analyses.py ul-preproc` → `h1_ultralytics_preproc.md`: H1 with Ultralytics pre-processing, as promised in D12
+  (pooled +0.104, 95% CI +0.080 to +0.149, against +0.107 with the server pre-processing).
+- `notebooks/check_deployed_vs_reruns.ipynb` → `deployed_vs_reruns.md`: training arguments and merged_v5 validation
+  curves of each deployed model and its re-runs (arguments identical; the deployed models are not higher in
+  distribution).
+- `notebooks/check_model_provenance.ipynb`: checks that every scored ONNX matches its registered hash and came from a
+  complete run, and scores each on merged_v5 val.
+- `notebooks/site_mosaic.ipynb`: the paper's site figure (one photograph per farm with its final labels).
+- `list_gps.py` writes photo positions to `data/gps/` only (git-ignored; growers' locations stay private).
 
 ## Data and model availability
 
