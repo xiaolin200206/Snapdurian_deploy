@@ -42,3 +42,11 @@ S2_s0 was trained twice with the same data, recipe and seed: `durian_11cls_640_S
 and before either run was scored. The d477e088 run is not scored or used anywhere; its file is kept, unregistered.
 
 Note (D13, recorded before the visit): Klang was cancelled; step 2 (S2_s0–s2, R1_s1–s2) is scored at Johor (site 3) and step 3 (S3, R2; trained with Johor as the new site) at Malacca (site 4).
+
+## Provenance check (2026-11-29)
+
+All 15 H3 models and v0–v3 were re-checked (`results/exploratory/model_provenance.md`): every scored ONNX matches the
+SHA-256 above. The Drive run folders of S2_s1 (missing), S2_s2 (35 epochs) and R2_s2 (115 epochs) were overwritten
+after the registered runs finished, so their best.pt no longer matches; the registered models themselves come from
+complete 150-epoch runs (export only after training returns, export gaps of 45, 61 and 96 min, and merged_v5 val mAP50
+0.445, 0.420 and 0.429, within the range of verified complete runs). Scores and conclusions are unchanged.
