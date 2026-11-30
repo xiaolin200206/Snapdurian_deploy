@@ -90,7 +90,7 @@ Run after the last site; inputs are the locked test sets and the scores above. O
 - `notebooks/field_photo_value.ipynb`: corpus-only subsets C(n) vs C(1269) + k Pahang images, 3 seeds each, scored
   at Penang, Johor and Labis; results in `results/exploratory/field_photo_value.md` and model hashes in
   `results/exploratory/field_photo_models.md`.
-- `notebooks/reproduce_from_zenodo.ipynb`: reviewer-style check. Downloads the public data (https://doi.org/10.5281/zenodo.24689336),
+- `notebooks/reproduce_from_zenodo.ipynb`: reviewer-style check. Downloads the public data (https://doi.org/10.5281/zenodo.24689335),
   clones this repository and recomputes every reported mAP50-core from the released predictions and labels; no Drive,
   corpus or weights needed.
 - `notebooks/export_predictions.ipynb`: re-runs every scored model on the locked test photographs, saves per-image
