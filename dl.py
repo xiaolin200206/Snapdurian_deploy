@@ -683,7 +683,7 @@ def cmd_tidy(a):
 
 
 # ============================================================ release (per-site folders for a public data deposit, e.g. Zenodo)
-PRIVATE_DEFAULT = ["pink_disease", "root_disease", "stem_borer", "weevil_damage", "web_blight"]   # rare classes kept back
+PRIVATE_DEFAULT = []   # all photographs are released, rare classes included (decided 2026-11-30); pass --private-classes to hold some back
 RELEASE = ROOT / "release"
 
 
@@ -726,7 +726,7 @@ def cmd_release(a):
         meta = {r["file"]: r for r in csv.DictReader(open(P["photos"], encoding="utf-8"))} if P["photos"].exists() else {}
         out = RELEASE / site
         shutil.rmtree(out, ignore_errors=True)
-        (out / "images").mkdir(parents=True); (out / "labels").mkdir()
+        (out / "images").mkdir(parents=True); (out / "labels").mkdir(); (out / "prelabels").mkdir()
         rows, mapping, held, per_cls, k = [], [], 0, Counter(), Counter()
         for p in images_in(P["images"]):
             lab = read_yolo(P["final_lbl"] / f"{p.stem}.txt")
@@ -736,7 +736,7 @@ def cmd_release(a):
                 held += 1
                 continue
             t = tree_of(p.stem); k[t] += 1
-            new = f"{cfg['prefix']}t{t}_{k[t]:04d}"
+            new = p.stem                                         # internal names kept: they match the predictions and the locks
             ok = False
             with Image.open(p) as im:
                 orient = im.getexif().get(0x0112, 1)
@@ -746,14 +746,18 @@ def cmd_release(a):
                 with Image.open(p) as im:
                     ImageOps.exif_transpose(im).convert("RGB").save(out / "images" / f"{new}.jpg", quality=95)
             write_yolo(out / "labels" / f"{new}.txt", lab)
+            pre = read_yolo(P["pre"] / f"{p.stem}.txt")
+            write_yolo(out / "prelabels" / f"{new}.txt", np.zeros((0, 5)) if pre is None else pre)
             per_cls.update(PRODUCT[int(c)] for c in lab[:, 0])
             m = meta.get(p.name, {})
             rows.append({"file": f"{new}.jpg", "site": site, "tree": t,
                          "test_set": "yes" if t % 2 == 0 else "no",
-                         "date": (m.get("taken_at_myt") or "")[:10], "n_boxes": len(lab)})
+                         "role_this_study": "locked test set" if t % 2 == 0 else "training only",
+                         "role_related_study": "prospective test set (10.5281/zenodo.24185350)" if t % 2 else "not used",
+                         "date": (m.get("taken_at_myt") or "")[:10], "n_boxes": len(lab), "prelabel_model": m.get("model", "")})
             mapping.append({"release_file": f"{new}.jpg", "internal_file": p.name})
         with open(out / "photos.csv", "w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=["file", "site", "tree", "test_set", "date", "n_boxes"]); w.writeheader(); w.writerows(rows)
+            w = csv.DictWriter(f, fieldnames=["file", "site", "tree", "test_set", "role_this_study", "role_related_study", "date", "n_boxes", "prelabel_model"]); w.writeheader(); w.writerows(rows)
         (out / "classes.txt").write_text("\n".join(PRODUCT) + "\n", encoding="utf-8")
         priv = P["d"] / "release_mapping.csv"                   # stays private (data/ is never pushed)
         with open(priv, "w", newline="", encoding="utf-8") as f:
@@ -763,13 +767,17 @@ def cmd_release(a):
                         "held_back": held, "boxes": dict(per_cls), "lock_sha256": sha256_file(P["lock"])})
         print(f"{site}: {len(rows)} 张公开（{len(k)} 棵树），{held} 张因含有不公开的类别而留下；→ {out}")
         print(f"   内部文件名对照存在 {priv}（不公开）")
-    lines = ["# SnapDurian field photographs (per site)", "",
+    lines = ["# Durian field photographs from four Malaysian farms (per site)", "",
              "Photographs of durian leaves and branches taken with the SnapDurian PWA on Malaysian farms, one folder per site.",
-             "Each folder: `images/` (JPEG, metadata removed), `labels/` (YOLO txt, class indices in `classes.txt`), `photos.csv`.",
+             "Each folder: `images/` (JPEG, EXIF/GPS metadata removed), `labels/` (final labels, YOLO txt, class indices in "
+             "`classes.txt`), `prelabels/` (raw pre-labels of the deployed model, confidence >= 0.25, same format), `photos.csv`.",
+             "File names are the study's internal names, so they match the per-image predictions (predictions_v1.zip) and the "
+             "test-set locks in the code repository (image hashes differ from the locks only because metadata was removed).",
              "Trees are numbered in walking order; even-numbered trees form the site's test set (`test_set = yes`).", "",
              "Labels: pre-labels from the deployed model, corrected by the author; a lesion is boxed only if its class and extent "
              "are clear at the full-image view. Classes are treatment-based groups, not laboratory diagnoses.",
-             f"Photographs containing these classes are not included: {', '.join(sorted(private)) or 'none'}.", "",
+             (f"Photographs containing these classes are not included: {', '.join(sorted(private))}." if private
+              else "All photographs are included, rare classes too."), "",
              "| site | state | district | visit date | photos | trees | not included | boxes |", "|---|---|---|---|---|---|---|---|"]
     for r in summary:
         lines.append(f"| {r['site']} | {r['state']} | {r['district']} | {r['visit_date']} | {r['photos']} | {r['trees']} | "
