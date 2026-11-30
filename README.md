@@ -87,6 +87,10 @@ Run after the last site; inputs are the locked test sets and the scores above. O
   distribution).
 - `notebooks/check_model_provenance.ipynb`: checks that every scored ONNX matches its registered hash and came from a
   complete run, and scores each on merged_v5 val.
+- `notebooks/field_photo_value.ipynb`: corpus-only subsets C(n) vs C(1269) + k Pahang images, 3 seeds each, scored
+  at Penang, Johor and Labis; results in `results/exploratory/field_photo_value.md` and model hashes in
+  `results/exploratory/field_photo_models.md`.
+- `notebooks/public_only_replication.ipynb`: replicates the H3 comparison from the released farm data only (no corpus).
 - `notebooks/site_mosaic.ipynb`: the paper's site figure (one photograph per farm with its final labels).
 - `list_gps.py` writes photo positions to `data/gps/` only (git-ignored; growers' locations stay private).
 
