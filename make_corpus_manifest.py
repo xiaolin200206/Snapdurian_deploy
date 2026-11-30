@@ -11,8 +11,25 @@ import csv, hashlib, json, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dlcore.common import PRODUCT  # the 11 product classes, in model order
+# the 11 product classes in model order (same list as dlcore/common.py); a data.yaml in the corpus folder takes precedence
+PRODUCT = ["algal_spot", "leaf_spot_blight", "leafhopper_damage", "pink_disease", "psyllid", "psyllid_damage",
+           "root_disease", "scale_insect", "stem_borer", "web_blight", "weevil_damage"]
+
+
+def class_names(root):
+    for y in sorted(root.glob("*.yaml")) + sorted(root.glob("*.yml")):
+        try:
+            import yaml
+            names = yaml.safe_load(y.read_text(encoding="utf-8")).get("names")
+        except Exception:
+            continue
+        if isinstance(names, dict):
+            names = [names[k] for k in sorted(names)]
+        if names:
+            print(f"class names from {y.name}: {names}")
+            return list(names)
+    print("no data.yaml with names found; using the product class list")
+    return PRODUCT
 
 IMG = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 
@@ -37,6 +54,7 @@ def main(root):
     root = Path(root)
     if not root.is_dir():
         sys.exit(f"not a folder: {root}")
+    names = class_names(root)
     rows, img_n, box_n = [], Counter(), defaultdict(Counter)
     for p in sorted(x for x in root.rglob("*") if x.is_file()):
         rel = p.relative_to(root)
@@ -47,7 +65,7 @@ def main(root):
             for line in p.read_text(encoding="utf-8", errors="replace").splitlines():
                 if line.strip():
                     c = int(float(line.split()[0]))
-                    counts[PRODUCT[c] if c < len(PRODUCT) else f"class_{c}"] += 1
+                    counts[names[c] if c < len(names) else f"class_{c}"] += 1
             box_n[split].update(counts)
         elif kind == "image":
             img_n[split] += 1
@@ -65,6 +83,7 @@ def main(root):
         "images_per_split": dict(img_n),
         "boxes_per_split_and_class": {s: dict(sorted(c.items())) for s, c in box_n.items()},
         "boxes_total": sum(sum(c.values()) for c in box_n.values()),
+        "class_names": names,
         "manifest_sha256": sha256(out),
         "sources": "Mostly the author's own photographs from Malaysian orchards; a small share sent by growers for "
                    "diagnosis; and images from two public Vietnamese datasets (Nguyen Thanh et al. 2025, "
