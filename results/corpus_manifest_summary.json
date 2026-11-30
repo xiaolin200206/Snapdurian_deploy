@@ -1,0 +1,53 @@
+{
+  "corpus": "merged_v5 (pre-study corpus; not released)",
+  "files": 4573,
+  "images_per_split": {
+    "bg_test": 490,
+    "train": 1589,
+    "val": 451
+  },
+  "boxes_per_split_and_class": {
+    "train": {
+      "algal_spot": 2945,
+      "leaf_spot_blight": 6780,
+      "leafhopper_damage": 125,
+      "pink_disease": 93,
+      "psyllid": 3470,
+      "psyllid_damage": 2147,
+      "root_disease": 300,
+      "scale_insect": 1611,
+      "stem_borer": 157,
+      "web_blight": 132,
+      "weevil_damage": 889
+    },
+    "val": {
+      "algal_spot": 596,
+      "leaf_spot_blight": 1498,
+      "leafhopper_damage": 34,
+      "pink_disease": 36,
+      "psyllid": 958,
+      "psyllid_damage": 955,
+      "root_disease": 61,
+      "scale_insect": 348,
+      "stem_borer": 20,
+      "web_blight": 45,
+      "weevil_damage": 126
+    }
+  },
+  "boxes_total": 23326,
+  "class_names": [
+    "algal_spot",
+    "leaf_spot_blight",
+    "leafhopper_damage",
+    "pink_disease",
+    "psyllid",
+    "psyllid_damage",
+    "root_disease",
+    "scale_insect",
+    "stem_borer",
+    "web_blight",
+    "weevil_damage"
+  ],
+  "manifest_sha256": "cdcd8fabf3239a35d78bb9f8a426aef8c318f342c9bd1b58232e74d18fc2c7c2",
+  "sources": "Mostly the author's own photographs from Malaysian orchards; a small share sent by growers for diagnosis; and images from two public Vietnamese datasets (Nguyen Thanh et al. 2025, doi:10.17632/pxzvksbwnj.4; Nguyen 2025, doi:10.17632/mhjwyb5p48.1), relabelled with boxes."
+}
