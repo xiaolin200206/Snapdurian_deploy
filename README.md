@@ -90,6 +90,11 @@ Run after the last site; inputs are the locked test sets and the scores above. O
 - `notebooks/field_photo_value.ipynb`: corpus-only subsets C(n) vs C(1269) + k Pahang images, 3 seeds each, scored
   at Penang, Johor and Labis; results in `results/exploratory/field_photo_value.md` and model hashes in
   `results/exploratory/field_photo_models.md`.
+- `notebooks/export_predictions.ipynb`: re-runs every scored model on the locked test photographs, saves per-image
+  predictions (`.npz`) for the Zenodo deposit, and recomputes every recorded mAP50-core from them
+  (`results/exploratory/predictions_manifest.csv`).
+- `make_corpus_manifest.py`: SHA-256 manifest and class counts of the unreleased pre-study corpus
+  (`results/corpus_manifest.csv`, `results/corpus_manifest_summary.json`).
 - `notebooks/public_only_replication.ipynb`: replicates the loop from the released farm data only (no corpus); results in
   `results/exploratory/public_replication.md` and model hashes in `results/exploratory/public_replication_models.md`.
 - `notebooks/site_mosaic.ipynb`: the paper's site figure (one photograph per farm with its final labels).
