@@ -96,8 +96,12 @@ Run after the last site; inputs are the locked test sets and the scores above. O
 
 ## Data and model availability
 
-- Test images (common classes), final labels, raw pre-labels, per-version predictions and all scores will be
-  released with the paper. Images containing rare classes are withheld; locations are reported at district level.
+- All photographs from the four farms (training and test trees, every class, rare classes included), final labels,
+  raw pre-labels, per-version predictions and all scores will be released with the paper. Growers agreed verbally to
+  photography and to public release for research; locations are reported at district level only.
+- The pre-study corpus (merged_v5) is not released (commercial reasons). A manifest with the SHA-256 of every image
+  and label file, class counts and sources is public; the corpus can be shared with reviewers and, after publication,
+  on request for non-commercial research.
 - From v4 the app serves a 1280-input model, and later versions start from the 1280 configuration (D17). v0–v3, the
   study versions, are all 640.
 - Weights of the deployed versions are **not** released (commercial reasons). Their SHA-256 are public here and
