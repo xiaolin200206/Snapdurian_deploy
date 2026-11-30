@@ -58,14 +58,17 @@ def main(root):
     rows, img_n, box_n = [], Counter(), defaultdict(Counter)
     for p in sorted(x for x in root.rglob("*") if x.is_file()):
         rel = p.relative_to(root)
-        kind = "image" if p.suffix.lower() in IMG else "label" if p.suffix.lower() == ".txt" else "other"
+        in_labels = any(x.lower() == "labels" for x in rel.parts)
+        kind = "image" if p.suffix.lower() in IMG else "label" if (p.suffix.lower() == ".txt" and in_labels) else "other"
         split = split_of(rel)
         counts = Counter()
         if kind == "label":
             for line in p.read_text(encoding="utf-8", errors="replace").splitlines():
-                if line.strip():
+                try:
                     c = int(float(line.split()[0]))
-                    counts[names[c] if c < len(names) else f"class_{c}"] += 1
+                except (ValueError, IndexError):
+                    continue                      # blank or non-YOLO line
+                counts[names[c] if c < len(names) else f"class_{c}"] += 1
             box_n[split].update(counts)
         elif kind == "image":
             img_n[split] += 1
