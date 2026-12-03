@@ -1,0 +1,30 @@
+nohup: ignoring input
+Fine-tuning baseline: chain=0 step=0 seed=0 n=12000 recipe=18580fae6dd8c4d363d5
+/root/autodl-tmp/iwildcam_replication/code/iwildcam_replication/iwildcam_replication.py:1023: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  running += float(loss) * len(x)
+epoch=1/6 train_loss=1.60217 val_loss=0.85883 seconds=78.5
+epoch=2/6 train_loss=0.74482 val_loss=0.63593 seconds=59.7
+epoch=3/6 train_loss=0.48775 val_loss=0.56646 seconds=58.1
+epoch=4/6 train_loss=0.31943 val_loss=0.50720 seconds=57.5
+epoch=5/6 train_loss=0.21486 val_loss=0.48547 seconds=57.1
+epoch=6/6 train_loss=0.16436 val_loss=0.46932 seconds=56.6
+Fine-tuning swap: chain=0 step=0 seed=0 n=12000 recipe=e4825b64af01688130a4
+epoch=1/6 train_loss=1.57252 val_loss=0.88210 seconds=64.6
+epoch=2/6 train_loss=0.75208 val_loss=0.66772 seconds=63.5
+epoch=3/6 train_loss=0.49659 val_loss=0.59250 seconds=66.2
+epoch=4/6 train_loss=0.32786 val_loss=0.53362 seconds=66.1
+epoch=5/6 train_loss=0.22750 val_loss=0.52022 seconds=61.4
+epoch=6/6 train_loss=0.17179 val_loss=0.50511 seconds=63.1
+Fine-tuning swap: chain=1 step=0 seed=0 n=12000 recipe=571dc49cacd9e17e9590
+epoch=1/6 train_loss=1.60139 val_loss=0.79513 seconds=65.2
+epoch=2/6 train_loss=0.74376 val_loss=0.65328 seconds=64.1
+epoch=3/6 train_loss=0.48828 val_loss=0.56659 seconds=62.3
+epoch=4/6 train_loss=0.32388 val_loss=0.51268 seconds=63.0
+epoch=5/6 train_loss=0.21529 val_loss=0.49875 seconds=62.6
+epoch=6/6 train_loss=0.16323 val_loss=0.47693 seconds=62.4
+   stage  chain  step  source_location  target_location condition  seed  n_train  n_target  n_core_labels          recipe_hash  best_epoch  best_val_loss  accuracy  target_core_macro_recall  target_core_macro_f1
+finetune      0     0               26               54  baseline     0    12000      1938             13 18580fae6dd8c4d363d5           5       0.469323  0.530960                  0.479082              0.472929
+finetune      0     0               26               54      swap     0    12000      1938             13 e4825b64af01688130a4           5       0.505110  0.518576                  0.495372              0.492852
+finetune      1     0              162              117  baseline     0    12000      1324             12 18580fae6dd8c4d363d5           5       0.469323  0.575529                  0.409435              0.444572
+finetune      1     0              162              117      swap     0    12000      1324             12 571dc49cacd9e17e9590           5       0.476934  0.597432                  0.452096              0.472899

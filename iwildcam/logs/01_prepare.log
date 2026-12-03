@@ -1,0 +1,344 @@
+{
+  "design_version": "iwildcam-sequential-swap-v1",
+  "created_unix": 1796211044,
+  "dataset": "WILDS-iWildCam v2.0",
+  "metadata_sha256": "1886a57eddee108aeaabc9d4b79562374baee1b79d37dd782aa1a26a6d4706b6",
+  "metadata_rows": 203029,
+  "eligible_splits": [
+    "id_test",
+    "id_val",
+    "train"
+  ],
+  "excluded_official_ood_splits": [
+    "val",
+    "test"
+  ],
+  "image_size": 448,
+  "n_classes": 182,
+  "budget": 200,
+  "nominal_corpus_size": 12000,
+  "actual_corpus_size": 12000,
+  "corpus_val_size": 2000,
+  "min_shared_frequent_labels": 2,
+  "selection_uses_model_results": false,
+  "primary_metric": "target_core_macro_recall",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "chains": [
+    {
+      "chain": 0,
+      "sites": [
+        {
+          "position": 0,
+          "location": 26,
+          "n_adapt": 200,
+          "n_evaluation": 1931,
+          "n_eval_sequences": 262,
+          "adapt_labels": [
+            2,
+            4,
+            6,
+            8,
+            15,
+            17,
+            87,
+            145,
+            146,
+            147,
+            148,
+            149,
+            155,
+            156,
+            176
+          ],
+          "core_labels": [
+            0,
+            2,
+            4,
+            8,
+            15,
+            17,
+            145,
+            146,
+            147,
+            148,
+            149,
+            153,
+            155
+          ]
+        },
+        {
+          "position": 1,
+          "location": 54,
+          "n_adapt": 200,
+          "n_evaluation": 1938,
+          "n_eval_sequences": 279,
+          "adapt_labels": [
+            0,
+            2,
+            4,
+            8,
+            12,
+            15,
+            17,
+            20,
+            89,
+            145,
+            146,
+            147,
+            148,
+            149,
+            152,
+            153,
+            172
+          ],
+          "core_labels": [
+            2,
+            4,
+            8,
+            12,
+            15,
+            17,
+            89,
+            145,
+            146,
+            147,
+            148,
+            149,
+            153
+          ]
+        },
+        {
+          "position": 2,
+          "location": 63,
+          "n_adapt": 200,
+          "n_evaluation": 1256,
+          "n_eval_sequences": 191,
+          "adapt_labels": [
+            0,
+            1,
+            2,
+            4,
+            8,
+            15,
+            39,
+            87,
+            89,
+            145,
+            146,
+            147,
+            149,
+            152,
+            172
+          ],
+          "core_labels": [
+            0,
+            1,
+            2,
+            4,
+            8,
+            15,
+            17,
+            89,
+            145,
+            146,
+            147,
+            152,
+            172
+          ]
+        },
+        {
+          "position": 3,
+          "location": 221,
+          "n_adapt": 200,
+          "n_evaluation": 1865,
+          "n_eval_sequences": 205,
+          "adapt_labels": [
+            0,
+            2,
+            4,
+            8,
+            15,
+            89,
+            145,
+            146,
+            147,
+            148,
+            172
+          ],
+          "core_labels": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            15,
+            89,
+            145,
+            146,
+            147,
+            148,
+            172
+          ]
+        }
+      ]
+    },
+    {
+      "chain": 1,
+      "sites": [
+        {
+          "position": 0,
+          "location": 162,
+          "n_adapt": 200,
+          "n_evaluation": 786,
+          "n_eval_sequences": 82,
+          "adapt_labels": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            15,
+            89,
+            145,
+            146,
+            147,
+            172,
+            178
+          ],
+          "core_labels": [
+            2,
+            4,
+            6,
+            8,
+            15,
+            89,
+            146,
+            147,
+            148,
+            153,
+            172,
+            178
+          ]
+        },
+        {
+          "position": 1,
+          "location": 117,
+          "n_adapt": 200,
+          "n_evaluation": 1324,
+          "n_eval_sequences": 172,
+          "adapt_labels": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            15,
+            20,
+            39,
+            87,
+            89,
+            90,
+            145,
+            146,
+            147,
+            149,
+            150,
+            153,
+            172
+          ],
+          "core_labels": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            15,
+            90,
+            145,
+            146,
+            147,
+            149,
+            172
+          ]
+        },
+        {
+          "position": 2,
+          "location": 255,
+          "n_adapt": 200,
+          "n_evaluation": 1619,
+          "n_eval_sequences": 217,
+          "adapt_labels": [
+            0,
+            2,
+            4,
+            8,
+            15,
+            39,
+            89,
+            146,
+            147,
+            149,
+            153,
+            172
+          ],
+          "core_labels": [
+            2,
+            4,
+            8,
+            15,
+            89,
+            146,
+            147,
+            149,
+            153,
+            172
+          ]
+        },
+        {
+          "position": 3,
+          "location": 102,
+          "n_adapt": 200,
+          "n_evaluation": 1197,
+          "n_eval_sequences": 176,
+          "adapt_labels": [
+            1,
+            2,
+            4,
+            8,
+            15,
+            39,
+            89,
+            145,
+            146,
+            147,
+            153,
+            172,
+            173,
+            177
+          ],
+          "core_labels": [
+            0,
+            2,
+            4,
+            8,
+            15,
+            39,
+            89,
+            145,
+            146,
+            147,
+            153
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+Frozen universe: /root/autodl-tmp/iwildcam_replication/design/universe.csv (27516 rows)
+Design SHA-256: c2992ac4c19519feb57c9d4cb8e82b49a651c3465222f62c89e52f7d141398cb
+Do not rerun prepare after inspecting model results.

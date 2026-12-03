@@ -1,0 +1,18 @@
+ stage  chain  step  source_location  target_location  baseline_mean  swap_mean  mean_difference  min_seed_difference  max_seed_difference  bootstrap_ci_low  bootstrap_ci_high  swap_wins
+linear      0     0               26               54       0.283304   0.301446         0.018142             0.013135             0.022755          0.008151           0.028317       True
+linear      0     1               54               63       0.296771   0.324264         0.027493             0.024277             0.029409         -0.009929           0.054891       True
+linear      0     2               63              221       0.286983   0.291858         0.004875            -0.008078             0.012583         -0.008623           0.022427       True
+linear      1     0              162              117       0.239427   0.242280         0.002853            -0.000155             0.005992         -0.001551           0.007048       True
+linear      1     1              117              255       0.282577   0.315361         0.032784             0.028134             0.035406          0.008952           0.059715       True
+linear      1     2              255              102       0.307398   0.312439         0.005041            -0.001698             0.008870         -0.007771           0.030888       True
+# iWildCam sequential replication — linear
+
+- Primary metric: target-core macro recall.
+- Edges with positive three-seed mean: **6/6**.
+- Mean effect across edges: **+0.0152**.
+- Sequence-bootstrap 95% interval for the mean edge effect: **[+0.0063, +0.0236]**.
+- Design SHA-256: `c2992ac4c19519feb57c9d4cb8e82b49a651c3465222f62c89e52f7d141398cb`.
+
+The interval resamples camera sequences within each target location and preserves paired baseline/swap predictions. It is descriptive for this locked set of locations; it is not a population-randomized estimate over all possible camera sites.
+
+Saved /root/autodl-tmp/iwildcam_replication/results/linear_edge_summary.csv, /root/autodl-tmp/iwildcam_replication/results/linear_differences.png, and /root/autodl-tmp/iwildcam_replication/results/linear_report.md

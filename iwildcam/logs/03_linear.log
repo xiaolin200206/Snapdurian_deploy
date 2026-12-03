@@ -1,0 +1,70 @@
+Training linear baseline: chain=0 step=0 seed=0 n=12000 recipe=18580fae6dd8c4d363d5
+Training linear baseline: chain=0 step=0 seed=1 n=12000 recipe=18580fae6dd8c4d363d5
+Training linear baseline: chain=0 step=0 seed=2 n=12000 recipe=18580fae6dd8c4d363d5
+Training linear swap: chain=0 step=0 seed=0 n=12000 recipe=e4825b64af01688130a4
+Training linear swap: chain=0 step=0 seed=1 n=12000 recipe=e4825b64af01688130a4
+Training linear swap: chain=0 step=0 seed=2 n=12000 recipe=e4825b64af01688130a4
+Training linear baseline: chain=0 step=1 seed=0 n=12200 recipe=68b1b96ebe67bcf661dc
+Training linear baseline: chain=0 step=1 seed=1 n=12200 recipe=68b1b96ebe67bcf661dc
+Training linear baseline: chain=0 step=1 seed=2 n=12200 recipe=68b1b96ebe67bcf661dc
+Training linear swap: chain=0 step=1 seed=0 n=12200 recipe=9abb58ef70d359750e11
+Training linear swap: chain=0 step=1 seed=1 n=12200 recipe=9abb58ef70d359750e11
+Training linear swap: chain=0 step=1 seed=2 n=12200 recipe=9abb58ef70d359750e11
+Training linear baseline: chain=0 step=2 seed=0 n=12400 recipe=06902d6a94ae74174811
+Training linear baseline: chain=0 step=2 seed=1 n=12400 recipe=06902d6a94ae74174811
+Training linear baseline: chain=0 step=2 seed=2 n=12400 recipe=06902d6a94ae74174811
+Training linear swap: chain=0 step=2 seed=0 n=12400 recipe=07860dc17e1276053cad
+Training linear swap: chain=0 step=2 seed=1 n=12400 recipe=07860dc17e1276053cad
+Training linear swap: chain=0 step=2 seed=2 n=12400 recipe=07860dc17e1276053cad
+Training linear swap: chain=1 step=0 seed=0 n=12000 recipe=571dc49cacd9e17e9590
+Training linear swap: chain=1 step=0 seed=1 n=12000 recipe=571dc49cacd9e17e9590
+Training linear swap: chain=1 step=0 seed=2 n=12000 recipe=571dc49cacd9e17e9590
+Training linear baseline: chain=1 step=1 seed=0 n=12200 recipe=0a3d94798579a8e00ffa
+Training linear baseline: chain=1 step=1 seed=1 n=12200 recipe=0a3d94798579a8e00ffa
+Training linear baseline: chain=1 step=1 seed=2 n=12200 recipe=0a3d94798579a8e00ffa
+Training linear swap: chain=1 step=1 seed=0 n=12200 recipe=3a980ad561df3d0b4761
+Training linear swap: chain=1 step=1 seed=1 n=12200 recipe=3a980ad561df3d0b4761
+Training linear swap: chain=1 step=1 seed=2 n=12200 recipe=3a980ad561df3d0b4761
+Training linear baseline: chain=1 step=2 seed=0 n=12400 recipe=6349115295ed8f178150
+Training linear baseline: chain=1 step=2 seed=1 n=12400 recipe=6349115295ed8f178150
+Training linear baseline: chain=1 step=2 seed=2 n=12400 recipe=6349115295ed8f178150
+Training linear swap: chain=1 step=2 seed=0 n=12400 recipe=fc84828769afc6e23895
+Training linear swap: chain=1 step=2 seed=1 n=12400 recipe=fc84828769afc6e23895
+Training linear swap: chain=1 step=2 seed=2 n=12400 recipe=fc84828769afc6e23895
+ stage  chain  step  source_location  target_location condition  seed  n_train  n_target  n_core_labels          recipe_hash  best_epoch  best_val_loss  accuracy  target_core_macro_recall  target_core_macro_f1
+linear      0     0               26               54  baseline     0    12000      1938             13 18580fae6dd8c4d363d5          29       1.009473  0.283798                  0.279461              0.234770
+linear      0     0               26               54  baseline     1    12000      1938             13 18580fae6dd8c4d363d5          29       1.013858  0.295150                  0.287751              0.244362
+linear      0     0               26               54  baseline     2    12000      1938             13 18580fae6dd8c4d363d5          29       1.012516  0.292570                  0.282701              0.246443
+linear      0     0               26               54      swap     0    12000      1938             13 e4825b64af01688130a4          29       1.014256  0.330753                  0.297997              0.265068
+linear      0     0               26               54      swap     1    12000      1938             13 e4825b64af01688130a4          29       1.017240  0.330237                  0.300886              0.263753
+linear      0     0               26               54      swap     2    12000      1938             13 e4825b64af01688130a4          29       1.015222  0.341073                  0.305455              0.272745
+linear      0     1               54               63  baseline     0    12200      1256             13 68b1b96ebe67bcf661dc          29       1.010304  0.353503                  0.292236              0.252981
+linear      0     1               54               63  baseline     1    12200      1256             13 68b1b96ebe67bcf661dc          29       1.014577  0.354299                  0.299487              0.266398
+linear      0     1               54               63  baseline     2    12200      1256             13 68b1b96ebe67bcf661dc          29       1.012023  0.357484                  0.298591              0.263251
+linear      0     1               54               63      swap     0    12200      1256             13 9abb58ef70d359750e11          29       1.013212  0.367038                  0.321645              0.264319
+linear      0     1               54               63      swap     1    12200      1256             13 9abb58ef70d359750e11          29       1.016415  0.367038                  0.323764              0.264777
+linear      0     1               54               63      swap     2    12200      1256             13 9abb58ef70d359750e11          29       1.015490  0.373408                  0.327385              0.269367
+linear      0     2               63              221  baseline     0    12400      1865             12 06902d6a94ae74174811          29       1.004845  0.354424                  0.282293              0.228477
+linear      0     2               63              221  baseline     1    12400      1865             12 06902d6a94ae74174811          29       1.009697  0.357105                  0.281516              0.229014
+linear      0     2               63              221  baseline     2    12400      1865             12 06902d6a94ae74174811          29       1.005718  0.365684                  0.297141              0.241960
+linear      0     2               63              221      swap     0    12400      1865             12 07860dc17e1276053cad          29       1.008694  0.356568                  0.294876              0.248402
+linear      0     2               63              221      swap     1    12400      1865             12 07860dc17e1276053cad          29       1.014699  0.356032                  0.291635              0.242611
+linear      0     2               63              221      swap     2    12400      1865             12 07860dc17e1276053cad          29       1.011366  0.352279                  0.289063              0.239575
+linear      1     0              162              117  baseline     0    12000      1324             12 18580fae6dd8c4d363d5          29       1.009473  0.343656                  0.234835              0.229793
+linear      1     0              162              117  baseline     1    12000      1324             12 18580fae6dd8c4d363d5          29       1.013858  0.361782                  0.247834              0.239508
+linear      1     0              162              117  baseline     2    12000      1324             12 18580fae6dd8c4d363d5          29       1.012516  0.336103                  0.235613              0.226020
+linear      1     0              162              117      swap     0    12000      1324             12 571dc49cacd9e17e9590          29       1.011806  0.349698                  0.237556              0.235065
+linear      1     0              162              117      swap     1    12000      1324             12 571dc49cacd9e17e9590          29       1.014352  0.361027                  0.247679              0.241584
+linear      1     0              162              117      swap     2    12000      1324             12 571dc49cacd9e17e9590          29       1.013651  0.341390                  0.241605              0.233810
+linear      1     1              117              255  baseline     0    12200      1619             10 0a3d94798579a8e00ffa          29       1.010844  0.399012                  0.278841              0.278703
+linear      1     1              117              255  baseline     1    12200      1619             10 0a3d94798579a8e00ffa          29       1.015323  0.403953                  0.283291              0.285870
+linear      1     1              117              255  baseline     2    12200      1619             10 0a3d94798579a8e00ffa          29       1.013090  0.412600                  0.285598              0.290097
+linear      1     1              117              255      swap     0    12200      1619             10 3a980ad561df3d0b4761          29       1.011041  0.433601                  0.313654              0.322789
+linear      1     1              117              255      swap     1    12200      1619             10 3a980ad561df3d0b4761          29       1.014082  0.442866                  0.318697              0.332713
+linear      1     1              117              255      swap     2    12200      1619             10 3a980ad561df3d0b4761          29       1.011361  0.439778                  0.313732              0.329152
+linear      1     2              255              102  baseline     0    12400      1197             11 6349115295ed8f178150          29       1.001902  0.383459                  0.299593              0.244641
+linear      1     2              255              102  baseline     1    12400      1197             11 6349115295ed8f178150          29       1.006168  0.381788                  0.306273              0.249733
+linear      1     2              255              102  baseline     2    12400      1197             11 6349115295ed8f178150          29       1.002375  0.395155                  0.316328              0.271915
+linear      1     2              255              102      swap     0    12400      1197             11 fc84828769afc6e23895          29       1.001897  0.380117                  0.307544              0.240037
+linear      1     2              255              102      swap     1    12400      1197             11 fc84828769afc6e23895          29       1.005275  0.391813                  0.315143              0.265154
+linear      1     2              255              102      swap     2    12400      1197             11 fc84828769afc6e23895          29       1.001434  0.390977                  0.314630              0.258152

@@ -1,0 +1,113 @@
+# iWildCam replication (retrospective)
+
+This folder holds the second domain of the paper: the durian study's acquisition comparison rebuilt on
+camera traps with WILDS-iWildCam v2.0. **It is a retrospective replication, designed after the durian results
+were known. It is not pre-registered.** Everything needed to rerun it from the public dataset is here.
+
+## Question
+
+At a fixed training-set size, is it better to replace 200 corpus images with 200 images from a camera
+location the model has not seen? The comparison is scored on held-out camera sequences of the *next*
+location in a chain. This mirrors H3 of the durian study.
+
+## Design (`design/`)
+
+- Data: WILDS-iWildCam v2.0, locations of the in-distribution splits only (`train`, `id_val`, `id_test`).
+  The official out-of-distribution `val` and `test` locations are never used.
+- Each location's camera sequences are split in half by a fixed hash. The *adaptation* half supplies the
+  images a team would collect; the *evaluation* half is held out. No burst of frames spans both halves.
+- Two disjoint chains of four locations are chosen by a deterministic search over metadata only; no model
+  output enters the choice. The search maximizes the overlap between species frequent in one location's
+  adaptation half and the next location's core species. **This favours the swap; see the control below.**
+  - Chain 1: 26 → 54 → 63 → 221
+  - Chain 2: 162 → 117 → 255 → 102
+- Corpus: 12,000 training images and 2,000 validation images, drawn by hash from all other in-distribution
+  locations, with at least 50 corpus images of every target core species.
+- At step k of chain c, the baseline trains on the corpus plus the adaptation images of the chain's earlier
+  locations. The swap removes 200 corpus images (hash of c, k) and adds the 200 adaptation images of location k.
+  Both are scored on the evaluation half of location k+1.
+- Metric: macro recall over the target location's core species.
+- `design.json` SHA-256: `c2992ac4c19519feb57c9d4cb8e82b49a651c3465222f62c89e52f7d141398cb`.
+  `universe.csv` lists every image used and its role.
+
+## Models
+
+- Linear heads on frozen ImageNet ResNet-50 features (torchvision `IMAGENET1K_V2`, 448 px), AdamW,
+  learning rate 1e-3, weight decay 1e-4, cosine schedule, best epoch by corpus-validation loss, seeds 0–2.
+- End-to-end fine-tuning of the same network at the first step of each chain (learning rate 1e-4,
+  6 epochs, batch 32, seeds 0–2).
+
+### Training length: why the reported linear heads use 100 epochs
+
+The first linear run (`results/linear_*`, `run_pipeline.sh`) used 30 epochs with batch 1024. Every head then
+selected its last epoch, and the corpus-validation loss (about 1.01) was far above what longer training
+reaches (about 0.60). All linear heads were therefore retrained for 100 epochs (`run_converged.sh`).
+
+The paper reports the 100-epoch, batch-1024 run. Halving the batch, which doubles the number of updates,
+changes the mean swap effect by less than 0.001, so these heads have converged. Under a cosine schedule the
+best epoch falls near the end because the learning rate reaches zero there; that alone does not show a
+lack of convergence. The 30-epoch results are kept as a sensitivity analysis.
+
+## Control: is the gain an artefact of species-matched chains?
+
+Each transition is repeated with the 200 adaptation images of each of the four locations of the *other*
+chain in place of the preceding location. The removal set, seeds and training are the same, and only linear
+heads are trained. The baseline, main-design and control heads are all trained in the same run
+(`iwildcam_controls.py`). The control was added after the main results were known.
+
+## Results (paper numbers)
+
+Run `python code/summarize_controls.py` to recompute these numbers. It writes `results/controls_pooled_summary.csv`.
+
+| Setting | Swap | Positive transitions | Positive pairs | Mean | 95% interval |
+|---|---|---|---|---|---|
+| 100 ep, batch 1024 (main text) | preceding location | 5/6 | | +0.017 | +0.006 to +0.028 |
+| 100 ep, batch 1024 (main text) | other-chain locations | 5/6 | 18/24 | +0.011 | +0.004 to +0.019 |
+| 100 ep, batch 512 | preceding location | 5/6 | | +0.017 | +0.006 to +0.028 |
+| 100 ep, batch 512 | other-chain locations | 5/6 | 19/24 | +0.011 | +0.003 to +0.018 |
+| 30 ep, batch 512 | preceding location | 5/6 | | +0.014 | +0.003 to +0.025 |
+| 30 ep, batch 512 | other-chain locations | 6/6 | 20/24 | +0.011 | +0.004 to +0.018 |
+| 30 ep, batch 1024 (first run) | preceding location | 6/6 | | +0.015 | +0.006 to +0.024 |
+| Fine-tuned (first step of each chain) | preceding location | 2/2 | | +0.025 | +0.014 to +0.039 |
+
+The Pearson correlation between species overlap and the effect, over all 30 swaps, is 0.22, 0.30 and 0.15
+across the three control settings.
+
+**Intervals.** Per-transition intervals come from a sequence bootstrap within the target location
+(2,000 replicates), with baseline and swap predictions kept paired. The interval for the mean over
+transitions combines the per-transition standard errors; transitions are independent because their targets
+differ. For the other-chain mean, the four locations at a transition share a target and are treated as
+perfectly correlated, which widens the interval. The first-run and fine-tuning intervals come from the
+pipeline's own bootstrap over the saved predictions (`results/*_report.md`). The control script does not save
+per-image predictions.
+
+All intervals describe this set of locations. They are not estimates over all possible camera sites.
+
+## Files
+
+```
+code/iwildcam_replication.py   prepare (design) · extract (features) · linear · finetune · summarize
+code/iwildcam_controls.py      baseline + main design + other-chain controls, linear heads (--tag names outputs)
+code/run_pipeline.sh           prepare → extract → linear (30 epochs) → summarize
+code/run_finetune.sh           end-to-end fine-tuning, first step of each chain
+code/run_controls.sh           controls, 30 epochs, batch 512 (the script's default batch)
+code/run_converged.sh          controls, 100 epochs, batch 1024 and batch 512 (the reported run)
+code/summarize_controls.py     recomputes the table above
+code/README_CN.md              step-by-step run notes for a rented GPU instance (Chinese)
+design/                        frozen design, image universe, location summary, design hash
+results/linear_*, finetune_*   first run (30 epochs) and fine-tuning: results, predictions, reports
+results/controls_*_<tag>.*     controls: per-seed results, per-transition summaries, reports
+logs/                          run logs
+figures/fig_iwc.py             paper Fig. 3 (python fig_iwc.py ../results ../design/design.json fig3)
+```
+
+`results/controls_results_e100_b1024.csv` holds the per-seed results of the reported run.
+
+## Rerun
+
+1. Download WILDS-iWildCam v2.0 (labelled bundle only).
+2. Set `TASK_ROOT` to a directory with `data/iwildcam_v2.0/` and copy `design/` into it. With `design.json`
+   present, `prepare` keeps the frozen design and does not regenerate it.
+3. Run `run_pipeline.sh`, then `run_finetune.sh`, then `run_converged.sh`.
+
+One GPU is enough. Feature extraction is the slow step. The linear heads take minutes.

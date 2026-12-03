@@ -1,0 +1,81 @@
+nohup: ignoring input
+Loading cached /root/autodl-tmp/iwildcam_replication/models/finetune/18580fae6dd8c4d363d5_seed0.pt
+Fine-tuning baseline: chain=0 step=0 seed=1 n=12000 recipe=18580fae6dd8c4d363d5
+/root/autodl-tmp/iwildcam_replication/code/iwildcam_replication/iwildcam_replication.py:1023: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  running += float(loss) * len(x)
+epoch=1/6 train_loss=1.71972 val_loss=0.86703 seconds=75.0
+epoch=2/6 train_loss=0.75232 val_loss=0.67422 seconds=54.7
+epoch=3/6 train_loss=0.49057 val_loss=0.59518 seconds=56.7
+epoch=4/6 train_loss=0.33543 val_loss=0.55020 seconds=55.9
+epoch=5/6 train_loss=0.23642 val_loss=0.51559 seconds=55.7
+epoch=6/6 train_loss=0.18641 val_loss=0.50659 seconds=54.9
+Fine-tuning baseline: chain=0 step=0 seed=2 n=12000 recipe=18580fae6dd8c4d363d5
+epoch=1/6 train_loss=1.70884 val_loss=0.89494 seconds=58.1
+epoch=2/6 train_loss=0.74507 val_loss=0.67156 seconds=56.0
+epoch=3/6 train_loss=0.47246 val_loss=0.59107 seconds=55.8
+epoch=4/6 train_loss=0.31611 val_loss=0.54379 seconds=54.8
+epoch=5/6 train_loss=0.22297 val_loss=0.52649 seconds=55.2
+epoch=6/6 train_loss=0.17442 val_loss=0.50799 seconds=55.0
+Loading cached /root/autodl-tmp/iwildcam_replication/models/finetune/e4825b64af01688130a4_seed0.pt
+Fine-tuning swap: chain=0 step=0 seed=1 n=12000 recipe=e4825b64af01688130a4
+epoch=1/6 train_loss=1.73986 val_loss=0.88676 seconds=58.5
+epoch=2/6 train_loss=0.75199 val_loss=0.66421 seconds=55.8
+epoch=3/6 train_loss=0.49403 val_loss=0.56539 seconds=55.6
+epoch=4/6 train_loss=0.33622 val_loss=0.53293 seconds=56.1
+epoch=5/6 train_loss=0.24270 val_loss=0.51384 seconds=56.1
+epoch=6/6 train_loss=0.19223 val_loss=0.50432 seconds=55.3
+Fine-tuning swap: chain=0 step=0 seed=2 n=12000 recipe=e4825b64af01688130a4
+epoch=1/6 train_loss=1.71600 val_loss=0.89447 seconds=57.9
+epoch=2/6 train_loss=0.75348 val_loss=0.67609 seconds=56.9
+epoch=3/6 train_loss=0.48468 val_loss=0.57382 seconds=56.1
+epoch=4/6 train_loss=0.32082 val_loss=0.55358 seconds=56.4
+epoch=5/6 train_loss=0.22915 val_loss=0.52002 seconds=56.3
+epoch=6/6 train_loss=0.18305 val_loss=0.52044 seconds=56.3
+Loading cached /root/autodl-tmp/iwildcam_replication/models/finetune/571dc49cacd9e17e9590_seed0.pt
+Fine-tuning swap: chain=1 step=0 seed=1 n=12000 recipe=571dc49cacd9e17e9590
+epoch=1/6 train_loss=1.74197 val_loss=0.89965 seconds=59.1
+epoch=2/6 train_loss=0.76133 val_loss=0.64351 seconds=56.0
+epoch=3/6 train_loss=0.48619 val_loss=0.57690 seconds=55.7
+epoch=4/6 train_loss=0.33405 val_loss=0.53385 seconds=56.1
+epoch=5/6 train_loss=0.23704 val_loss=0.50692 seconds=55.8
+epoch=6/6 train_loss=0.18453 val_loss=0.51033 seconds=55.4
+Fine-tuning swap: chain=1 step=0 seed=2 n=12000 recipe=571dc49cacd9e17e9590
+epoch=1/6 train_loss=1.71329 val_loss=0.87024 seconds=58.7
+epoch=2/6 train_loss=0.74243 val_loss=0.70385 seconds=55.9
+epoch=3/6 train_loss=0.48052 val_loss=0.59987 seconds=55.6
+epoch=4/6 train_loss=0.31672 val_loss=0.53905 seconds=55.8
+epoch=5/6 train_loss=0.22248 val_loss=0.51963 seconds=55.8
+epoch=6/6 train_loss=0.17217 val_loss=0.51363 seconds=56.2
+   stage  chain  step  source_location  target_location condition  seed  n_train  n_target  n_core_labels          recipe_hash  best_epoch  best_val_loss  accuracy  target_core_macro_recall  target_core_macro_f1
+finetune      0     0               26               54  baseline     0    12000      1938             13 18580fae6dd8c4d363d5           5       0.469323  0.531476                  0.479652              0.473307
+finetune      0     0               26               54  baseline     1    12000      1938             13 18580fae6dd8c4d363d5           5       0.506587  0.535604                  0.486590              0.467485
+finetune      0     0               26               54  baseline     2    12000      1938             13 18580fae6dd8c4d363d5           5       0.507990  0.506708                  0.458584              0.432755
+finetune      0     0               26               54      swap     0    12000      1938             13 e4825b64af01688130a4           5       0.505110  0.518060                  0.494802              0.492527
+finetune      0     0               26               54      swap     1    12000      1938             13 e4825b64af01688130a4           5       0.504324  0.583591                  0.488870              0.495882
+finetune      0     0               26               54      swap     2    12000      1938             13 e4825b64af01688130a4           4       0.520023  0.580495                  0.504590              0.484374
+finetune      1     0              162              117  baseline     0    12000      1324             12 18580fae6dd8c4d363d5           5       0.469323  0.575529                  0.409435              0.444572
+finetune      1     0              162              117  baseline     1    12000      1324             12 18580fae6dd8c4d363d5           5       0.506587  0.588369                  0.433694              0.447874
+finetune      1     0              162              117  baseline     2    12000      1324             12 18580fae6dd8c4d363d5           5       0.507990  0.584592                  0.434237              0.451308
+finetune      1     0              162              117      swap     0    12000      1324             12 571dc49cacd9e17e9590           5       0.476934  0.597432                  0.452096              0.472899
+finetune      1     0              162              117      swap     1    12000      1324             12 571dc49cacd9e17e9590           4       0.506923  0.586858                  0.451789              0.456784
+finetune      1     0              162              117      swap     2    12000      1324             12 571dc49cacd9e17e9590           5       0.513634  0.601208                  0.461449              0.495474
+   stage  chain  step  source_location  target_location  baseline_mean  swap_mean  mean_difference  min_seed_difference  max_seed_difference  bootstrap_ci_low  bootstrap_ci_high  swap_wins
+finetune      0     0               26               54       0.474942   0.496087         0.021145             0.002279             0.046006          0.006217           0.036311       True
+finetune      1     0              162              117       0.425789   0.455112         0.029323             0.018095             0.042661          0.011319           0.051715       True
+# iWildCam sequential replication — finetune
+
+- Primary metric: target-core macro recall.
+- Edges with positive three-seed mean: **2/2**.
+- Mean effect across edges: **+0.0252**.
+- Sequence-bootstrap 95% interval for the mean edge effect: **[+0.0136, +0.0387]**.
+- Design SHA-256: `c2992ac4c19519feb57c9d4cb8e82b49a651c3465222f62c89e52f7d141398cb`.
+
+The interval resamples camera sequences within each target location and preserves paired baseline/swap predictions. It is descriptive for this locked set of locations; it is not a population-randomized estimate over all possible camera sites.
+
+Saved /root/autodl-tmp/iwildcam_replication/results/finetune_edge_summary.csv, /root/autodl-tmp/iwildcam_replication/results/finetune_differences.png, and /root/autodl-tmp/iwildcam_replication/results/finetune_report.md
+
+End-to-end confirmation complete. Inspect:
+  /root/autodl-tmp/iwildcam_replication/results/finetune_report.md
+  /root/autodl-tmp/iwildcam_replication/results/finetune_edge_summary.csv
+  /root/autodl-tmp/iwildcam_replication/results/finetune_differences.png

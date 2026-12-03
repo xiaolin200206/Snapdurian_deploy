@@ -1,0 +1,10 @@
+setting,swap,positive_transitions,positive_pairs,mean,ci_low,ci_high
+"100 epochs, batch 1024 (main text)",preceding location,5/6,,0.0167,0.0058,0.0277
+"100 epochs, batch 1024 (main text)",other-chain locations,5/6,18/24,0.0114,0.0042,0.0186
+"100 epochs, batch 1024 (main text)","Pearson r, overlap vs effect (30 swaps)",,,0.22,,
+"100 epochs, batch 512",preceding location,5/6,,0.0172,0.0063,0.028
+"100 epochs, batch 512",other-chain locations,5/6,19/24,0.0107,0.0034,0.018
+"100 epochs, batch 512","Pearson r, overlap vs effect (30 swaps)",,,0.3,,
+"30 epochs, batch 512",preceding location,5/6,,0.0141,0.003,0.0253
+"30 epochs, batch 512",other-chain locations,6/6,20/24,0.011,0.0037,0.0182
+"30 epochs, batch 512","Pearson r, overlap vs effect (30 swaps)",,,0.15,,

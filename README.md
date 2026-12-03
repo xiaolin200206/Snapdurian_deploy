@@ -17,6 +17,14 @@ before the data it affects exist. If this README disagrees with the prelock plus
 [`results/summary.md`](results/summary.md). H1, H2 and H3 are supported; the pre-registered 640-vs-1280 rule did not favour 1280 (D6, D16). After the study the
 product moved to 1280 input from v4, as the base for later versions; this is a product decision outside the D6 rule (D17).
 
+## Second domain: iWildCam (retrospective, not pre-registered)
+
+[`iwildcam/`](iwildcam/) rebuilds the H3 comparison on camera traps with WILDS-iWildCam v2.0. Along two chains of
+four camera locations, 200 corpus images are swapped for 200 images of a new location, and the model is scored on
+the next location. A control repeats each swap with locations that were not chosen for it. This was designed after the
+durian results were known. Its code, frozen design, results and logs are all in that folder; see
+[`iwildcam/README.md`](iwildcam/README.md).
+
 ## Hypotheses (summary; exact criteria in the prelock and deviations)
 
 | | Prediction | Test data |
@@ -55,6 +63,7 @@ notebooks/       Colab: evaluator check against Ultralytics; training of version
                  exploratory checks and the site figure
 results/exploratory/  exploratory analyses for the paper (not pre-registered)
 results/<site>/  scores, bootstrap replicates, QC and per-photo app results; results/summary.md
+iwildcam/        retrospective iWildCam replication: code, design, results, logs
 data/, models/   local only (not committed): images, labels, ONNX files
 ```
 
