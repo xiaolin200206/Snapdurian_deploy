@@ -1,0 +1,1226 @@
+{
+  "budget": 200,
+  "corpus_size": 12000,
+  "corpus_val_size": 2000,
+  "created_unix": 1797132456,
+  "dataset": "WILDS-iWildCam v2.0",
+  "design_version": "iwildcam-sitepairs-v2",
+  "eligible_splits": [
+    "id_test",
+    "id_val",
+    "train"
+  ],
+  "excluded_official_ood_splits": [
+    "val",
+    "test"
+  ],
+  "metadata_sha256": "1886a57eddee108aeaabc9d4b79562374baee1b79d37dd782aa1a26a6d4706b6",
+  "min_corpus_per_core": 50,
+  "n_eligible": 61,
+  "pool": [
+    230,
+    54,
+    26,
+    221,
+    296,
+    307,
+    2,
+    255,
+    46,
+    117,
+    63,
+    102,
+    304,
+    118,
+    286,
+    168,
+    259,
+    262,
+    23,
+    294,
+    295,
+    235,
+    162,
+    5,
+    160,
+    186,
+    232,
+    205,
+    158,
+    6
+  ],
+  "primary_metric": "covered_core_macro_recall",
+  "secondary_metric": "core_macro_recall",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "selection_uses_model_results": false,
+  "sites": [
+    {
+      "adapt_labels": [
+        0,
+        4,
+        6,
+        8,
+        146,
+        147,
+        149,
+        153
+      ],
+      "core_labels": [
+        4,
+        6,
+        8,
+        146,
+        147,
+        149,
+        153
+      ],
+      "covered_core_labels": [
+        4,
+        6,
+        8,
+        146,
+        147,
+        149,
+        153
+      ],
+      "location": 230,
+      "n_adapt": 200,
+      "n_eval_sequences": 276,
+      "n_evaluation": 2212
+    },
+    {
+      "adapt_labels": [
+        0,
+        2,
+        4,
+        8,
+        12,
+        15,
+        17,
+        20,
+        89,
+        145,
+        146,
+        147,
+        148,
+        149,
+        152,
+        153,
+        172
+      ],
+      "core_labels": [
+        2,
+        4,
+        8,
+        12,
+        15,
+        17,
+        89,
+        145,
+        146,
+        147,
+        148,
+        149,
+        153
+      ],
+      "covered_core_labels": [
+        2,
+        4,
+        8,
+        15,
+        17,
+        145,
+        146,
+        147,
+        148,
+        149,
+        153
+      ],
+      "location": 54,
+      "n_adapt": 200,
+      "n_eval_sequences": 279,
+      "n_evaluation": 1938
+    },
+    {
+      "adapt_labels": [
+        2,
+        4,
+        6,
+        8,
+        15,
+        17,
+        87,
+        145,
+        146,
+        147,
+        148,
+        149,
+        155,
+        156,
+        176
+      ],
+      "core_labels": [
+        0,
+        2,
+        4,
+        8,
+        15,
+        17,
+        145,
+        146,
+        147,
+        148,
+        149,
+        153,
+        155
+      ],
+      "covered_core_labels": [
+        0,
+        2,
+        4,
+        8,
+        15,
+        17,
+        145,
+        146,
+        147,
+        148,
+        149,
+        153
+      ],
+      "location": 26,
+      "n_adapt": 200,
+      "n_eval_sequences": 262,
+      "n_evaluation": 1931
+    },
+    {
+      "adapt_labels": [
+        0,
+        2,
+        4,
+        8,
+        15,
+        89,
+        145,
+        146,
+        147,
+        148,
+        172
+      ],
+      "core_labels": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        15,
+        89,
+        145,
+        146,
+        147,
+        148,
+        172
+      ],
+      "covered_core_labels": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        15,
+        145,
+        146,
+        147,
+        148
+      ],
+      "location": 221,
+      "n_adapt": 200,
+      "n_eval_sequences": 205,
+      "n_evaluation": 1865
+    },
+    {
+      "adapt_labels": [
+        0,
+        4,
+        8,
+        9,
+        12,
+        15,
+        17,
+        20,
+        87,
+        89,
+        146,
+        147,
+        149,
+        152,
+        153,
+        154
+      ],
+      "core_labels": [
+        0,
+        4,
+        15,
+        17,
+        20,
+        87,
+        89,
+        145,
+        146,
+        147,
+        149,
+        152,
+        153,
+        154
+      ],
+      "covered_core_labels": [
+        0,
+        4,
+        15,
+        17,
+        87,
+        145,
+        146,
+        147,
+        149,
+        152,
+        153
+      ],
+      "location": 296,
+      "n_adapt": 200,
+      "n_eval_sequences": 224,
+      "n_evaluation": 1776
+    },
+    {
+      "adapt_labels": [
+        0,
+        4,
+        8,
+        15,
+        89,
+        145,
+        146,
+        147,
+        149,
+        153,
+        172,
+        177
+      ],
+      "core_labels": [
+        0,
+        4,
+        8,
+        15,
+        145,
+        146,
+        147,
+        149,
+        153,
+        172
+      ],
+      "covered_core_labels": [
+        0,
+        4,
+        8,
+        15,
+        145,
+        146,
+        147,
+        149,
+        153
+      ],
+      "location": 307,
+      "n_adapt": 200,
+      "n_eval_sequences": 223,
+      "n_evaluation": 1773
+    },
+    {
+      "adapt_labels": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        15,
+        87,
+        90,
+        145,
+        146,
+        147,
+        151,
+        152,
+        153
+      ],
+      "core_labels": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        15,
+        82,
+        90,
+        145,
+        146,
+        147,
+        151,
+        153
+      ],
+      "covered_core_labels": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        15,
+        145,
+        146,
+        147,
+        151,
+        153
+      ],
+      "location": 2,
+      "n_adapt": 200,
+      "n_eval_sequences": 258,
+      "n_evaluation": 1743
+    },
+    {
+      "adapt_labels": [
+        0,
+        2,
+        4,
+        8,
+        15,
+        39,
+        89,
+        146,
+        147,
+        149,
+        153,
+        172
+      ],
+      "core_labels": [
+        2,
+        4,
+        8,
+        15,
+        89,
+        146,
+        147,
+        149,
+        153,
+        172
+      ],
+      "covered_core_labels": [
+        2,
+        4,
+        8,
+        15,
+        146,
+        147,
+        149,
+        153
+      ],
+      "location": 255,
+      "n_adapt": 200,
+      "n_eval_sequences": 217,
+      "n_evaluation": 1619
+    },
+    {
+      "adapt_labels": [
+        0,
+        68
+      ],
+      "core_labels": [
+        0,
+        68
+      ],
+      "covered_core_labels": [
+        0,
+        68
+      ],
+      "location": 46,
+      "n_adapt": 200,
+      "n_eval_sequences": 311,
+      "n_evaluation": 1295
+    },
+    {
+      "adapt_labels": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        15,
+        20,
+        39,
+        87,
+        89,
+        90,
+        145,
+        146,
+        147,
+        149,
+        150,
+        153,
+        172
+      ],
+      "core_labels": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        15,
+        90,
+        145,
+        146,
+        147,
+        149,
+        172
+      ],
+      "covered_core_labels": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        15,
+        145,
+        146,
+        147,
+        149
+      ],
+      "location": 117,
+      "n_adapt": 200,
+      "n_eval_sequences": 172,
+      "n_evaluation": 1324
+    },
+    {
+      "adapt_labels": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        15,
+        39,
+        87,
+        89,
+        145,
+        146,
+        147,
+        149,
+        152,
+        172
+      ],
+      "core_labels": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        15,
+        17,
+        89,
+        145,
+        146,
+        147,
+        152,
+        172
+      ],
+      "covered_core_labels": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        15,
+        17,
+        145,
+        146,
+        147,
+        152
+      ],
+      "location": 63,
+      "n_adapt": 200,
+      "n_eval_sequences": 191,
+      "n_evaluation": 1256
+    },
+    {
+      "adapt_labels": [
+        1,
+        2,
+        4,
+        8,
+        15,
+        39,
+        89,
+        145,
+        146,
+        147,
+        153,
+        172,
+        173,
+        177
+      ],
+      "core_labels": [
+        0,
+        2,
+        4,
+        8,
+        15,
+        39,
+        89,
+        145,
+        146,
+        147,
+        153
+      ],
+      "covered_core_labels": [
+        0,
+        2,
+        4,
+        8,
+        15,
+        145,
+        146,
+        147,
+        153
+      ],
+      "location": 102,
+      "n_adapt": 200,
+      "n_eval_sequences": 176,
+      "n_evaluation": 1197
+    },
+    {
+      "adapt_labels": [
+        0,
+        32,
+        36,
+        47,
+        48,
+        49,
+        52,
+        95
+      ],
+      "core_labels": [
+        0,
+        36,
+        49,
+        52,
+        95
+      ],
+      "covered_core_labels": [
+        0,
+        36,
+        49,
+        52,
+        95
+      ],
+      "location": 304,
+      "n_adapt": 200,
+      "n_eval_sequences": 314,
+      "n_evaluation": 1228
+    },
+    {
+      "adapt_labels": [
+        1,
+        2,
+        9,
+        17,
+        87,
+        89,
+        147,
+        149,
+        152,
+        153,
+        173,
+        177,
+        178
+      ],
+      "core_labels": [
+        1,
+        2,
+        8,
+        9,
+        17,
+        87,
+        147,
+        149,
+        152,
+        153,
+        173,
+        177
+      ],
+      "covered_core_labels": [
+        1,
+        2,
+        8,
+        17,
+        87,
+        147,
+        149,
+        152,
+        153
+      ],
+      "location": 118,
+      "n_adapt": 200,
+      "n_eval_sequences": 182,
+      "n_evaluation": 1140
+    },
+    {
+      "adapt_labels": [
+        1,
+        8,
+        146,
+        147,
+        148,
+        149,
+        153,
+        155
+      ],
+      "core_labels": [
+        1,
+        8,
+        146,
+        147,
+        148,
+        149,
+        153,
+        155
+      ],
+      "covered_core_labels": [
+        1,
+        8,
+        146,
+        147,
+        148,
+        149,
+        153
+      ],
+      "location": 286,
+      "n_adapt": 200,
+      "n_eval_sequences": 181,
+      "n_evaluation": 1123
+    },
+    {
+      "adapt_labels": [
+        0,
+        8,
+        15,
+        87,
+        145,
+        146,
+        147,
+        148,
+        149,
+        151,
+        153,
+        155,
+        156
+      ],
+      "core_labels": [
+        4,
+        39,
+        145,
+        146,
+        147,
+        149,
+        151,
+        153
+      ],
+      "covered_core_labels": [
+        4,
+        145,
+        146,
+        147,
+        149,
+        151,
+        153
+      ],
+      "location": 168,
+      "n_adapt": 200,
+      "n_eval_sequences": 105,
+      "n_evaluation": 1040
+    },
+    {
+      "adapt_labels": [
+        2,
+        4,
+        6,
+        8,
+        145,
+        147,
+        148,
+        149,
+        151,
+        153,
+        155
+      ],
+      "core_labels": [
+        2,
+        6,
+        8,
+        145,
+        147,
+        148,
+        149,
+        151,
+        153,
+        155,
+        174
+      ],
+      "covered_core_labels": [
+        2,
+        6,
+        8,
+        145,
+        147,
+        148,
+        149,
+        151,
+        153
+      ],
+      "location": 259,
+      "n_adapt": 200,
+      "n_eval_sequences": 126,
+      "n_evaluation": 933
+    },
+    {
+      "adapt_labels": [
+        1,
+        2,
+        8,
+        17,
+        89,
+        147,
+        148,
+        151,
+        152,
+        153,
+        156
+      ],
+      "core_labels": [
+        0,
+        1,
+        2,
+        8,
+        17,
+        152,
+        153,
+        177
+      ],
+      "covered_core_labels": [
+        0,
+        1,
+        2,
+        8,
+        17,
+        152,
+        153
+      ],
+      "location": 262,
+      "n_adapt": 200,
+      "n_eval_sequences": 138,
+      "n_evaluation": 959
+    },
+    {
+      "adapt_labels": [
+        0,
+        27,
+        32,
+        36,
+        49,
+        52,
+        95,
+        96
+      ],
+      "core_labels": [
+        0,
+        32,
+        36,
+        52,
+        96
+      ],
+      "covered_core_labels": [
+        0,
+        32,
+        36,
+        52,
+        96
+      ],
+      "location": 23,
+      "n_adapt": 200,
+      "n_eval_sequences": 148,
+      "n_evaluation": 891
+    },
+    {
+      "adapt_labels": [
+        0,
+        8,
+        87,
+        89,
+        145,
+        147,
+        149,
+        151,
+        153,
+        155,
+        173
+      ],
+      "core_labels": [
+        6,
+        87,
+        89,
+        149,
+        151,
+        153,
+        155
+      ],
+      "covered_core_labels": [
+        6,
+        87,
+        149,
+        151,
+        153
+      ],
+      "location": 294,
+      "n_adapt": 200,
+      "n_eval_sequences": 134,
+      "n_evaluation": 881
+    },
+    {
+      "adapt_labels": [
+        4,
+        8,
+        15,
+        146,
+        147,
+        148,
+        151,
+        153,
+        172
+      ],
+      "core_labels": [
+        2,
+        4,
+        8,
+        15,
+        146,
+        147,
+        148,
+        151,
+        153
+      ],
+      "covered_core_labels": [
+        2,
+        4,
+        8,
+        15,
+        146,
+        147,
+        148,
+        151,
+        153
+      ],
+      "location": 295,
+      "n_adapt": 200,
+      "n_eval_sequences": 136,
+      "n_evaluation": 832
+    },
+    {
+      "adapt_labels": [
+        0,
+        47
+      ],
+      "core_labels": [
+        0,
+        47
+      ],
+      "covered_core_labels": [
+        0,
+        47
+      ],
+      "location": 235,
+      "n_adapt": 200,
+      "n_eval_sequences": 167,
+      "n_evaluation": 805
+    },
+    {
+      "adapt_labels": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        15,
+        89,
+        145,
+        146,
+        147,
+        172,
+        178
+      ],
+      "core_labels": [
+        2,
+        4,
+        6,
+        8,
+        15,
+        89,
+        146,
+        147,
+        148,
+        153,
+        172,
+        178
+      ],
+      "covered_core_labels": [
+        2,
+        4,
+        6,
+        8,
+        15,
+        146,
+        147,
+        148,
+        153
+      ],
+      "location": 162,
+      "n_adapt": 200,
+      "n_eval_sequences": 82,
+      "n_evaluation": 786
+    },
+    {
+      "adapt_labels": [
+        0,
+        24,
+        28,
+        32,
+        36,
+        48,
+        96
+      ],
+      "core_labels": [
+        0,
+        24,
+        28,
+        36,
+        48
+      ],
+      "covered_core_labels": [
+        0,
+        24,
+        28,
+        36,
+        48
+      ],
+      "location": 5,
+      "n_adapt": 200,
+      "n_eval_sequences": 100,
+      "n_evaluation": 735
+    },
+    {
+      "adapt_labels": [
+        1,
+        2,
+        6,
+        8,
+        15,
+        84,
+        89,
+        145,
+        146,
+        147,
+        148,
+        149,
+        151,
+        152,
+        153
+      ],
+      "core_labels": [
+        1,
+        2,
+        6,
+        15,
+        84,
+        145,
+        146,
+        147,
+        149,
+        151,
+        153
+      ],
+      "covered_core_labels": [
+        1,
+        2,
+        6,
+        15,
+        145,
+        146,
+        147,
+        149,
+        151,
+        153
+      ],
+      "location": 160,
+      "n_adapt": 200,
+      "n_eval_sequences": 84,
+      "n_evaluation": 723
+    },
+    {
+      "adapt_labels": [
+        33,
+        53,
+        114,
+        115,
+        116,
+        118,
+        120,
+        137
+      ],
+      "core_labels": [
+        33,
+        53,
+        114,
+        116,
+        120
+      ],
+      "covered_core_labels": [
+        33,
+        53,
+        114,
+        116,
+        120
+      ],
+      "location": 186,
+      "n_adapt": 200,
+      "n_eval_sequences": 122,
+      "n_evaluation": 743
+    },
+    {
+      "adapt_labels": [
+        0,
+        28,
+        36,
+        52,
+        95
+      ],
+      "core_labels": [
+        0,
+        28,
+        36,
+        52
+      ],
+      "covered_core_labels": [
+        0,
+        28,
+        36,
+        52
+      ],
+      "location": 232,
+      "n_adapt": 200,
+      "n_eval_sequences": 178,
+      "n_evaluation": 664
+    },
+    {
+      "adapt_labels": [
+        0,
+        32,
+        36,
+        41,
+        47
+      ],
+      "core_labels": [
+        0,
+        32,
+        36,
+        47
+      ],
+      "covered_core_labels": [
+        0,
+        32,
+        36,
+        47
+      ],
+      "location": 205,
+      "n_adapt": 200,
+      "n_eval_sequences": 90,
+      "n_evaluation": 695
+    },
+    {
+      "adapt_labels": [
+        0,
+        65,
+        72
+      ],
+      "core_labels": [
+        0,
+        72
+      ],
+      "covered_core_labels": [
+        0,
+        72
+      ],
+      "location": 158,
+      "n_adapt": 200,
+      "n_eval_sequences": 182,
+      "n_evaluation": 641
+    },
+    {
+      "adapt_labels": [
+        0,
+        2,
+        4,
+        8,
+        15,
+        87,
+        88,
+        147,
+        172
+      ],
+      "core_labels": [
+        2,
+        4,
+        8,
+        15,
+        87,
+        147
+      ],
+      "covered_core_labels": [
+        2,
+        4,
+        8,
+        15,
+        87,
+        147
+      ],
+      "location": 6,
+      "n_adapt": 200,
+      "n_eval_sequences": 107,
+      "n_evaluation": 613
+    }
+  ],
+  "uncovered_core_labels": {
+    "12": 7,
+    "154": 0,
+    "155": 2,
+    "172": 3,
+    "173": 8,
+    "174": 0,
+    "177": 5,
+    "178": 7,
+    "20": 1,
+    "39": 0,
+    "82": 2,
+    "84": 0,
+    "89": 1,
+    "9": 3,
+    "90": 7
+  }
+}

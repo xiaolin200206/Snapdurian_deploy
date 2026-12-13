@@ -4,3 +4,5 @@ sites/**/*.json -text
 sites/**/*.txt -text
 sites/**/*.csv -text
 results/** -text
+
+iwildcam/design_pairs/** -text
