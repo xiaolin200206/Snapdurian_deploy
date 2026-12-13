@@ -1,0 +1,16 @@
+Reusing 17081 embeddings; extracting 38280 new images.
+  batch 0/599
+  batch 50/599
+  batch 100/599
+  batch 150/599
+  batch 200/599
+  batch 250/599
+  batch 300/599
+  batch 350/599
+  batch 400/599
+  batch 450/599
+  batch 500/599
+  batch 550/599
+/root/autodl-tmp/iwildcam_replication/code/iwildcam_replication/iwildcam_sitepairs.py:178: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  payload = dict(features=torch.cat(have_x)[order], sample_ids=ids[order], labels=torch.as_tensor(lab),
+Saved (55361, 2048) to /root/autodl-tmp/iwildcam_replication/features/resnet50_imagenet_v2_448_pairs.pt (SHA-256 0ea057d4d96e9e2c6dde14394d5c6798b7c22b34e6cec5c17d0ee2ed9bcb11a6)

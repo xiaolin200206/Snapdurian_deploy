@@ -111,3 +111,26 @@ figures/fig_iwc.py             paper Fig. 3 (python fig_iwc.py ../results ../des
 3. Run `run_pipeline.sh`, then `run_finetune.sh`, then `run_converged.sh`.
 
 One GPU is enough. Feature extraction is the slow step. The linear heads take minutes.
+
+## Site-pair analysis (pre-registered)
+
+The site swap applied to every ordered pair of the 30 largest eligible in-distribution locations (870 pairs).
+The design (`design_pairs/`, SHA-256 `35236819993a0eccb5ab8f4bd855e3bfeb8b470911ecd04fcbb4e63115ea1326`),
+the analysis plan (`code/SITEPAIRS_ANALYSIS_PLAN.md`) and the script (`code/iwildcam_sitepairs.py`) were committed in
+`197a218` (13 December 2026, 11:32 UTC+8) before any model of this analysis was trained.
+
+- Corpus: 12,000 training and 2,000 validation images from in-distribution locations outside the pool.
+- Baseline: the corpus. Swap(s): corpus minus 200 images (hash of s) plus 200 adaptation images of s.
+- 93 linear heads (baseline + 30 swaps, seeds 0–2), scored on the evaluation half of every other pool location.
+- Primary metric: macro recall over the target's core species with at least 50 corpus images.
+
+Run: `bash code/run_sitepairs.sh prepare`, commit `design_pairs/`, then `bash code/run_sitepairs.sh run`.
+
+Results (`results_pairs/pairs_report.md`, primary metric):
+
+- Mean effect over 870 pairs: +0.0118 (95% two-way cluster bootstrap +0.0063 to +0.0181); 23 of 30 targets gain on average.
+- Species overlap is the strongest predictor (Spearman 0.52; +0.0121 per SD with target fixed effects, +0.0081 to +0.0174).
+- Choosing the source with the highest species overlap: +0.0342 (+0.0226 to +0.0461), +0.0224 above a random new site.
+- Choosing the most visually similar source (label-free): +0.0247 (+0.0089 to +0.0396).
+- Choosing the source most different from the corpus: −0.0019 (−0.0035 to −0.0003).
+- Best source in hindsight (upper bound): +0.0654.

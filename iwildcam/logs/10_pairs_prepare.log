@@ -1,0 +1,4 @@
+61 eligible locations; pool keeps 30: [230, 54, 26, 221, 296, 307, 2, 255, 46, 117, 63, 102, 304, 118, 286, 168, 259, 262, 23, 294, 295, 235, 162, 5, 160, 186, 232, 205, 158, 6]
+Universe: 55361 rows; pairs: 870
+Design SHA-256: 35236819993a0eccb5ab8f4bd855e3bfeb8b470911ecd04fcbb4e63115ea1326
+Commit design_pairs/ and the analysis plan before running train.
