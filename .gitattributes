@@ -6,3 +6,5 @@ sites/**/*.csv -text
 results/** -text
 
 iwildcam/design_pairs/** -text
+
+iwildcam/design_species/** -text
