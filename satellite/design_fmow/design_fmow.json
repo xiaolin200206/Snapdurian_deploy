@@ -1,0 +1,5990 @@
+{
+ "archive_size": 12000,
+ "categories": [
+  "airport",
+  "airport_hangar",
+  "airport_terminal",
+  "amusement_park",
+  "aquaculture",
+  "archaeological_site",
+  "barn",
+  "border_checkpoint",
+  "burial_site",
+  "car_dealership",
+  "construction_site",
+  "crop_field",
+  "dam",
+  "debris_or_rubble",
+  "educational_institution",
+  "electric_substation",
+  "factory_or_powerplant",
+  "fire_station",
+  "flooded_road",
+  "fountain",
+  "gas_station",
+  "golf_course",
+  "ground_transportation_station",
+  "helipad",
+  "hospital",
+  "impoverished_settlement",
+  "interchange",
+  "lake_or_pond",
+  "lighthouse",
+  "military_facility",
+  "multi-unit_residential",
+  "nuclear_powerplant",
+  "office_building",
+  "oil_or_gas_facility",
+  "park",
+  "parking_lot_or_garage",
+  "place_of_worship",
+  "police_station",
+  "port",
+  "prison",
+  "race_track",
+  "railway_bridge",
+  "recreational_facility",
+  "road_bridge",
+  "runway",
+  "shipyard",
+  "shopping_mall",
+  "single-unit_residential",
+  "smokestack",
+  "solar_farm",
+  "space_facility",
+  "stadium",
+  "storage_tank",
+  "surface_mine",
+  "swimming_pool",
+  "toll_booth",
+  "tower",
+  "tunnel_opening",
+  "waste_disposal",
+  "water_treatment_facility",
+  "wind_farm",
+  "zoo"
+ ],
+ "draws": [
+  {
+   "archive": [
+    "AFG",
+    "AGO",
+    "ALB",
+    "AND",
+    "ARG",
+    "AUT",
+    "BDI",
+    "BEN",
+    "BRB",
+    "BRN",
+    "CA-",
+    "CAF",
+    "CAN",
+    "CHN",
+    "CMR",
+    "COD",
+    "COG",
+    "CPV",
+    "CRI",
+    "CUB",
+    "DJI",
+    "DMA",
+    "DOM",
+    "DZA",
+    "ECU",
+    "EST",
+    "ETH",
+    "FIN",
+    "GBR",
+    "GEO",
+    "GNQ",
+    "GRC",
+    "HUN",
+    "IOT",
+    "IRQ",
+    "JAM",
+    "KGZ",
+    "KHM",
+    "KO-",
+    "LBR",
+    "LSO",
+    "LUX",
+    "MCO",
+    "MDA",
+    "MDG",
+    "MHL",
+    "MLI",
+    "MLT",
+    "MNG",
+    "MOZ",
+    "NCL",
+    "NPL",
+    "NZL",
+    "PER",
+    "PHL",
+    "PNG",
+    "PRI",
+    "PRK",
+    "PRT",
+    "PRY",
+    "REU",
+    "SGP",
+    "SHN",
+    "SLE",
+    "SLV",
+    "SOM",
+    "SVN",
+    "SWZ",
+    "SYR",
+    "TCA",
+    "TJK",
+    "TON",
+    "TTO",
+    "TUR",
+    "TWN",
+    "UKR",
+    "URY",
+    "VGB",
+    "VIR",
+    "VNM",
+    "VUT",
+    "YEM",
+    "ZAF"
+   ],
+   "categories": [
+    {
+     "category": 0,
+     "levels": [
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "COL",
+      "SAU",
+      "LBY",
+      "SSD"
+     ]
+    },
+    {
+     "category": 2,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "VEN",
+      "RUS",
+      "NLD",
+      "IRN"
+     ]
+    },
+    {
+     "category": 3,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 13,
+     "new_countries": [
+      "RUS",
+      "FRA",
+      "VEN",
+      "COL"
+     ]
+    },
+    {
+     "category": 4,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "FRA",
+      "IRN",
+      "FRA",
+      "IRN"
+     ]
+    },
+    {
+     "category": 5,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "FRA",
+      "RUS",
+      "TUN",
+      "IRN"
+     ]
+    },
+    {
+     "category": 6,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "CZE",
+      "FRA",
+      "JPN",
+      "NLD"
+     ]
+    },
+    {
+     "category": 7,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "RUS",
+      "BWA",
+      "VEN",
+      "IRN"
+     ]
+    },
+    {
+     "category": 10,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "JPN",
+      "AUS",
+      "RUS",
+      "FRA"
+     ]
+    },
+    {
+     "category": 13,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "RUS",
+      "JPN",
+      "RUS",
+      "JPN"
+     ]
+    },
+    {
+     "category": 17,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "CZE",
+      "FRA",
+      "NLD",
+      "RUS"
+     ]
+    },
+    {
+     "category": 18,
+     "levels": [
+      1,
+      2
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "JPN",
+      "AUS",
+      "JPN",
+      "AUS"
+     ]
+    },
+    {
+     "category": 20,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "COL",
+      "FRA",
+      "JPN",
+      "NLD"
+     ]
+    },
+    {
+     "category": 21,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "FRA",
+      "IRL",
+      "NLD",
+      "AUS"
+     ]
+    },
+    {
+     "category": 23,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "RUS",
+      "OMN",
+      "AUS",
+      "VEN"
+     ]
+    },
+    {
+     "category": 24,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "IRN",
+      "HKG",
+      "RUS",
+      "NGA"
+     ]
+    },
+    {
+     "category": 26,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "FRA",
+      "JPN",
+      "NLD",
+      "FRA"
+     ]
+    },
+    {
+     "category": 28,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "RUS",
+      "FRA",
+      "NLD",
+      "AUS"
+     ]
+    },
+    {
+     "category": 32,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "AUS",
+      "CZE",
+      "IRL",
+      "JPN"
+     ]
+    },
+    {
+     "category": 33,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "SSD",
+      "RUS",
+      "IRN",
+      "TUN"
+     ]
+    },
+    {
+     "category": 35,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 19,
+     "new_countries": [
+      "CZE",
+      "VEN",
+      "NLD",
+      "JPN"
+     ]
+    },
+    {
+     "category": 38,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "NLD",
+      "IRN",
+      "JPN",
+      "LBY"
+     ]
+    },
+    {
+     "category": 39,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "RUS",
+      "JPN",
+      "NLD",
+      "FRA"
+     ]
+    },
+    {
+     "category": 41,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "FRA",
+      "CZE",
+      "AUS",
+      "NLD"
+     ]
+    },
+    {
+     "category": 44,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "RUS",
+      "NGA",
+      "FRA",
+      "SEN"
+     ]
+    },
+    {
+     "category": 48,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "CZE",
+      "LTU",
+      "RUS",
+      "CZE"
+     ]
+    },
+    {
+     "category": 52,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "NLD",
+      "RUS",
+      "IRN",
+      "FRA"
+     ]
+    },
+    {
+     "category": 56,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "NLD",
+      "KEN",
+      "AUS",
+      "NGA"
+     ]
+    },
+    {
+     "category": 58,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "RUS",
+      "FRA",
+      "SWE",
+      "DNK"
+     ]
+    },
+    {
+     "category": 61,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 3,
+     "new_countries": [
+      "JPN",
+      "AUS",
+      "FRA",
+      "JPN"
+     ]
+    }
+   ],
+   "draw": 0,
+   "partition": 370,
+   "target": [
+    "ABW",
+    "AIA",
+    "ANT",
+    "ARE",
+    "ATG",
+    "AZE",
+    "BEL",
+    "BFA",
+    "BGD",
+    "BGR",
+    "BHR",
+    "BHS",
+    "BLR",
+    "BLZ",
+    "BMU",
+    "BOL",
+    "BRA",
+    "BTN",
+    "CHE",
+    "CHL",
+    "CIV",
+    "DEU",
+    "EGY",
+    "ESH",
+    "ESP",
+    "FLK",
+    "GAB",
+    "GIB",
+    "GLP",
+    "GMB",
+    "GTM",
+    "GUF",
+    "GUY",
+    "HND",
+    "HRV",
+    "HTI",
+    "IDN",
+    "IND",
+    "ISL",
+    "ISR",
+    "ITA",
+    "JOR",
+    "KAZ",
+    "KNA",
+    "KOR",
+    "LBN",
+    "LCA",
+    "LKA",
+    "LVA",
+    "MAR",
+    "MDV",
+    "MEX",
+    "MKD",
+    "MMR",
+    "MRT",
+    "MSR",
+    "MTQ",
+    "MYS",
+    "NAM",
+    "NIC",
+    "NOR",
+    "PAK",
+    "PAN",
+    "POL",
+    "PSE",
+    "PYF",
+    "QAT",
+    "ROU",
+    "RWA",
+    "SDN",
+    "SRB",
+    "STP",
+    "SUR",
+    "SVK",
+    "TCD",
+    "TGO",
+    "TKM",
+    "USA",
+    "UZB",
+    "VCT",
+    "WSM"
+   ],
+   "visit": [
+    "ARM",
+    "AUS",
+    "BIH",
+    "BWA",
+    "COL",
+    "CYP",
+    "CZE",
+    "DNK",
+    "ERI",
+    "FJI",
+    "FRA",
+    "GHA",
+    "GIN",
+    "GNB",
+    "GRD",
+    "HKG",
+    "IRL",
+    "IRN",
+    "JPN",
+    "KEN",
+    "KWT",
+    "LAO",
+    "LBY",
+    "LTU",
+    "MAC",
+    "MNE",
+    "NER",
+    "NGA",
+    "NLD",
+    "OMN",
+    "RUS",
+    "SAU",
+    "SEN",
+    "SSD",
+    "SWE",
+    "THA",
+    "TUN",
+    "TZA",
+    "UGA",
+    "VAT",
+    "VEN",
+    "ZMB",
+    "ZWE"
+   ]
+  },
+  {
+   "archive": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "AND",
+    "AUS",
+    "AUT",
+    "BDI",
+    "BHS",
+    "BLR",
+    "BRA",
+    "BRN",
+    "BWA",
+    "CA-",
+    "CHL",
+    "CMR",
+    "CRI",
+    "DJI",
+    "DNK",
+    "EGY",
+    "ERI",
+    "ESH",
+    "ESP",
+    "EST",
+    "FLK",
+    "GAB",
+    "GIB",
+    "GIN",
+    "GLP",
+    "GMB",
+    "GRC",
+    "GRD",
+    "GTM",
+    "GUF",
+    "HKG",
+    "HRV",
+    "HUN",
+    "IND",
+    "IRQ",
+    "ISR",
+    "ITA",
+    "JAM",
+    "KNA",
+    "KWT",
+    "LBN",
+    "LKA",
+    "LVA",
+    "MTQ",
+    "MYS",
+    "NGA",
+    "NOR",
+    "NPL",
+    "NZL",
+    "OMN",
+    "PAK",
+    "PER",
+    "PHL",
+    "PRI",
+    "PSE",
+    "REU",
+    "ROU",
+    "RUS",
+    "RWA",
+    "SDN",
+    "SHN",
+    "SLV",
+    "SOM",
+    "STP",
+    "SUR",
+    "SVN",
+    "SWE",
+    "SWZ",
+    "THA",
+    "TKM",
+    "TTO",
+    "TUN",
+    "TUR",
+    "TWN",
+    "TZA",
+    "USA",
+    "UZB",
+    "VEN",
+    "VGB",
+    "VIR",
+    "VNM",
+    "YEM",
+    "ZMB"
+   ],
+   "categories": [
+    {
+     "category": 1,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "ARG",
+      "BEL",
+      "BOL",
+      "FRA"
+     ]
+    },
+    {
+     "category": 8,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "CZE",
+      "NLD",
+      "BEL",
+      "BOL"
+     ]
+    },
+    {
+     "category": 9,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "FRA",
+      "CZE",
+      "LUX",
+      "BEL"
+     ]
+    },
+    {
+     "category": 11,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 31,
+     "new_countries": [
+      "NLD",
+      "BOL",
+      "LUX",
+      "UGA"
+     ]
+    },
+    {
+     "category": 12,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "PRK",
+      "FRA",
+      "ARG",
+      "PRK"
+     ]
+    },
+    {
+     "category": 14,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 12,
+     "new_countries": [
+      "DZA",
+      "FRA",
+      "ARG",
+      "ARE"
+     ]
+    },
+    {
+     "category": 15,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "FRA",
+      "ARE",
+      "FRA",
+      "ARE"
+     ]
+    },
+    {
+     "category": 16,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "FRA",
+      "CZE",
+      "NLD",
+      "ARG"
+     ]
+    },
+    {
+     "category": 19,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "CZE",
+      "FRA",
+      "PRT",
+      "DZA"
+     ]
+    },
+    {
+     "category": 22,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 15,
+     "new_countries": [
+      "DZA",
+      "PRT",
+      "FRA",
+      "CZE"
+     ]
+    },
+    {
+     "category": 25,
+     "levels": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "KEN",
+      "HTI",
+      "KEN",
+      "HTI"
+     ]
+    },
+    {
+     "category": 27,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "FRA",
+      "BGD",
+      "FRA",
+      "BGD"
+     ]
+    },
+    {
+     "category": 29,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "CHE",
+      "KOR",
+      "PRK",
+      "FRA"
+     ]
+    },
+    {
+     "category": 30,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "LBY",
+      "KEN",
+      "PRK",
+      "DZA"
+     ]
+    },
+    {
+     "category": 34,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "ARG",
+      "BEL",
+      "FRA",
+      "ARG"
+     ]
+    },
+    {
+     "category": 36,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 24,
+     "new_countries": [
+      "NLD",
+      "KOR",
+      "PRY",
+      "BOL"
+     ]
+    },
+    {
+     "category": 37,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "ARE",
+      "CHE",
+      "KOR",
+      "FRA"
+     ]
+    },
+    {
+     "category": 40,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "FRA",
+      "NLD",
+      "BOL",
+      "ARG"
+     ]
+    },
+    {
+     "category": 42,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 17,
+     "new_countries": [
+      "DZA",
+      "FRA",
+      "BOL",
+      "PRT"
+     ]
+    },
+    {
+     "category": 43,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "CZE",
+      "ARG",
+      "KOR",
+      "NLD"
+     ]
+    },
+    {
+     "category": 46,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 12,
+     "new_countries": [
+      "ARE",
+      "NLD",
+      "PRT",
+      "FRA"
+     ]
+    },
+    {
+     "category": 47,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "KEN",
+      "LBY",
+      "DZA",
+      "BEL"
+     ]
+    },
+    {
+     "category": 49,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "FRA",
+      "CZE",
+      "BEL",
+      "FRA"
+     ]
+    },
+    {
+     "category": 51,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "DZA",
+      "ARG",
+      "BOL",
+      "PRT"
+     ]
+    },
+    {
+     "category": 53,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 14,
+     "new_countries": [
+      "BEL",
+      "PRT",
+      "DZA",
+      "CHE"
+     ]
+    },
+    {
+     "category": 54,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "ARE",
+      "ARG",
+      "FRA",
+      "PRT"
+     ]
+    },
+    {
+     "category": 55,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "FRA",
+      "ARG",
+      "KOR",
+      "PRT"
+     ]
+    },
+    {
+     "category": 57,
+     "levels": [
+      1
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "KOR",
+      "PRK",
+      "KOR",
+      "PRK"
+     ]
+    },
+    {
+     "category": 59,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "FRA",
+      "ARG",
+      "BEL",
+      "NLD"
+     ]
+    },
+    {
+     "category": 60,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 12,
+     "new_countries": [
+      "ARG",
+      "BEL",
+      "NLD",
+      "FRA"
+     ]
+    }
+   ],
+   "draw": 1,
+   "partition": 210,
+   "target": [
+    "AFG",
+    "ANT",
+    "ATG",
+    "AZE",
+    "BEN",
+    "BFA",
+    "BGR",
+    "BHR",
+    "BIH",
+    "BLZ",
+    "BMU",
+    "CAF",
+    "CAN",
+    "CHN",
+    "CIV",
+    "COD",
+    "COL",
+    "CUB",
+    "CYP",
+    "DEU",
+    "DMA",
+    "DOM",
+    "ECU",
+    "FIN",
+    "FJI",
+    "GBR",
+    "GEO",
+    "GNB",
+    "HND",
+    "IDN",
+    "IOT",
+    "IRL",
+    "IRN",
+    "ISL",
+    "JOR",
+    "JPN",
+    "KAZ",
+    "KHM",
+    "KO-",
+    "LAO",
+    "LBR",
+    "LSO",
+    "LTU",
+    "MAR",
+    "MCO",
+    "MDA",
+    "MDG",
+    "MDV",
+    "MEX",
+    "MHL",
+    "MKD",
+    "MLI",
+    "MLT",
+    "MNE",
+    "MNG",
+    "MOZ",
+    "MRT",
+    "MSR",
+    "NAM",
+    "NCL",
+    "NER",
+    "NIC",
+    "PAN",
+    "PNG",
+    "POL",
+    "PYF",
+    "QAT",
+    "SAU",
+    "SEN",
+    "SGP",
+    "SLE",
+    "SRB",
+    "SSD",
+    "SVK",
+    "SYR",
+    "TCA",
+    "TGO",
+    "TJK",
+    "TON",
+    "UKR",
+    "URY",
+    "VAT",
+    "VCT",
+    "VUT",
+    "WSM",
+    "ZAF",
+    "ZWE"
+   ],
+   "visit": [
+    "ALB",
+    "ARE",
+    "ARG",
+    "ARM",
+    "BEL",
+    "BGD",
+    "BOL",
+    "BRB",
+    "BTN",
+    "CHE",
+    "COG",
+    "CPV",
+    "CZE",
+    "DZA",
+    "ETH",
+    "FRA",
+    "GHA",
+    "GNQ",
+    "GUY",
+    "HTI",
+    "KEN",
+    "KGZ",
+    "KOR",
+    "LBY",
+    "LCA",
+    "LUX",
+    "MAC",
+    "MMR",
+    "NLD",
+    "PRK",
+    "PRT",
+    "PRY",
+    "TCD",
+    "UGA"
+   ]
+  },
+  {
+   "archive": [
+    "AFG",
+    "AGO",
+    "AIA",
+    "ALB",
+    "ATG",
+    "AZE",
+    "BDI",
+    "BEL",
+    "BEN",
+    "BGD",
+    "BGR",
+    "BHR",
+    "BLR",
+    "BLZ",
+    "BOL",
+    "BRA",
+    "BRB",
+    "CAF",
+    "CAN",
+    "CMR",
+    "CUB",
+    "CYP",
+    "CZE",
+    "DOM",
+    "EGY",
+    "ERI",
+    "ESP",
+    "FJI",
+    "FLK",
+    "FRA",
+    "GAB",
+    "GBR",
+    "GHA",
+    "GIN",
+    "GLP",
+    "GNB",
+    "GNQ",
+    "GRC",
+    "HTI",
+    "IRL",
+    "KOR",
+    "KWT",
+    "LBN",
+    "LBR",
+    "LKA",
+    "LUX",
+    "LVA",
+    "MDV",
+    "MEX",
+    "MMR",
+    "MNG",
+    "NGA",
+    "NOR",
+    "NPL",
+    "NZL",
+    "PAK",
+    "PHL",
+    "PRI",
+    "PRT",
+    "PRY",
+    "PSE",
+    "RWA",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SLV",
+    "SOM",
+    "SRB",
+    "SSD",
+    "SUR",
+    "SVN",
+    "SWZ",
+    "TGO",
+    "THA",
+    "TKM",
+    "TTO",
+    "UZB",
+    "VAT",
+    "VCT",
+    "VEN",
+    "VIR",
+    "VNM",
+    "WSM",
+    "ZMB"
+   ],
+   "categories": [
+    {
+     "category": 0,
+     "levels": [
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "IND",
+      "CHL",
+      "TUR",
+      "ECU"
+     ]
+    },
+    {
+     "category": 2,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "IND",
+      "RUS",
+      "CHL",
+      "ARE"
+     ]
+    },
+    {
+     "category": 3,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "POL",
+      "USA",
+      "AUS",
+      "AUT"
+     ]
+    },
+    {
+     "category": 4,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "ECU",
+      "TWN",
+      "USA",
+      "CHL"
+     ]
+    },
+    {
+     "category": 5,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "RUS",
+      "IND",
+      "TUR",
+      "USA"
+     ]
+    },
+    {
+     "category": 6,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "AUS",
+      "USA",
+      "RUS",
+      "POL"
+     ]
+    },
+    {
+     "category": 7,
+     "levels": [
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "PRK",
+      "TUR",
+      "RUS",
+      "BWA"
+     ]
+    },
+    {
+     "category": 10,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "POL",
+      "TUR",
+      "CHL",
+      "RUS"
+     ]
+    },
+    {
+     "category": 13,
+     "levels": [
+      1,
+      2,
+      3
+     ],
+     "n_targets": 3,
+     "new_countries": [
+      "USA",
+      "RUS",
+      "USA",
+      "RUS"
+     ]
+    },
+    {
+     "category": 17,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "CHL",
+      "RUS",
+      "AUS",
+      "AUT"
+     ]
+    },
+    {
+     "category": 18,
+     "levels": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "USA",
+      "AUS",
+      "USA",
+      "AUS"
+     ]
+    },
+    {
+     "category": 20,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "ARE",
+      "IND",
+      "USA",
+      "AUS"
+     ]
+    },
+    {
+     "category": 21,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "USA",
+      "IND",
+      "AUS",
+      "USA"
+     ]
+    },
+    {
+     "category": 23,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "CHL",
+      "TUR",
+      "ARE",
+      "USA"
+     ]
+    },
+    {
+     "category": 24,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "POL",
+      "RUS",
+      "HUN",
+      "CHL"
+     ]
+    },
+    {
+     "category": 26,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "USA",
+      "TUR",
+      "USA",
+      "TUR"
+     ]
+    },
+    {
+     "category": 28,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "TUR",
+      "AUS",
+      "CHL",
+      "IND"
+     ]
+    },
+    {
+     "category": 32,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "AUS",
+      "IND",
+      "TUR",
+      "USA"
+     ]
+    },
+    {
+     "category": 33,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 12,
+     "new_countries": [
+      "ARE",
+      "TUR",
+      "ECU",
+      "TUN"
+     ]
+    },
+    {
+     "category": 35,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 14,
+     "new_countries": [
+      "USA",
+      "AUS",
+      "IND",
+      "CHL"
+     ]
+    },
+    {
+     "category": 38,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "AUS",
+      "LBY",
+      "TUR",
+      "RUS"
+     ]
+    },
+    {
+     "category": 39,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "AUS",
+      "CHL",
+      "IND",
+      "RUS"
+     ]
+    },
+    {
+     "category": 41,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "USA",
+      "IND",
+      "RUS",
+      "POL"
+     ]
+    },
+    {
+     "category": 44,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "PRK",
+      "RUS",
+      "TUR",
+      "KEN"
+     ]
+    },
+    {
+     "category": 48,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "LTU",
+      "RUS",
+      "HUN",
+      "USA"
+     ]
+    },
+    {
+     "category": 52,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "LTU",
+      "USA",
+      "ARE",
+      "POL"
+     ]
+    },
+    {
+     "category": 56,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "AUS",
+      "LTU",
+      "IND",
+      "RUS"
+     ]
+    },
+    {
+     "category": 58,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "USA",
+      "AUS",
+      "AUT",
+      "SWE"
+     ]
+    },
+    {
+     "category": 61,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "AUS",
+      "USA",
+      "AUS",
+      "USA"
+     ]
+    }
+   ],
+   "draw": 2,
+   "partition": 50,
+   "target": [
+    "ABW",
+    "AND",
+    "ARG",
+    "BFA",
+    "BHS",
+    "BRN",
+    "BTN",
+    "CA-",
+    "CHE",
+    "CHN",
+    "CIV",
+    "COG",
+    "COL",
+    "CPV",
+    "CRI",
+    "DEU",
+    "DJI",
+    "DMA",
+    "DNK",
+    "DZA",
+    "ESH",
+    "ETH",
+    "FIN",
+    "GIB",
+    "GMB",
+    "GRD",
+    "GTM",
+    "GUF",
+    "GUY",
+    "HND",
+    "IDN",
+    "IRN",
+    "IRQ",
+    "ISL",
+    "ISR",
+    "ITA",
+    "JAM",
+    "JOR",
+    "JPN",
+    "KAZ",
+    "KGZ",
+    "KHM",
+    "KNA",
+    "KO-",
+    "LCA",
+    "LSO",
+    "MAR",
+    "MCO",
+    "MDG",
+    "MHL",
+    "MLI",
+    "MLT",
+    "MNE",
+    "MOZ",
+    "MTQ",
+    "MYS",
+    "NCL",
+    "NER",
+    "NLD",
+    "OMN",
+    "PAN",
+    "PER",
+    "PNG",
+    "PYF",
+    "QAT",
+    "ROU",
+    "SAU",
+    "SGP",
+    "SHN",
+    "SYR",
+    "TCD",
+    "TJK",
+    "TZA",
+    "UGA",
+    "UKR",
+    "URY",
+    "VGB",
+    "VUT",
+    "YEM",
+    "ZAF",
+    "ZWE"
+   ],
+   "visit": [
+    "ANT",
+    "ARE",
+    "ARM",
+    "AUS",
+    "AUT",
+    "BIH",
+    "BMU",
+    "BWA",
+    "CHL",
+    "COD",
+    "ECU",
+    "EST",
+    "GEO",
+    "HKG",
+    "HRV",
+    "HUN",
+    "IND",
+    "IOT",
+    "KEN",
+    "LAO",
+    "LBY",
+    "LTU",
+    "MAC",
+    "MDA",
+    "MKD",
+    "MRT",
+    "MSR",
+    "NAM",
+    "NIC",
+    "POL",
+    "PRK",
+    "REU",
+    "RUS",
+    "STP",
+    "SVK",
+    "SWE",
+    "TCA",
+    "TON",
+    "TUN",
+    "TUR",
+    "TWN",
+    "USA"
+   ]
+  },
+  {
+   "archive": [
+    "ABW",
+    "AGO",
+    "AIA",
+    "ARE",
+    "ARG",
+    "AUS",
+    "AUT",
+    "AZE",
+    "BGR",
+    "BHS",
+    "BIH",
+    "BLR",
+    "BLZ",
+    "BMU",
+    "BOL",
+    "BRA",
+    "BRB",
+    "BRN",
+    "CA-",
+    "CAF",
+    "CAN",
+    "CHE",
+    "CMR",
+    "COD",
+    "COG",
+    "COL",
+    "CYP",
+    "DMA",
+    "ECU",
+    "EGY",
+    "ESH",
+    "ESP",
+    "FIN",
+    "GAB",
+    "GIB",
+    "HND",
+    "HRV",
+    "IND",
+    "IRN",
+    "IRQ",
+    "ITA",
+    "JAM",
+    "KO-",
+    "KOR",
+    "KWT",
+    "LAO",
+    "LBN",
+    "LBR",
+    "LBY",
+    "LTU",
+    "LVA",
+    "MAC",
+    "MAR",
+    "MCO",
+    "MEX",
+    "MHL",
+    "MLI",
+    "MNE",
+    "MNG",
+    "MSR",
+    "MYS",
+    "NAM",
+    "NCL",
+    "NIC",
+    "NLD",
+    "NOR",
+    "OMN",
+    "PER",
+    "PHL",
+    "PRI",
+    "PRY",
+    "PYF",
+    "REU",
+    "RUS",
+    "SGP",
+    "SLV",
+    "SRB",
+    "SUR",
+    "SVK",
+    "SWE",
+    "SYR",
+    "TCA",
+    "TCD",
+    "TUN",
+    "TUR",
+    "UKR",
+    "UZB",
+    "VCT",
+    "VIR",
+    "VNM",
+    "VUT",
+    "YEM"
+   ],
+   "categories": [
+    {
+     "category": 1,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "USA",
+      "IRL",
+      "BEL",
+      "CHN"
+     ]
+    },
+    {
+     "category": 8,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "BEL",
+      "CUB",
+      "CZE",
+      "GBR"
+     ]
+    },
+    {
+     "category": 9,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 3,
+     "new_countries": [
+      "IRL",
+      "GBR",
+      "USA",
+      "LUX"
+     ]
+    },
+    {
+     "category": 11,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 26,
+     "new_countries": [
+      "CZE",
+      "QAT",
+      "SLE",
+      "BEL"
+     ]
+    },
+    {
+     "category": 12,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 3,
+     "new_countries": [
+      "NZL",
+      "ZWE",
+      "CHN",
+      "ZMB"
+     ]
+    },
+    {
+     "category": 14,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "GBR",
+      "CHN",
+      "ETH",
+      "CUB"
+     ]
+    },
+    {
+     "category": 15,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "USA",
+      "POL",
+      "CHN",
+      "GBR"
+     ]
+    },
+    {
+     "category": 16,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "USA",
+      "CZE",
+      "GBR",
+      "IRL"
+     ]
+    },
+    {
+     "category": 19,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "USA",
+      "POL",
+      "BEL",
+      "CHN"
+     ]
+    },
+    {
+     "category": 22,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "CUB",
+      "TWN",
+      "VEN",
+      "CZE"
+     ]
+    },
+    {
+     "category": 25,
+     "levels": [
+      1,
+      2,
+      3
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "HTI",
+      "SOM",
+      "HTI",
+      "SOM"
+     ]
+    },
+    {
+     "category": 27,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "USA",
+      "GBR",
+      "POL",
+      "USA"
+     ]
+    },
+    {
+     "category": 29,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "CHN",
+      "BEL",
+      "TWN",
+      "SOM"
+     ]
+    },
+    {
+     "category": 30,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "SOM",
+      "TZA",
+      "IDN",
+      "SOM"
+     ]
+    },
+    {
+     "category": 34,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "CUB",
+      "CHN",
+      "USA",
+      "IRL"
+     ]
+    },
+    {
+     "category": 36,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 16,
+     "new_countries": [
+      "BEL",
+      "SDN",
+      "IDN",
+      "HTI"
+     ]
+    },
+    {
+     "category": 37,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "POL",
+      "IDN",
+      "GBR",
+      "CHN"
+     ]
+    },
+    {
+     "category": 40,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "GBR",
+      "CHN",
+      "USA",
+      "NZL"
+     ]
+    },
+    {
+     "category": 42,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "IDN",
+      "POL",
+      "USA",
+      "BEL"
+     ]
+    },
+    {
+     "category": 43,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "CZE",
+      "USA",
+      "CHN",
+      "POL"
+     ]
+    },
+    {
+     "category": 46,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "IDN",
+      "CHN",
+      "USA",
+      "VEN"
+     ]
+    },
+    {
+     "category": 47,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "BEL",
+      "GBR",
+      "POL",
+      "IDN"
+     ]
+    },
+    {
+     "category": 49,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "CHN",
+      "GBR",
+      "USA",
+      "BEL"
+     ]
+    },
+    {
+     "category": 51,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "VEN",
+      "USA",
+      "GBR",
+      "CHN"
+     ]
+    },
+    {
+     "category": 53,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "CHN",
+      "NPL",
+      "POL",
+      "USA"
+     ]
+    },
+    {
+     "category": 54,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "USA",
+      "IDN",
+      "VEN",
+      "USA"
+     ]
+    },
+    {
+     "category": 55,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "IDN",
+      "CHN",
+      "USA",
+      "IDN"
+     ]
+    },
+    {
+     "category": 57,
+     "levels": [
+      1
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "CHN",
+      "HKG",
+      "TWN",
+      "CHN"
+     ]
+    },
+    {
+     "category": 59,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "USA",
+      "CZE",
+      "CHN",
+      "ZWE"
+     ]
+    },
+    {
+     "category": 60,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "IRL",
+      "CHN",
+      "TWN",
+      "POL"
+     ]
+    }
+   ],
+   "draw": 3,
+   "partition": 42,
+   "target": [
+    "ALB",
+    "ANT",
+    "ARM",
+    "BDI",
+    "BFA",
+    "BGD",
+    "BWA",
+    "CHL",
+    "CPV",
+    "CRI",
+    "DEU",
+    "DNK",
+    "DZA",
+    "ERI",
+    "EST",
+    "FJI",
+    "FLK",
+    "FRA",
+    "GEO",
+    "GHA",
+    "GIN",
+    "GLP",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "GRC",
+    "GRD",
+    "GTM",
+    "GUF",
+    "GUY",
+    "HUN",
+    "ISL",
+    "JOR",
+    "JPN",
+    "KAZ",
+    "KEN",
+    "KGZ",
+    "KHM",
+    "KNA",
+    "LCA",
+    "MDA",
+    "MDV",
+    "MKD",
+    "MMR",
+    "MOZ",
+    "MRT",
+    "MTQ",
+    "NER",
+    "NGA",
+    "PAK",
+    "PAN",
+    "PNG",
+    "PRK",
+    "PRT",
+    "PSE",
+    "ROU",
+    "RWA",
+    "SAU",
+    "SEN",
+    "SSD",
+    "STP",
+    "SVN",
+    "TGO",
+    "THA",
+    "TJK",
+    "TKM",
+    "TON",
+    "TTO",
+    "UGA",
+    "VAT",
+    "ZAF"
+   ],
+   "visit": [
+    "AFG",
+    "AND",
+    "ATG",
+    "BEL",
+    "BEN",
+    "BHR",
+    "BTN",
+    "CHN",
+    "CIV",
+    "CUB",
+    "CZE",
+    "DJI",
+    "DOM",
+    "ETH",
+    "GBR",
+    "HKG",
+    "HTI",
+    "IDN",
+    "IOT",
+    "IRL",
+    "ISR",
+    "LKA",
+    "LSO",
+    "LUX",
+    "MDG",
+    "MLT",
+    "NPL",
+    "NZL",
+    "POL",
+    "QAT",
+    "SDN",
+    "SHN",
+    "SLE",
+    "SOM",
+    "SWZ",
+    "TWN",
+    "TZA",
+    "URY",
+    "USA",
+    "VEN",
+    "VGB",
+    "WSM",
+    "ZMB",
+    "ZWE"
+   ]
+  },
+  {
+   "archive": [
+    "AFG",
+    "AGO",
+    "ALB",
+    "AND",
+    "ANT",
+    "ARE",
+    "ARG",
+    "ARM",
+    "AZE",
+    "BEN",
+    "BFA",
+    "BGR",
+    "BIH",
+    "BLZ",
+    "BMU",
+    "BRA",
+    "BRB",
+    "BTN",
+    "CHN",
+    "CIV",
+    "CMR",
+    "CRI",
+    "CYP",
+    "DJI",
+    "DNK",
+    "EGY",
+    "ERI",
+    "ESH",
+    "EST",
+    "FRA",
+    "GIB",
+    "GMB",
+    "GNQ",
+    "GRC",
+    "GTM",
+    "HRV",
+    "HUN",
+    "IDN",
+    "IRN",
+    "IRQ",
+    "ISR",
+    "ITA",
+    "JOR",
+    "KAZ",
+    "KEN",
+    "KGZ",
+    "KHM",
+    "KNA",
+    "KO-",
+    "KWT",
+    "LAO",
+    "LBR",
+    "LCA",
+    "LKA",
+    "LTU",
+    "MDG",
+    "MHL",
+    "MKD",
+    "MLI",
+    "MNE",
+    "MNG",
+    "MOZ",
+    "MSR",
+    "NGA",
+    "NLD",
+    "NOR",
+    "NZL",
+    "PNG",
+    "PRI",
+    "PSE",
+    "REU",
+    "ROU",
+    "RWA",
+    "SHN",
+    "SLE",
+    "STP",
+    "SVK",
+    "TCA",
+    "THA",
+    "TTO",
+    "TUN",
+    "UGA",
+    "UKR",
+    "USA",
+    "UZB",
+    "VNM",
+    "VUT",
+    "ZWE"
+   ],
+   "categories": [
+    {
+     "category": 0,
+     "levels": [
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "TUR",
+      "SYR",
+      "SSD",
+      "SAU"
+     ]
+    },
+    {
+     "category": 2,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "DZA",
+      "ZAF",
+      "DOM",
+      "TWN"
+     ]
+    },
+    {
+     "category": 3,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "CAN",
+      "CHL",
+      "TWN",
+      "JPN"
+     ]
+    },
+    {
+     "category": 4,
+     "levels": [
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "CHL",
+      "TWN",
+      "ECU",
+      "CAN"
+     ]
+    },
+    {
+     "category": 5,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "IRL",
+      "TUR",
+      "JPN",
+      "SYR"
+     ]
+    },
+    {
+     "category": 6,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "CZE",
+      "JPN",
+      "CHE",
+      "CAN"
+     ]
+    },
+    {
+     "category": 7,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "SYR",
+      "MYS",
+      "PRK",
+      "TUR"
+     ]
+    },
+    {
+     "category": 10,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "CAN",
+      "CHL",
+      "JPN",
+      "MYS"
+     ]
+    },
+    {
+     "category": 17,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "CAN",
+      "CHL",
+      "JPN",
+      "CZE"
+     ]
+    },
+    {
+     "category": 18,
+     "levels": [
+      1,
+      2,
+      3
+     ],
+     "n_targets": 3,
+     "new_countries": [
+      "JPN",
+      "BOL",
+      "AUS",
+      "JPN"
+     ]
+    },
+    {
+     "category": 20,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "CAN",
+      "MYS",
+      "JPN",
+      "ZAF"
+     ]
+    },
+    {
+     "category": 21,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "ZAF",
+      "AUS",
+      "BEL",
+      "JPN"
+     ]
+    },
+    {
+     "category": 23,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "CHL",
+      "CZE",
+      "JPN",
+      "AUS"
+     ]
+    },
+    {
+     "category": 24,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "JPN",
+      "CAN",
+      "TWN",
+      "CHL"
+     ]
+    },
+    {
+     "category": 26,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "JPN",
+      "DZA",
+      "CAN",
+      "TUR"
+     ]
+    },
+    {
+     "category": 28,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "TWN",
+      "ZAF",
+      "JPN",
+      "CAN"
+     ]
+    },
+    {
+     "category": 32,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "JPN",
+      "TUR",
+      "CAN",
+      "ZAF"
+     ]
+    },
+    {
+     "category": 33,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "QAT",
+      "ECU",
+      "SSD",
+      "SYR"
+     ]
+    },
+    {
+     "category": 35,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 17,
+     "new_countries": [
+      "TWN",
+      "IRL",
+      "CZE",
+      "ZAF"
+     ]
+    },
+    {
+     "category": 38,
+     "levels": [
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 3,
+     "new_countries": [
+      "JPN",
+      "CHL",
+      "AUS",
+      "TUR"
+     ]
+    },
+    {
+     "category": 39,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "CHL",
+      "TUR",
+      "DZA",
+      "CAN"
+     ]
+    },
+    {
+     "category": 41,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "JPN",
+      "CZE",
+      "AUS",
+      "BEL"
+     ]
+    },
+    {
+     "category": 44,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "SYR",
+      "CZE",
+      "DZA",
+      "TUR"
+     ]
+    },
+    {
+     "category": 45,
+     "levels": [
+      1,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "JPN",
+      "AUS",
+      "JPN",
+      "AUS"
+     ]
+    },
+    {
+     "category": 48,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "CAN",
+      "CZE",
+      "CAN",
+      "CZE"
+     ]
+    },
+    {
+     "category": 52,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "CAN",
+      "CHE",
+      "TUR",
+      "JPN"
+     ]
+    },
+    {
+     "category": 56,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "CAN",
+      "AUS",
+      "SYR",
+      "ZAF"
+     ]
+    },
+    {
+     "category": 58,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "BEL",
+      "ZAF",
+      "CAN",
+      "CHE"
+     ]
+    },
+    {
+     "category": 61,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 3,
+     "new_countries": [
+      "CAN",
+      "AUS",
+      "JPN",
+      "CAN"
+     ]
+    }
+   ],
+   "draw": 4,
+   "partition": 267,
+   "target": [
+    "ABW",
+    "ATG",
+    "AUT",
+    "BGD",
+    "BHR",
+    "BHS",
+    "BLR",
+    "BWA",
+    "CAF",
+    "COD",
+    "COL",
+    "CUB",
+    "DEU",
+    "ESP",
+    "ETH",
+    "FJI",
+    "FLK",
+    "GAB",
+    "GBR",
+    "GHA",
+    "GIN",
+    "GLP",
+    "GNB",
+    "GRD",
+    "GUF",
+    "GUY",
+    "HKG",
+    "HTI",
+    "IND",
+    "IOT",
+    "ISL",
+    "JAM",
+    "KOR",
+    "LBY",
+    "LSO",
+    "LUX",
+    "LVA",
+    "MAR",
+    "MCO",
+    "MDV",
+    "MEX",
+    "MLT",
+    "MRT",
+    "MTQ",
+    "NAM",
+    "NCL",
+    "NPL",
+    "OMN",
+    "PAK",
+    "PER",
+    "PHL",
+    "POL",
+    "PRT",
+    "PYF",
+    "RUS",
+    "SDN",
+    "SEN",
+    "SGP",
+    "SLV",
+    "SOM",
+    "SWE",
+    "SWZ",
+    "TCD",
+    "TJK",
+    "TKM",
+    "TON",
+    "TZA",
+    "URY",
+    "VAT",
+    "VEN",
+    "VGB",
+    "VIR"
+   ],
+   "visit": [
+    "AIA",
+    "AUS",
+    "BDI",
+    "BEL",
+    "BOL",
+    "BRN",
+    "CA-",
+    "CAN",
+    "CHE",
+    "CHL",
+    "COG",
+    "CPV",
+    "CZE",
+    "DMA",
+    "DOM",
+    "DZA",
+    "ECU",
+    "FIN",
+    "GEO",
+    "HND",
+    "IRL",
+    "JPN",
+    "LBN",
+    "MAC",
+    "MDA",
+    "MMR",
+    "MYS",
+    "NER",
+    "NIC",
+    "PAN",
+    "PRK",
+    "PRY",
+    "QAT",
+    "SAU",
+    "SRB",
+    "SSD",
+    "SUR",
+    "SVN",
+    "SYR",
+    "TGO",
+    "TUR",
+    "TWN",
+    "VCT",
+    "WSM",
+    "YEM",
+    "ZAF",
+    "ZMB"
+   ]
+  },
+  {
+   "archive": [
+    "ABW",
+    "AFG",
+    "AGO",
+    "AIA",
+    "ARE",
+    "AUS",
+    "BEN",
+    "BFA",
+    "BGR",
+    "BMU",
+    "BRB",
+    "BWA",
+    "CAN",
+    "CHE",
+    "CHN",
+    "COG",
+    "COL",
+    "CPV",
+    "CRI",
+    "DJI",
+    "DOM",
+    "ECU",
+    "ESH",
+    "ESP",
+    "EST",
+    "FIN",
+    "GEO",
+    "GIN",
+    "GMB",
+    "GTM",
+    "IDN",
+    "IND",
+    "IRQ",
+    "JAM",
+    "JOR",
+    "KEN",
+    "KO-",
+    "KWT",
+    "LBN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "LUX",
+    "MAR",
+    "MDG",
+    "MDV",
+    "MKD",
+    "MMR",
+    "MNG",
+    "MTQ",
+    "MYS",
+    "NAM",
+    "NCL",
+    "NPL",
+    "PER",
+    "PNG",
+    "POL",
+    "PRI",
+    "PRT",
+    "PRY",
+    "PSE",
+    "REU",
+    "SHN",
+    "SLE",
+    "STP",
+    "SWE",
+    "SWZ",
+    "TKM",
+    "TTO",
+    "TWN",
+    "TZA",
+    "UGA",
+    "UKR",
+    "URY",
+    "USA",
+    "UZB",
+    "VNM",
+    "ZAF",
+    "ZWE"
+   ],
+   "categories": [
+    {
+     "category": 1,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "BRA",
+      "GBR",
+      "TUR",
+      "LVA"
+     ]
+    },
+    {
+     "category": 8,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "FRA",
+      "GBR",
+      "TUR",
+      "DZA"
+     ]
+    },
+    {
+     "category": 9,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "BEL",
+      "BRA",
+      "FRA",
+      "GBR"
+     ]
+    },
+    {
+     "category": 11,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 37,
+     "new_countries": [
+      "TUR",
+      "BEL",
+      "DZA",
+      "YEM"
+     ]
+    },
+    {
+     "category": 12,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "GBR",
+      "BRA",
+      "CHL",
+      "FRA"
+     ]
+    },
+    {
+     "category": 14,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 15,
+     "new_countries": [
+      "GHA",
+      "LVA",
+      "BEL",
+      "GBR"
+     ]
+    },
+    {
+     "category": 15,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "GBR",
+      "FRA",
+      "BRA",
+      "CHL"
+     ]
+    },
+    {
+     "category": 16,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "BRA",
+      "FRA",
+      "DZA",
+      "GBR"
+     ]
+    },
+    {
+     "category": 19,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "TUR",
+      "FRA",
+      "BRA",
+      "DZA"
+     ]
+    },
+    {
+     "category": 22,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 15,
+     "new_countries": [
+      "BRA",
+      "FRA",
+      "BEL",
+      "CHL"
+     ]
+    },
+    {
+     "category": 25,
+     "levels": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "n_targets": 3,
+     "new_countries": [
+      "SOM",
+      "TUR",
+      "SOM",
+      "TUR"
+     ]
+    },
+    {
+     "category": 27,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "GBR",
+      "BRA",
+      "FRA",
+      "GBR"
+     ]
+    },
+    {
+     "category": 29,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 12,
+     "new_countries": [
+      "BEL",
+      "DZA",
+      "SOM",
+      "CHL"
+     ]
+    },
+    {
+     "category": 30,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "DZA",
+      "SOM",
+      "LVA",
+      "YEM"
+     ]
+    },
+    {
+     "category": 34,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "FRA",
+      "BRA",
+      "TUR",
+      "BEL"
+     ]
+    },
+    {
+     "category": 36,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 30,
+     "new_countries": [
+      "FRA",
+      "TUN",
+      "SVK",
+      "BEL"
+     ]
+    },
+    {
+     "category": 37,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "DZA",
+      "CHL",
+      "BRA",
+      "FRA"
+     ]
+    },
+    {
+     "category": 40,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "BEL",
+      "CHL",
+      "FRA",
+      "GBR"
+     ]
+    },
+    {
+     "category": 42,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 23,
+     "new_countries": [
+      "SVK",
+      "HKG",
+      "BEL",
+      "BRA"
+     ]
+    },
+    {
+     "category": 43,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "CHL",
+      "GBR",
+      "FRA",
+      "BEL"
+     ]
+    },
+    {
+     "category": 46,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "NOR",
+      "BRA",
+      "FRA",
+      "CHL"
+     ]
+    },
+    {
+     "category": 47,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "BRA",
+      "KAZ",
+      "GBR",
+      "LVA"
+     ]
+    },
+    {
+     "category": 49,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "CHL",
+      "FRA",
+      "GBR",
+      "SVK"
+     ]
+    },
+    {
+     "category": 51,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "BRA",
+      "CHL",
+      "DZA",
+      "GBR"
+     ]
+    },
+    {
+     "category": 53,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 12,
+     "new_countries": [
+      "DZA",
+      "TUN",
+      "BEL",
+      "FRA"
+     ]
+    },
+    {
+     "category": 54,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "CHL",
+      "BRA",
+      "FRA",
+      "CHL"
+     ]
+    },
+    {
+     "category": 55,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "BRA",
+      "TUR",
+      "FRA",
+      "TUN"
+     ]
+    },
+    {
+     "category": 59,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "BEL",
+      "BRA",
+      "DZA",
+      "TUN"
+     ]
+    },
+    {
+     "category": 60,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 13,
+     "new_countries": [
+      "FRA",
+      "TUR",
+      "BRA",
+      "GBR"
+     ]
+    }
+   ],
+   "draw": 5,
+   "partition": 294,
+   "target": [
+    "AND",
+    "ANT",
+    "ARG",
+    "ARM",
+    "ATG",
+    "AUT",
+    "AZE",
+    "BGD",
+    "BHR",
+    "BHS",
+    "BIH",
+    "BLR",
+    "BLZ",
+    "BOL",
+    "BRN",
+    "CA-",
+    "CIV",
+    "CMR",
+    "COD",
+    "CUB",
+    "CZE",
+    "DEU",
+    "EGY",
+    "ETH",
+    "FLK",
+    "GAB",
+    "GIB",
+    "GLP",
+    "GNB",
+    "GRC",
+    "GRD",
+    "HND",
+    "HTI",
+    "HUN",
+    "IOT",
+    "IRL",
+    "IRN",
+    "ISL",
+    "ISR",
+    "ITA",
+    "JPN",
+    "KGZ",
+    "KHM",
+    "KNA",
+    "KOR",
+    "LAO",
+    "LTU",
+    "MAC",
+    "MCO",
+    "MDA",
+    "MEX",
+    "MLI",
+    "MNE",
+    "MRT",
+    "NER",
+    "NGA",
+    "NIC",
+    "NLD",
+    "NZL",
+    "OMN",
+    "PAK",
+    "PAN",
+    "PHL",
+    "PRK",
+    "PYF",
+    "QAT",
+    "ROU",
+    "RUS",
+    "RWA",
+    "SAU",
+    "SEN",
+    "SLV",
+    "SRB",
+    "SSD",
+    "SUR",
+    "SVN",
+    "SYR",
+    "TCD",
+    "TGO",
+    "THA",
+    "TON",
+    "VAT",
+    "VCT",
+    "VEN",
+    "VIR",
+    "VUT",
+    "WSM",
+    "ZMB"
+   ],
+   "visit": [
+    "ALB",
+    "BDI",
+    "BEL",
+    "BRA",
+    "BTN",
+    "CAF",
+    "CHL",
+    "CYP",
+    "DMA",
+    "DNK",
+    "DZA",
+    "ERI",
+    "FJI",
+    "FRA",
+    "GBR",
+    "GHA",
+    "GNQ",
+    "GUF",
+    "GUY",
+    "HKG",
+    "HRV",
+    "KAZ",
+    "LCA",
+    "LKA",
+    "LVA",
+    "MHL",
+    "MLT",
+    "MOZ",
+    "MSR",
+    "NOR",
+    "SDN",
+    "SGP",
+    "SOM",
+    "SVK",
+    "TCA",
+    "TJK",
+    "TUN",
+    "TUR",
+    "VGB",
+    "YEM"
+   ]
+  },
+  {
+   "archive": [
+    "ALB",
+    "ARG",
+    "ARM",
+    "AUS",
+    "AZE",
+    "BDI",
+    "BFA",
+    "BGD",
+    "BGR",
+    "BHR",
+    "BHS",
+    "BLR",
+    "BLZ",
+    "BOL",
+    "BRN",
+    "BWA",
+    "CHE",
+    "CIV",
+    "CMR",
+    "CRI",
+    "CYP",
+    "DJI",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ESP",
+    "FIN",
+    "FJI",
+    "FLK",
+    "FRA",
+    "GMB",
+    "GNB",
+    "GRC",
+    "GRD",
+    "GUF",
+    "HKG",
+    "HND",
+    "HUN",
+    "IDN",
+    "ISR",
+    "JAM",
+    "JOR",
+    "JPN",
+    "KEN",
+    "KGZ",
+    "KOR",
+    "LBN",
+    "LBR",
+    "LBY",
+    "LCA",
+    "LKA",
+    "LTU",
+    "MDG",
+    "MDV",
+    "MLT",
+    "MMR",
+    "MNE",
+    "MNG",
+    "MOZ",
+    "MRT",
+    "MSR",
+    "NAM",
+    "NCL",
+    "NGA",
+    "NZL",
+    "PHL",
+    "PNG",
+    "POL",
+    "PRI",
+    "PRK",
+    "PRT",
+    "PYF",
+    "QAT",
+    "REU",
+    "RUS",
+    "SLV",
+    "STP",
+    "SVN",
+    "TCA",
+    "THA",
+    "TJK",
+    "TON",
+    "UZB",
+    "VCT",
+    "VEN",
+    "VUT",
+    "WSM",
+    "ZMB",
+    "ZWE"
+   ],
+   "categories": [
+    {
+     "category": 0,
+     "levels": [
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "SAU",
+      "IRQ",
+      "TUR",
+      "MEX"
+     ]
+    },
+    {
+     "category": 2,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "USA",
+      "ZAF",
+      "SAU",
+      "BRA"
+     ]
+    },
+    {
+     "category": 3,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "MEX",
+      "IND",
+      "ITA",
+      "BRA"
+     ]
+    },
+    {
+     "category": 4,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "USA",
+      "CUB",
+      "ITA",
+      "BRA"
+     ]
+    },
+    {
+     "category": 5,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "IRL",
+      "USA",
+      "GBR",
+      "TUR"
+     ]
+    },
+    {
+     "category": 6,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "ISL",
+      "ZAF",
+      "BRA",
+      "NOR"
+     ]
+    },
+    {
+     "category": 7,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "IRQ",
+      "TUR",
+      "MEX",
+      "IRQ"
+     ]
+    },
+    {
+     "category": 10,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "TUR",
+      "ITA",
+      "USA",
+      "BRA"
+     ]
+    },
+    {
+     "category": 13,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "ITA",
+      "USA",
+      "ITA",
+      "USA"
+     ]
+    },
+    {
+     "category": 17,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "ITA",
+      "GBR",
+      "AUT",
+      "USA"
+     ]
+    },
+    {
+     "category": 20,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "TUR",
+      "ZAF",
+      "MEX",
+      "GBR"
+     ]
+    },
+    {
+     "category": 21,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "USA",
+      "ZAF",
+      "ITA",
+      "GBR"
+     ]
+    },
+    {
+     "category": 23,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "MEX",
+      "ITA",
+      "TUR",
+      "IND"
+     ]
+    },
+    {
+     "category": 24,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "IND",
+      "BRA",
+      "IRL",
+      "TUR"
+     ]
+    },
+    {
+     "category": 26,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 3,
+     "new_countries": [
+      "GBR",
+      "USA",
+      "ITA",
+      "TUR"
+     ]
+    },
+    {
+     "category": 28,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "BRA",
+      "EST",
+      "TUR",
+      "USA"
+     ]
+    },
+    {
+     "category": 32,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "TUR",
+      "USA",
+      "MEX",
+      "GBR"
+     ]
+    },
+    {
+     "category": 33,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 12,
+     "new_countries": [
+      "GBR",
+      "USA",
+      "TUR",
+      "MEX"
+     ]
+    },
+    {
+     "category": 35,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 14,
+     "new_countries": [
+      "ITA",
+      "AUT",
+      "DNK",
+      "LVA"
+     ]
+    },
+    {
+     "category": 38,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "GBR",
+      "NOR",
+      "TUR",
+      "BRA"
+     ]
+    },
+    {
+     "category": 39,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "MEX",
+      "CUB",
+      "USA",
+      "IND"
+     ]
+    },
+    {
+     "category": 41,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "BRA",
+      "USA",
+      "ITA",
+      "ZAF"
+     ]
+    },
+    {
+     "category": 44,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "CUB",
+      "IRQ",
+      "BRA",
+      "ITA"
+     ]
+    },
+    {
+     "category": 48,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "USA",
+      "BRA",
+      "NPL",
+      "LVA"
+     ]
+    },
+    {
+     "category": 52,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "TUR",
+      "ITA",
+      "AUT",
+      "BRA"
+     ]
+    },
+    {
+     "category": 56,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "IRQ",
+      "BRA",
+      "SOM",
+      "TUR"
+     ]
+    },
+    {
+     "category": 58,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "BRA",
+      "DNK",
+      "GBR",
+      "USA"
+     ]
+    },
+    {
+     "category": 61,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "GBR",
+      "USA",
+      "GBR",
+      "USA"
+     ]
+    }
+   ],
+   "draw": 6,
+   "partition": 4,
+   "target": [
+    "AFG",
+    "AIA",
+    "ARE",
+    "ATG",
+    "BEL",
+    "BIH",
+    "BMU",
+    "BRB",
+    "BTN",
+    "CAF",
+    "CAN",
+    "CHL",
+    "CHN",
+    "COD",
+    "COG",
+    "COL",
+    "CZE",
+    "DEU",
+    "DMA",
+    "DOM",
+    "ECU",
+    "ESH",
+    "ETH",
+    "GAB",
+    "GEO",
+    "GHA",
+    "GIN",
+    "GLP",
+    "GTM",
+    "GUY",
+    "HTI",
+    "IRN",
+    "KAZ",
+    "KHM",
+    "KNA",
+    "KO-",
+    "KWT",
+    "LAO",
+    "LSO",
+    "LUX",
+    "MAR",
+    "MDA",
+    "MHL",
+    "MKD",
+    "MTQ",
+    "MYS",
+    "NIC",
+    "NLD",
+    "OMN",
+    "PAK",
+    "PAN",
+    "PER",
+    "PSE",
+    "ROU",
+    "RWA",
+    "SEN",
+    "SHN",
+    "SLE",
+    "SSD",
+    "SVK",
+    "SWE",
+    "SWZ",
+    "SYR",
+    "TTO",
+    "TUN",
+    "TWN",
+    "TZA",
+    "UKR",
+    "URY",
+    "VAT",
+    "VGB",
+    "VNM",
+    "YEM"
+   ],
+   "visit": [
+    "ABW",
+    "AGO",
+    "AND",
+    "ANT",
+    "AUT",
+    "BEN",
+    "BRA",
+    "CA-",
+    "CPV",
+    "CUB",
+    "DNK",
+    "EST",
+    "GBR",
+    "GIB",
+    "GNQ",
+    "HRV",
+    "IND",
+    "IOT",
+    "IRL",
+    "IRQ",
+    "ISL",
+    "ITA",
+    "LVA",
+    "MAC",
+    "MCO",
+    "MEX",
+    "MLI",
+    "NER",
+    "NOR",
+    "NPL",
+    "PRY",
+    "SAU",
+    "SDN",
+    "SGP",
+    "SOM",
+    "SRB",
+    "SUR",
+    "TCD",
+    "TGO",
+    "TKM",
+    "TUR",
+    "UGA",
+    "USA",
+    "VIR",
+    "ZAF"
+   ]
+  },
+  {
+   "archive": [
+    "ABW",
+    "AIA",
+    "ALB",
+    "ARE",
+    "ARM",
+    "ATG",
+    "BDI",
+    "BEL",
+    "BEN",
+    "BFA",
+    "BGD",
+    "BLR",
+    "BOL",
+    "BRB",
+    "CAF",
+    "CAN",
+    "CHE",
+    "CHL",
+    "CHN",
+    "COD",
+    "CPV",
+    "CRI",
+    "DEU",
+    "DMA",
+    "DNK",
+    "DZA",
+    "ECU",
+    "ERI",
+    "ESH",
+    "ESP",
+    "FJI",
+    "FLK",
+    "GIB",
+    "GIN",
+    "GNB",
+    "GRC",
+    "HUN",
+    "IRN",
+    "ISR",
+    "KAZ",
+    "KHM",
+    "KNA",
+    "KO-",
+    "LAO",
+    "LBN",
+    "LBR",
+    "LCA",
+    "LUX",
+    "MDA",
+    "MDV",
+    "MHL",
+    "MKD",
+    "MLI",
+    "MRT",
+    "NER",
+    "NGA",
+    "NIC",
+    "NPL",
+    "NZL",
+    "OMN",
+    "PAK",
+    "PAN",
+    "PRK",
+    "PRY",
+    "PSE",
+    "QAT",
+    "ROU",
+    "RUS",
+    "RWA",
+    "SHN",
+    "SOM",
+    "SRB",
+    "SSD",
+    "SVN",
+    "SWE",
+    "SWZ",
+    "SYR",
+    "TGO",
+    "THA",
+    "TTO",
+    "TUN",
+    "TUR",
+    "TWN",
+    "UKR",
+    "URY",
+    "VAT",
+    "VCT",
+    "VIR",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+   ],
+   "categories": [
+    {
+     "category": 1,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "GBR",
+      "EGY",
+      "IRQ",
+      "BRA"
+     ]
+    },
+    {
+     "category": 8,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "NLD",
+      "BRA",
+      "FRA",
+      "GBR"
+     ]
+    },
+    {
+     "category": 9,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "NOR",
+      "NLD",
+      "FRA",
+      "BRA"
+     ]
+    },
+    {
+     "category": 11,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 32,
+     "new_countries": [
+      "IDN",
+      "SEN",
+      "HRV",
+      "FRA"
+     ]
+    },
+    {
+     "category": 12,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 4,
+     "new_countries": [
+      "GBR",
+      "BRA",
+      "FRA",
+      "GBR"
+     ]
+    },
+    {
+     "category": 14,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 12,
+     "new_countries": [
+      "EGY",
+      "NLD",
+      "KOR",
+      "IDN"
+     ]
+    },
+    {
+     "category": 15,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "BRA",
+      "EGY",
+      "FRA",
+      "GBR"
+     ]
+    },
+    {
+     "category": 16,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 5,
+     "new_countries": [
+      "GBR",
+      "BRA",
+      "FRA",
+      "HRV"
+     ]
+    },
+    {
+     "category": 19,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "BRA",
+      "NLD",
+      "FRA",
+      "EGY"
+     ]
+    },
+    {
+     "category": 22,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 17,
+     "new_countries": [
+      "BRA",
+      "VNM",
+      "GBR",
+      "MAR"
+     ]
+    },
+    {
+     "category": 25,
+     "levels": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "IRQ",
+      "KEN",
+      "IRQ",
+      "KEN"
+     ]
+    },
+    {
+     "category": 27,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 2,
+     "new_countries": [
+      "BRA",
+      "FRA",
+      "GBR",
+      "BRA"
+     ]
+    },
+    {
+     "category": 29,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "BRA",
+      "FRA",
+      "SEN",
+      "IDN"
+     ]
+    },
+    {
+     "category": 30,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "IDN",
+      "KEN",
+      "IRQ",
+      "SEN"
+     ]
+    },
+    {
+     "category": 34,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 8,
+     "new_countries": [
+      "FRA",
+      "IRQ",
+      "GBR",
+      "BRA"
+     ]
+    },
+    {
+     "category": 36,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 28,
+     "new_countries": [
+      "SEN",
+      "KEN",
+      "FRA",
+      "MAR"
+     ]
+    },
+    {
+     "category": 37,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "IDN",
+      "FRA",
+      "BRA",
+      "KOR"
+     ]
+    },
+    {
+     "category": 40,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "BRA",
+      "GBR",
+      "NLD",
+      "FRA"
+     ]
+    },
+    {
+     "category": 42,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 22,
+     "new_countries": [
+      "VNM",
+      "BRA",
+      "HRV",
+      "MAR"
+     ]
+    },
+    {
+     "category": 43,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "NLD",
+      "FRA",
+      "EGY",
+      "BRA"
+     ]
+    },
+    {
+     "category": 46,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "NOR",
+      "BRA",
+      "FRA",
+      "NLD"
+     ]
+    },
+    {
+     "category": 47,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 9,
+     "new_countries": [
+      "GBR",
+      "KEN",
+      "BRA",
+      "IDN"
+     ]
+    },
+    {
+     "category": 49,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 6,
+     "new_countries": [
+      "FRA",
+      "GBR",
+      "FRA",
+      "GBR"
+     ]
+    },
+    {
+     "category": 51,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "EGY",
+      "GBR",
+      "BRA",
+      "KOR"
+     ]
+    },
+    {
+     "category": 53,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 12,
+     "new_countries": [
+      "SEN",
+      "GBR",
+      "FRA",
+      "IRQ"
+     ]
+    },
+    {
+     "category": 54,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 7,
+     "new_countries": [
+      "BRA",
+      "IDN",
+      "FRA",
+      "BRA"
+     ]
+    },
+    {
+     "category": 55,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 10,
+     "new_countries": [
+      "FRA",
+      "BRA",
+      "KOR",
+      "IDN"
+     ]
+    },
+    {
+     "category": 59,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 11,
+     "new_countries": [
+      "NLD",
+      "EGY",
+      "FRA",
+      "BRA"
+     ]
+    },
+    {
+     "category": 60,
+     "levels": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      15
+     ],
+     "n_targets": 14,
+     "new_countries": [
+      "NLD",
+      "GBR",
+      "BRA",
+      "MAR"
+     ]
+    }
+   ],
+   "draw": 7,
+   "partition": 328,
+   "target": [
+    "AFG",
+    "AGO",
+    "ANT",
+    "ARG",
+    "AUS",
+    "AUT",
+    "AZE",
+    "BGR",
+    "BHS",
+    "BIH",
+    "BRN",
+    "BWA",
+    "CIV",
+    "CMR",
+    "COG",
+    "COL",
+    "CUB",
+    "CZE",
+    "DJI",
+    "DOM",
+    "EST",
+    "ETH",
+    "FIN",
+    "GEO",
+    "GHA",
+    "GLP",
+    "GNQ",
+    "GRD",
+    "GTM",
+    "GUF",
+    "GUY",
+    "HND",
+    "HTI",
+    "IND",
+    "IRL",
+    "ITA",
+    "JAM",
+    "JOR",
+    "JPN",
+    "KGZ",
+    "KWT",
+    "LBY",
+    "LKA",
+    "LTU",
+    "LVA",
+    "MAC",
+    "MCO",
+    "MEX",
+    "MLT",
+    "MMR",
+    "MNE",
+    "MNG",
+    "MOZ",
+    "MTQ",
+    "MYS",
+    "NAM",
+    "NCL",
+    "PER",
+    "PHL",
+    "PNG",
+    "POL",
+    "PRI",
+    "PRT",
+    "PYF",
+    "SAU",
+    "SGP",
+    "SLE",
+    "SLV",
+    "STP",
+    "SVK",
+    "TCD",
+    "TKM",
+    "TON",
+    "TZA",
+    "UGA",
+    "USA",
+    "UZB",
+    "VEN",
+    "VGB",
+    "VUT",
+    "WSM",
+    "YEM"
+   ],
+   "visit": [
+    "AND",
+    "BHR",
+    "BLZ",
+    "BMU",
+    "BRA",
+    "BTN",
+    "CA-",
+    "CYP",
+    "EGY",
+    "FRA",
+    "GAB",
+    "GBR",
+    "GMB",
+    "HKG",
+    "HRV",
+    "IDN",
+    "IOT",
+    "IRQ",
+    "ISL",
+    "KEN",
+    "KOR",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MSR",
+    "NLD",
+    "NOR",
+    "REU",
+    "SDN",
+    "SEN",
+    "SUR",
+    "TCA",
+    "TJK",
+    "VNM"
+   ]
+  }
+ ],
+ "eval_objects": 10,
+ "images_per_object": 2,
+ "images_sha256": "a23506b0489c12d321d0113f4f682741218ef8533424878150b16b5a9ce39abc",
+ "levels": [
+  1,
+  2,
+  3,
+  5,
+  8,
+  15
+ ],
+ "max_eval": 60,
+ "members_sha256": "174ce65d1a8185c9b6db32b9bfb070525fb99bbdfc206146d238c3116d5bca0e",
+ "metadata_sha256": "fe1c5cdf7e983efb8a5f387347a45d49c6be3ec47c76ebeda9244d046f9b73f4",
+ "n_archive_objects": 15,
+ "n_replicates": 4,
+ "n_visit_objects": 6,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "version": "fmow-places-v1"
+}
