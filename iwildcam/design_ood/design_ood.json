@@ -1,0 +1,710 @@
+{
+  "arms": [
+    "swap",
+    "new_site",
+    "old_same"
+  ],
+  "created_unix": 1798121811,
+  "design_version": "ood-validation-v1",
+  "max_evaluation_images": 4000,
+  "members_sha256": "3609f40a22834a7044a7a8eed7cfe1a65993d0c2d5c536220b293fc37b75c174",
+  "min_bursts_per_species": 3,
+  "min_images_per_species": 20,
+  "min_species": 2,
+  "n_preview": 5,
+  "pair_design_sha256": "35236819993a0eccb5ab8f4bd855e3bfeb8b470911ecd04fcbb4e63115ea1326",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "selection_uses_model_results": false,
+  "sources": [
+    230,
+    54,
+    26,
+    221,
+    296,
+    307,
+    2,
+    255,
+    46,
+    117,
+    63,
+    102,
+    304,
+    118,
+    286,
+    168,
+    259,
+    262,
+    23,
+    294,
+    295,
+    235,
+    162,
+    5,
+    160,
+    186,
+    232,
+    205,
+    158,
+    6
+  ],
+  "species_design_sha256": "e5148734c71ae1d927767c8f911a2dc9e9ce942bd1074b8a3502f88299fe6835",
+  "targets": [
+    {
+      "core_animals": [
+        4,
+        8,
+        15,
+        145,
+        146,
+        147,
+        148,
+        151
+      ],
+      "location": 3,
+      "n_bursts": 100,
+      "n_evaluation": 716,
+      "preview_animals": [
+        146,
+        15,
+        146,
+        8,
+        146
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        24,
+        32,
+        36,
+        95
+      ],
+      "location": 24,
+      "n_bursts": 59,
+      "n_evaluation": 325,
+      "preview_animals": [
+        37,
+        24,
+        95,
+        24,
+        36
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        15,
+        87,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "location": 27,
+      "n_bursts": 108,
+      "n_evaluation": 870,
+      "preview_animals": [
+        148,
+        148,
+        147,
+        87,
+        148
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        24,
+        28,
+        36,
+        47,
+        96
+      ],
+      "location": 56,
+      "n_bursts": 54,
+      "n_evaluation": 266,
+      "preview_animals": [
+        36,
+        24,
+        24,
+        24,
+        36
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        4,
+        6,
+        8,
+        15,
+        87,
+        146,
+        147,
+        148,
+        149,
+        151,
+        153
+      ],
+      "location": 57,
+      "n_bursts": 192,
+      "n_evaluation": 1411,
+      "preview_animals": [
+        172,
+        147,
+        149,
+        8,
+        152
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        33,
+        116,
+        120
+      ],
+      "location": 58,
+      "n_bursts": 72,
+      "n_evaluation": 527,
+      "preview_animals": [
+        33,
+        116,
+        33,
+        120,
+        33
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        33,
+        114,
+        115,
+        116,
+        117
+      ],
+      "location": 66,
+      "n_bursts": 136,
+      "n_evaluation": 882,
+      "preview_animals": [
+        116,
+        116,
+        116,
+        116,
+        33
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        72,
+        113
+      ],
+      "location": 69,
+      "n_bursts": 94,
+      "n_evaluation": 281,
+      "preview_animals": [
+        72,
+        72,
+        113,
+        68,
+        113
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        36,
+        47,
+        52,
+        95
+      ],
+      "location": 73,
+      "n_bursts": 142,
+      "n_evaluation": 775,
+      "preview_animals": [
+        52,
+        36,
+        52,
+        36,
+        48
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        24,
+        52
+      ],
+      "location": 78,
+      "n_bursts": 67,
+      "n_evaluation": 346,
+      "preview_animals": [
+        52,
+        52,
+        36,
+        52,
+        52
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        116,
+        120
+      ],
+      "location": 81,
+      "n_bursts": 24,
+      "n_evaluation": 141,
+      "preview_animals": [
+        116,
+        120,
+        116,
+        120,
+        120
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        114,
+        116
+      ],
+      "location": 95,
+      "n_bursts": 146,
+      "n_evaluation": 1131,
+      "preview_animals": [
+        114,
+        116,
+        116,
+        116,
+        116
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        8,
+        15,
+        87,
+        145,
+        146,
+        147,
+        149,
+        153
+      ],
+      "location": 101,
+      "n_bursts": 434,
+      "n_evaluation": 2975,
+      "preview_animals": [
+        146,
+        146,
+        146,
+        146,
+        146
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        2,
+        4,
+        8,
+        15,
+        87,
+        145,
+        146,
+        147,
+        148,
+        149,
+        152,
+        153
+      ],
+      "location": 120,
+      "n_bursts": 372,
+      "n_evaluation": 3449,
+      "preview_animals": [
+        149,
+        145,
+        146,
+        4,
+        89
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        24,
+        52
+      ],
+      "location": 125,
+      "n_bursts": 63,
+      "n_evaluation": 238,
+      "preview_animals": [
+        24,
+        96,
+        52,
+        24,
+        52
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        115,
+        116
+      ],
+      "location": 127,
+      "n_bursts": 40,
+      "n_evaluation": 241,
+      "preview_animals": [
+        120,
+        115,
+        116,
+        126,
+        115
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        24,
+        36
+      ],
+      "location": 154,
+      "n_bursts": 39,
+      "n_evaluation": 186,
+      "preview_animals": [
+        96,
+        44,
+        24,
+        36,
+        36
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        24,
+        36,
+        48,
+        52,
+        93
+      ],
+      "location": 163,
+      "n_bursts": 81,
+      "n_evaluation": 420,
+      "preview_animals": [
+        52,
+        52,
+        36,
+        36,
+        52
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        24,
+        36
+      ],
+      "location": 169,
+      "n_bursts": 29,
+      "n_evaluation": 137,
+      "preview_animals": [
+        36,
+        24,
+        36,
+        36,
+        36
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        24,
+        32,
+        36,
+        48,
+        52,
+        93
+      ],
+      "location": 171,
+      "n_bursts": 95,
+      "n_evaluation": 514,
+      "preview_animals": [
+        48,
+        48,
+        48,
+        24,
+        48
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        32,
+        36,
+        49
+      ],
+      "location": 211,
+      "n_bursts": 54,
+      "n_evaluation": 209,
+      "preview_animals": [
+        49,
+        32,
+        36,
+        36,
+        36
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        33,
+        114,
+        115,
+        116
+      ],
+      "location": 217,
+      "n_bursts": 85,
+      "n_evaluation": 598,
+      "preview_animals": [
+        116,
+        116,
+        116,
+        114,
+        116
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        1,
+        2,
+        4,
+        8,
+        15,
+        146,
+        151
+      ],
+      "location": 260,
+      "n_bursts": 232,
+      "n_evaluation": 2110,
+      "preview_animals": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        4,
+        8,
+        15,
+        17,
+        145,
+        146,
+        147,
+        151
+      ],
+      "location": 270,
+      "n_bursts": 457,
+      "n_evaluation": 2698,
+      "preview_animals": [
+        4,
+        146,
+        146,
+        146,
+        145
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        36,
+        48,
+        52
+      ],
+      "location": 275,
+      "n_bursts": 33,
+      "n_evaluation": 174,
+      "preview_animals": [
+        48,
+        37,
+        52,
+        52,
+        52
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        24,
+        32,
+        47,
+        49,
+        52,
+        95
+      ],
+      "location": 287,
+      "n_bursts": 140,
+      "n_evaluation": 849,
+      "preview_animals": [
+        95,
+        52,
+        47,
+        32,
+        95
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        24,
+        28,
+        32,
+        36,
+        48,
+        52,
+        96
+      ],
+      "location": 288,
+      "n_bursts": 450,
+      "n_evaluation": 3997,
+      "preview_animals": [
+        36,
+        36,
+        36,
+        43,
+        32
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        4,
+        8,
+        87,
+        145,
+        146
+      ],
+      "location": 289,
+      "n_bursts": 101,
+      "n_evaluation": 660,
+      "preview_animals": [
+        145,
+        145,
+        145,
+        20,
+        146
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        2,
+        4,
+        8,
+        15,
+        17,
+        87,
+        145,
+        146,
+        147,
+        148,
+        149,
+        153
+      ],
+      "location": 301,
+      "n_bursts": 248,
+      "n_evaluation": 2090,
+      "preview_animals": [
+        87,
+        87,
+        145,
+        145,
+        8
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        2,
+        4,
+        8,
+        15,
+        145,
+        146,
+        147,
+        148,
+        149,
+        151,
+        153
+      ],
+      "location": 309,
+      "n_bursts": 350,
+      "n_evaluation": 2595,
+      "preview_animals": [
+        4,
+        147,
+        147,
+        153,
+        147
+      ],
+      "split": "val"
+    },
+    {
+      "core_animals": [
+        2,
+        6,
+        8,
+        15,
+        146,
+        147,
+        148
+      ],
+      "location": 311,
+      "n_bursts": 258,
+      "n_evaluation": 2055,
+      "preview_animals": [
+        2,
+        8,
+        2,
+        2,
+        15
+      ],
+      "split": "test"
+    },
+    {
+      "core_animals": [
+        8,
+        87,
+        145,
+        147,
+        148,
+        151
+      ],
+      "location": 320,
+      "n_bursts": 109,
+      "n_evaluation": 1090,
+      "preview_animals": [
+        179,
+        20,
+        87,
+        147,
+        20
+      ],
+      "split": "val"
+    }
+  ]
+}

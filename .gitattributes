@@ -8,3 +8,4 @@ results/** -text
 iwildcam/design_pairs/** -text
 
 iwildcam/design_species/** -text
+iwildcam/design_ood/** -text
