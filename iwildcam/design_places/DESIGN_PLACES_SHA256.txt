@@ -1,0 +1,1 @@
+02efb8fbc058062a548eae12c6af23a3eea792abb989804561e6a9add86567f0  design_places.json

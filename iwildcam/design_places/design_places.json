@@ -1,0 +1,1287 @@
+{
+ "archive_size": 12000,
+ "design_version": "places-test-v2",
+ "draws": [
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "few_places": [
+      72,
+      215,
+      35
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 12,
+     "new_places": [
+      163,
+      125,
+      233,
+      271,
+      60,
+      5
+     ]
+    },
+    {
+     "animal": 32,
+     "few_places": [
+      97,
+      14,
+      135
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 7,
+     "new_places": [
+      219,
+      90,
+      166,
+      23,
+      24,
+      287
+     ]
+    },
+    {
+     "animal": 36,
+     "few_places": [
+      213,
+      35,
+      256
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 10,
+     "new_places": [
+      70,
+      205,
+      166,
+      304,
+      56,
+      142
+     ]
+    },
+    {
+     "animal": 48,
+     "few_places": [
+      121,
+      72,
+      1
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 8,
+     "new_places": [
+      96,
+      288,
+      201,
+      171,
+      52,
+      5
+     ]
+    },
+    {
+     "animal": 49,
+     "few_places": [
+      141,
+      97,
+      213
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 5,
+     "new_places": [
+      225,
+      211,
+      287,
+      90,
+      142,
+      52
+     ]
+    },
+    {
+     "animal": 52,
+     "few_places": [
+      35,
+      290,
+      140
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 14,
+     "new_places": [
+      85,
+      312,
+      171,
+      78,
+      201,
+      90
+     ]
+    },
+    {
+     "animal": 115,
+     "few_places": [
+      291,
+      33,
+      123
+     ],
+     "n_bursts_from_few_places": 6,
+     "n_many_places": 8,
+     "n_targets": 5,
+     "new_places": [
+      303,
+      127,
+      66,
+      217,
+      200,
+      316
+     ]
+    },
+    {
+     "animal": 116,
+     "few_places": [
+      33,
+      113,
+      71
+     ],
+     "n_bursts_from_few_places": 7,
+     "n_many_places": 7,
+     "n_targets": 8,
+     "new_places": [
+      13,
+      303,
+      81,
+      200,
+      58,
+      236
+     ]
+    }
+   ],
+   "draw": 0,
+   "n_archive_locations": 104,
+   "side": 0,
+   "split": 9
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "few_places": [
+      90,
+      77,
+      312
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 11,
+     "new_places": [
+      1,
+      5,
+      140,
+      125,
+      163,
+      215
+     ]
+    },
+    {
+     "animal": 32,
+     "few_places": [
+      300,
+      142,
+      166
+     ],
+     "n_bursts_from_few_places": 4,
+     "n_many_places": 14,
+     "n_targets": 6,
+     "new_places": [
+      247,
+      205,
+      211,
+      288,
+      135,
+      287
+     ]
+    },
+    {
+     "animal": 36,
+     "few_places": [
+      219,
+      293,
+      252
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 12,
+     "new_places": [
+      211,
+      1,
+      138,
+      135,
+      213,
+      73
+     ]
+    },
+    {
+     "animal": 48,
+     "few_places": [
+      52,
+      47,
+      201
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 7,
+     "new_places": [
+      288,
+      121,
+      97,
+      163,
+      1,
+      141
+     ]
+    },
+    {
+     "animal": 49,
+     "few_places": [
+      142,
+      208,
+      225
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 7,
+     "new_places": [
+      211,
+      1,
+      97,
+      213,
+      141,
+      161
+     ]
+    },
+    {
+     "animal": 52,
+     "few_places": [
+      201,
+      312,
+      271
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 11,
+     "new_places": [
+      275,
+      138,
+      171,
+      232,
+      215,
+      61
+     ]
+    },
+    {
+     "animal": 115,
+     "few_places": [
+      164,
+      303,
+      316
+     ],
+     "n_bursts_from_few_places": 6,
+     "n_many_places": 9,
+     "n_targets": 5,
+     "new_places": [
+      66,
+      291,
+      217,
+      127,
+      298,
+      123
+     ]
+    },
+    {
+     "animal": 116,
+     "few_places": [
+      122,
+      281,
+      316
+     ],
+     "n_bursts_from_few_places": 6,
+     "n_many_places": 8,
+     "n_targets": 7,
+     "new_places": [
+      113,
+      217,
+      81,
+      298,
+      95,
+      127
+     ]
+    }
+   ],
+   "draw": 1,
+   "n_archive_locations": 108,
+   "side": 1,
+   "split": 9
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "few_places": [
+      35,
+      12,
+      215
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 8,
+     "new_places": [
+      24,
+      288,
+      287,
+      271,
+      154,
+      47
+     ]
+    },
+    {
+     "animal": 32,
+     "few_places": [
+      247,
+      135,
+      90
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 6,
+     "new_places": [
+      287,
+      23,
+      300,
+      166,
+      256,
+      288
+     ]
+    },
+    {
+     "animal": 36,
+     "few_places": [
+      219,
+      35,
+      1
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 12,
+     "new_places": [
+      256,
+      56,
+      163,
+      166,
+      211,
+      23
+     ]
+    },
+    {
+     "animal": 48,
+     "few_places": [
+      215,
+      52,
+      141
+     ],
+     "n_bursts_from_few_places": 5,
+     "n_many_places": 13,
+     "n_targets": 9,
+     "new_places": [
+      133,
+      209,
+      171,
+      47,
+      72,
+      121
+     ]
+    },
+    {
+     "animal": 49,
+     "few_places": [
+      97,
+      90,
+      52
+     ],
+     "n_bursts_from_few_places": 6,
+     "n_many_places": 12,
+     "n_targets": 7,
+     "new_places": [
+      121,
+      213,
+      211,
+      142,
+      208,
+      225
+     ]
+    },
+    {
+     "animal": 52,
+     "few_places": [
+      140,
+      52,
+      61
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 12,
+     "new_places": [
+      287,
+      312,
+      213,
+      208,
+      304,
+      232
+     ]
+    },
+    {
+     "animal": 115,
+     "few_places": [
+      291,
+      33,
+      316
+     ],
+     "n_bursts_from_few_places": 6,
+     "n_many_places": 10,
+     "n_targets": 5,
+     "new_places": [
+      303,
+      164,
+      217,
+      123,
+      66,
+      200
+     ]
+    },
+    {
+     "animal": 116,
+     "few_places": [
+      173,
+      316,
+      71
+     ],
+     "n_bursts_from_few_places": 6,
+     "n_many_places": 8,
+     "n_targets": 7,
+     "new_places": [
+      236,
+      186,
+      95,
+      122,
+      66,
+      281
+     ]
+    }
+   ],
+   "draw": 2,
+   "n_archive_locations": 108,
+   "side": 0,
+   "split": 17
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "few_places": [
+      72,
+      312,
+      47
+     ],
+     "n_bursts_from_few_places": 5,
+     "n_many_places": 13,
+     "n_targets": 15,
+     "new_places": [
+      15,
+      287,
+      140,
+      24,
+      125,
+      60
+     ]
+    },
+    {
+     "animal": 32,
+     "few_places": [
+      256,
+      166,
+      142
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 7,
+     "new_places": [
+      135,
+      90,
+      14,
+      97,
+      23,
+      205
+     ]
+    },
+    {
+     "animal": 36,
+     "few_places": [
+      213,
+      121,
+      142
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 10,
+     "new_places": [
+      138,
+      56,
+      293,
+      1,
+      169,
+      73
+     ]
+    },
+    {
+     "animal": 48,
+     "few_places": [
+      47,
+      72,
+      121
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 6,
+     "new_places": [
+      171,
+      5,
+      1,
+      97,
+      215,
+      52
+     ]
+    },
+    {
+     "animal": 49,
+     "few_places": [
+      208,
+      142,
+      161
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 5,
+     "new_places": [
+      52,
+      287,
+      211,
+      97,
+      141,
+      90
+     ]
+    },
+    {
+     "animal": 52,
+     "few_places": [
+      300,
+      47,
+      213
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 13,
+     "new_places": [
+      290,
+      293,
+      138,
+      140,
+      232,
+      73
+     ]
+    },
+    {
+     "animal": 116,
+     "few_places": [
+      281,
+      236,
+      113
+     ],
+     "n_bursts_from_few_places": 7,
+     "n_many_places": 7,
+     "n_targets": 8,
+     "new_places": [
+      127,
+      298,
+      186,
+      33,
+      217,
+      58
+     ]
+    }
+   ],
+   "draw": 3,
+   "n_archive_locations": 104,
+   "side": 1,
+   "split": 17
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "few_places": [
+      72,
+      90,
+      97
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 12,
+     "new_places": [
+      56,
+      47,
+      60,
+      163,
+      288,
+      24
+     ]
+    },
+    {
+     "animal": 32,
+     "few_places": [
+      97,
+      256,
+      135
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 4,
+     "new_places": [
+      211,
+      205,
+      23,
+      219,
+      142,
+      252
+     ]
+    },
+    {
+     "animal": 36,
+     "few_places": [
+      135,
+      256,
+      70
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 11,
+     "new_places": [
+      121,
+      133,
+      211,
+      5,
+      205,
+      140
+     ]
+    },
+    {
+     "animal": 48,
+     "few_places": [
+      201,
+      97,
+      141
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 6,
+     "new_places": [
+      133,
+      47,
+      171,
+      52,
+      209,
+      206
+     ]
+    },
+    {
+     "animal": 49,
+     "few_places": [
+      90,
+      97,
+      208
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 6,
+     "new_places": [
+      225,
+      287,
+      121,
+      213,
+      142,
+      161
+     ]
+    },
+    {
+     "animal": 52,
+     "few_places": [
+      201,
+      138,
+      208
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 12,
+     "new_places": [
+      271,
+      312,
+      163,
+      137,
+      73,
+      125
+     ]
+    },
+    {
+     "animal": 115,
+     "few_places": [
+      164,
+      291,
+      123
+     ],
+     "n_bursts_from_few_places": 6,
+     "n_many_places": 10,
+     "n_targets": 5,
+     "new_places": [
+      217,
+      127,
+      200,
+      33,
+      316,
+      66
+     ]
+    },
+    {
+     "animal": 116,
+     "few_places": [
+      303,
+      71,
+      298
+     ],
+     "n_bursts_from_few_places": 6,
+     "n_many_places": 8,
+     "n_targets": 7,
+     "new_places": [
+      236,
+      66,
+      200,
+      13,
+      186,
+      316
+     ]
+    }
+   ],
+   "draw": 4,
+   "n_archive_locations": 111,
+   "side": 0,
+   "split": 23
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "few_places": [
+      15,
+      140,
+      77
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 11,
+     "new_places": [
+      233,
+      215,
+      125,
+      24,
+      90,
+      154
+     ]
+    },
+    {
+     "animal": 32,
+     "few_places": [
+      14,
+      142,
+      166
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 9,
+     "new_places": [
+      90,
+      205,
+      23,
+      287,
+      256,
+      247
+     ]
+    },
+    {
+     "animal": 36,
+     "few_places": [
+      140,
+      142,
+      252
+     ],
+     "n_bursts_from_few_places": 4,
+     "n_many_places": 14,
+     "n_targets": 11,
+     "new_places": [
+      91,
+      178,
+      73,
+      211,
+      24,
+      1
+     ]
+    },
+    {
+     "animal": 48,
+     "few_places": [
+      52,
+      47,
+      133
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 9,
+     "new_places": [
+      96,
+      1,
+      288,
+      72,
+      5,
+      215
+     ]
+    },
+    {
+     "animal": 49,
+     "few_places": [
+      52,
+      142,
+      161
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 6,
+     "new_places": [
+      287,
+      141,
+      211,
+      1,
+      90,
+      208
+     ]
+    },
+    {
+     "animal": 52,
+     "few_places": [
+      140,
+      137,
+      312
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 13,
+     "new_places": [
+      138,
+      10,
+      90,
+      135,
+      232,
+      23
+     ]
+    },
+    {
+     "animal": 115,
+     "few_places": [
+      200,
+      316,
+      33
+     ],
+     "n_bursts_from_few_places": 7,
+     "n_many_places": 7,
+     "n_targets": 5,
+     "new_places": [
+      164,
+      291,
+      298,
+      217,
+      123,
+      303
+     ]
+    },
+    {
+     "animal": 116,
+     "few_places": [
+      200,
+      316,
+      173
+     ],
+     "n_bursts_from_few_places": 7,
+     "n_many_places": 7,
+     "n_targets": 8,
+     "new_places": [
+      122,
+      95,
+      66,
+      58,
+      298,
+      217
+     ]
+    }
+   ],
+   "draw": 5,
+   "n_archive_locations": 101,
+   "side": 1,
+   "split": 23
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "few_places": [
+      140,
+      47,
+      15
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 11,
+     "new_places": [
+      154,
+      287,
+      288,
+      293,
+      5,
+      312
+     ]
+    },
+    {
+     "animal": 32,
+     "few_places": [
+      300,
+      166,
+      90
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 6,
+     "new_places": [
+      23,
+      288,
+      219,
+      256,
+      211,
+      205
+     ]
+    },
+    {
+     "animal": 36,
+     "few_places": [
+      70,
+      1,
+      35
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 13,
+     "new_places": [
+      171,
+      125,
+      56,
+      91,
+      293,
+      5
+     ]
+    },
+    {
+     "animal": 48,
+     "few_places": [
+      201,
+      1,
+      52
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 6,
+     "new_places": [
+      133,
+      171,
+      141,
+      121,
+      97,
+      209
+     ]
+    },
+    {
+     "animal": 49,
+     "few_places": [
+      161,
+      90,
+      225
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 6,
+     "new_places": [
+      208,
+      287,
+      97,
+      141,
+      142,
+      121
+     ]
+    },
+    {
+     "animal": 52,
+     "few_places": [
+      10,
+      300,
+      47
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 11,
+     "new_places": [
+      138,
+      275,
+      290,
+      73,
+      78,
+      287
+     ]
+    },
+    {
+     "animal": 115,
+     "few_places": [
+      123,
+      303,
+      164
+     ],
+     "n_bursts_from_few_places": 6,
+     "n_many_places": 9,
+     "n_targets": 5,
+     "new_places": [
+      200,
+      298,
+      291,
+      127,
+      33,
+      66
+     ]
+    },
+    {
+     "animal": 116,
+     "few_places": [
+      71,
+      13,
+      303
+     ],
+     "n_bursts_from_few_places": 7,
+     "n_many_places": 7,
+     "n_targets": 8,
+     "new_places": [
+      66,
+      291,
+      217,
+      200,
+      81,
+      122
+     ]
+    }
+   ],
+   "draw": 6,
+   "n_archive_locations": 97,
+   "side": 0,
+   "split": 34
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "few_places": [
+      215,
+      77,
+      12
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 12,
+     "new_places": [
+      78,
+      1,
+      125,
+      140,
+      52,
+      90
+     ]
+    },
+    {
+     "animal": 32,
+     "few_places": [
+      256,
+      97,
+      14
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 7,
+     "new_places": [
+      211,
+      23,
+      252,
+      287,
+      205,
+      300
+     ]
+    },
+    {
+     "animal": 36,
+     "few_places": [
+      219,
+      142,
+      256
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 9,
+     "new_places": [
+      205,
+      125,
+      35,
+      213,
+      166,
+      252
+     ]
+    },
+    {
+     "animal": 48,
+     "few_places": [
+      141,
+      133,
+      209
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 9,
+     "new_places": [
+      47,
+      206,
+      234,
+      52,
+      72,
+      5
+     ]
+    },
+    {
+     "animal": 49,
+     "few_places": [
+      142,
+      97,
+      121
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 6,
+     "new_places": [
+      161,
+      213,
+      52,
+      211,
+      90,
+      287
+     ]
+    },
+    {
+     "animal": 52,
+     "few_places": [
+      215,
+      312,
+      135
+     ],
+     "n_bursts_from_few_places": 3,
+     "n_many_places": 15,
+     "n_targets": 14,
+     "new_places": [
+      90,
+      287,
+      23,
+      213,
+      300,
+      52
+     ]
+    },
+    {
+     "animal": 115,
+     "few_places": [
+      291,
+      200,
+      33
+     ],
+     "n_bursts_from_few_places": 7,
+     "n_many_places": 8,
+     "n_targets": 5,
+     "new_places": [
+      316,
+      127,
+      66,
+      123,
+      164,
+      217
+     ]
+    },
+    {
+     "animal": 116,
+     "few_places": [
+      173,
+      122,
+      200
+     ],
+     "n_bursts_from_few_places": 6,
+     "n_many_places": 8,
+     "n_targets": 7,
+     "new_places": [
+      66,
+      13,
+      217,
+      303,
+      81,
+      316
+     ]
+    }
+   ],
+   "draw": 7,
+   "n_archive_locations": 115,
+   "side": 1,
+   "split": 34
+  }
+ ],
+ "eval_bursts": 3,
+ "eval_images": 20,
+ "few": 3,
+ "images_per_burst": 2,
+ "images_sha256": "1b9ad54bd9fe78e7e6c73605e5729a0c460fa8e6be1e182a2e3261c5f6b1408b",
+ "max_eval": 200,
+ "members_sha256": "cbe4e46d645035c99b2d77de7a702f6d593207bfeaea1e13f7fa5d613b4b4a36",
+ "min_places": 7,
+ "n_add": 12,
+ "n_archive": 30,
+ "n_replicates": 6,
+ "ood_design_sha256": "62569fc8d3c4ca661804d03a65be9720aaab4ceaa03e7be52b6dc17da12cd803",
+ "pair_design_sha256": "35236819993a0eccb5ab8f4bd855e3bfeb8b470911ecd04fcbb4e63115ea1326",
+ "rich_bursts": 7,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "selection_uses_model_results": false
+}

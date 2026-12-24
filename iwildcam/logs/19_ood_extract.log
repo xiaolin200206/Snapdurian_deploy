@@ -1,0 +1,14 @@
+Extracting 35116 new images and 64 check images.
+  batch 0/550
+  batch 50/550
+  batch 100/550
+  batch 150/550
+  batch 200/550
+  batch 250/550
+  batch 300/550
+  batch 350/550
+  batch 400/550
+  batch 450/550
+  batch 500/550
+Agreement with the existing features: lowest cosine 1.00000
+Saved 35116 embeddings to /root/autodl-tmp/iwildcam_replication/features/resnet50_imagenet_v2_448_ood.pt

@@ -1,0 +1,8 @@
+Extracting 7498 new images.
+  batch 0/118
+  batch 20/118
+  batch 40/118
+  batch 60/118
+  batch 80/118
+  batch 100/118
+Saved 7498 embeddings to /root/autodl-tmp/iwildcam_replication/features/resnet50_imagenet_v2_448_species.pt

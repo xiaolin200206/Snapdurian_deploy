@@ -1,0 +1,35 @@
+Unused images at old locations: 55211 from 212 locations
+  23416 of them from bursts that are not in the corpus
+  location 230: 200 of 200 images matched by class; 22 old ones share a burst with the corpus
+  location 54: 200 of 200 images matched by class; 81 old ones share a burst with the corpus
+  location 26: 196 of 200 images matched by class; 24 old ones share a burst with the corpus
+  location 221: 197 of 200 images matched by class; 73 old ones share a burst with the corpus
+  location 296: 166 of 200 images matched by class; 17 old ones share a burst with the corpus
+  location 307: 200 of 200 images matched by class; 10 old ones share a burst with the corpus
+  location 2: 194 of 200 images matched by class; 22 old ones share a burst with the corpus
+  location 255: 196 of 200 images matched by class; 9 old ones share a burst with the corpus
+  location 46: 200 of 200 images matched by class; 0 old ones share a burst with the corpus
+  location 117: 191 of 200 images matched by class; 8 old ones share a burst with the corpus
+  location 63: 167 of 200 images matched by class; 21 old ones share a burst with the corpus
+  location 102: 158 of 200 images matched by class; 16 old ones share a burst with the corpus
+  location 304: 200 of 200 images matched by class; 0 old ones share a burst with the corpus
+  location 118: 199 of 200 images matched by class; 35 old ones share a burst with the corpus
+  location 286: 197 of 200 images matched by class; 9 old ones share a burst with the corpus
+  location 168: 182 of 200 images matched by class; 20 old ones share a burst with the corpus
+  location 259: 119 of 200 images matched by class; 33 old ones share a burst with the corpus
+  location 262: 191 of 200 images matched by class; 38 old ones share a burst with the corpus
+  location 23: 200 of 200 images matched by class; 0 old ones share a burst with the corpus
+  location 294: 146 of 200 images matched by class; 22 old ones share a burst with the corpus
+  location 295: 192 of 200 images matched by class; 13 old ones share a burst with the corpus
+  location 235: 200 of 200 images matched by class; 0 old ones share a burst with the corpus
+  location 162: 197 of 200 images matched by class; 74 old ones share a burst with the corpus
+  location 5: 180 of 200 images matched by class; 14 old ones share a burst with the corpus
+  location 160: 177 of 200 images matched by class; 27 old ones share a burst with the corpus
+  location 186: 196 of 200 images matched by class; 0 old ones share a burst with the corpus
+  location 232: 200 of 200 images matched by class; 14 old ones share a burst with the corpus
+  location 205: 200 of 200 images matched by class; 7 old ones share a burst with the corpus
+  location 158: 200 of 200 images matched by class; 0 old ones share a burst with the corpus
+  location 6: 197 of 200 images matched by class; 36 old ones share a burst with the corpus
+30 of 30 sources have at least 100 matched images
+Design SHA-256: e5148734c71ae1d927767c8f911a2dc9e9ce942bd1074b8a3502f88299fe6835
+Commit design_species/ and SPECIES_CONTROL_PLAN.md before running train.
