@@ -10,3 +10,5 @@ iwildcam/design_pairs/** -text
 iwildcam/design_species/** -text
 iwildcam/design_ood/** -text
 iwildcam/design_places/** -text
+iwildcam/design_curve/** -text
+iwildcam/design_overnight/** -text
