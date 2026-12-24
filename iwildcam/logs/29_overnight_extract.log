@@ -1,0 +1,15 @@
+Extracting 2405 images with ResNet-50.
+  batch 0/19
+Extracting 66424 images with ViT-B/16.
+  batch 0/519
+  batch 50/519
+  batch 100/519
+  batch 150/519
+  batch 200/519
+  batch 250/519
+  batch 300/519
+  batch 350/519
+  batch 400/519
+  batch 450/519
+  batch 500/519
+Features saved.
