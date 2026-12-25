@@ -1,8 +1,19 @@
-# iWildCam replication (retrospective)
+# Camera traps (WILDS-iWildCam v2.0)
 
-This folder holds the second domain of the paper: the durian study's acquisition comparison rebuilt on
-camera traps with WILDS-iWildCam v2.0. **It is a retrospective replication, designed after the durian results
-were known. It is not pre-registered.** Everything needed to rerun it from the public dataset is here.
+This folder holds one retrospective analysis and the registered tests that followed it. Each registered test has a frozen design and a
+plan that were committed before its models were trained.
+
+| Analysis | Design | Plan | Script | Results |
+|---|---|---|---|---|
+| Two chains of locations (retrospective, not registered) | `design/` | this file | `iwildcam_replication.py`, `iwildcam_controls.py` | `results/` |
+| 870 pairs of locations | `design_pairs/` | `SITEPAIRS_ANALYSIS_PLAN.md` | `iwildcam_sitepairs.py` | `results_pairs/` |
+| Same animals from known places | `design_species/` | `SPECIES_CONTROL_PLAN.md` | `iwildcam_species_control.py` | `results_species/` |
+| Untouched locations | `design_ood/` | `OOD_VALIDATION_PLAN.md` | `iwildcam_ood_validation.py` | `results_ood/` |
+| Narrow and wide archives | `design_places/` | `PLACES_TEST_PLAN.md` | `iwildcam_places_test.py` | `results_places/` |
+| Curve over 1 to 15 places (calibration) | `design_curve/` | `OVERNIGHT_PLAN.md` | `iwildcam_places_curve.py` | `results_curve/` |
+| Second image model and false alarms | `design_overnight/` | `OVERNIGHT_PLAN.md` | `iwildcam_overnight.py` | `results_overnight/` |
+
+The rest of this file describes the retrospective analysis and the site pairs.
 
 ## Question
 

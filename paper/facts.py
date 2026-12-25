@@ -1,0 +1,66 @@
+"""Every number that the manuscript states, computed from the released result files (independent of the figure code where possible)."""
+import sys, json, itertools
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
+import numpy as np, pandas as pd
+from scipy import stats
+import common as C, main_figures as M, supplementary_figures as S
+F = {}
+# farms
+t = C.farm_swap().groupby(["scored_on", "training_set"]).mAP50.mean().unstack(); d = t["newest farm swapped in"] - t["archive kept"]
+F["swap"] = d.values.tolist()
+tr = C.farm_trees(); h = tr.swap_minus_archive.to_numpy(); s = np.array(list(itertools.product([1, -1], repeat=len(h)))) @ h / len(h)
+F["trees"] = [int((h > 0).sum()), len(h), float((abs(s) >= abs(h.mean()) - 1e-12).mean())]
+p = C.farm_photos(); g = p.groupby(["scored_on", "archive_photographs", "photographs_of_farm_1"]).mAP50.mean()
+farms = list(t.index)
+F["last320"] = [g[f, 1589, 0] - g[f, 1269, 0] for f in farms]; F["plus80"] = [g[f, 1269, 80] - g[f, 1269, 0] for f in farms]; F["f80_minus_archive"] = [g[f, 1269, 80] - g[f, 1589, 0] for f in farms]
+r = json.loads((C.ROOT / "results/exploratory/public_replication.json").read_text("utf-8")); F["public_keys"] = list(r)[:20]
+# earlier farm runs
+e = S.earlier(); w = e.pivot_table(index=["eval_on", "heldout"], columns=["k", "m"], values="mAP50")
+for ev in ("heldout", "sabah"):
+    q = w.loc[ev]
+    for (a, b) in (((7, "15"), (2, "50")), ((4, "50"), (2, "all")), ((7, "50"), (4, "all"))):
+        x = q[a] - q[b]; rng = np.random.default_rng(0); bs = x.to_numpy()[rng.integers(0, 8, (10000, 8))].mean(1)
+        F[f"earlier {ev} {a}-{b}"] = [q[a].mean(), q[b].mean(), x.mean(), *np.percentile(bs, [2.5, 97.5]), int((x > 0).sum())]
+# cameras
+P = C.read("iwildcam/results_pairs/pair_effects.csv"); P = P[P.metric == "covered"]; F["pairs870"] = [P.effect.mean(), len(P)]
+F["most shared"] = P[P.overlap == P.groupby("target").overlap.transform("max")].groupby("target").effect.mean().mean()
+c = C.control(); F["control"] = [len(c), c.source.nunique(), c.target.nunique(), c.new_site.mean(), c.old_same.mean(), c.old_random.mean(), c.new_minus_same.mean(), c.new_minus_same.mean() / c.new_site.mean(), C.two_way(c, "new_minus_same")["p"]]
+u = C.untouched(); F["untouched"] = [len(u), u.source.nunique(), u.target.nunique(), u.new_minus_same.mean(), int((u.groupby("target").new_minus_same.mean() > 0).sum()), C.two_way(u, "new_minus_same", 0.975)["p"]]
+o = C.untouched(False); F["untouched other"] = [len(o), o.source.nunique(), o.target.nunique(), o.new_minus_same.mean(), o.new_site.mean(), o.old_same.mean()]
+for m in C.MODELS:
+    q = C.places(m); F[f"places {m}"] = q.mean().round(4).to_dict()
+    adv = q["narrow + new place"] - q["narrow + known places"]; wide = q["wide + new place"] - q["wide + known places"]
+    F[f"H3a {m}"] = C.t_interval(adv, .975); F[f"H3b {m}"] = C.t_interval(adv - wide, .975); F[f"wide adv {m}"] = C.t_interval(wide); F[f"wide30-narrow42known {m}"] = C.t_interval(q["wide"] - q["narrow + known places"]); F[f"wide30-narrow42new {m}"] = C.t_interval(q["wide"] - q["narrow + new place"])
+    for k in ("alarm", "f1"):
+        a = S.alarms(m)[k]; F[f"{k} {m}"] = C.t_interval((a["few", "new"] - a["few", "same"]) * (1000 if k == "alarm" else 1))
+    k = C.curve(m); b = k.groupby("places")[["base", "new", "return", "advantage"]].mean(); F[f"curve {m}"] = b.round(4).to_dict("index"); F[f"share of rise by 5 places {m}"] = (b.base[5] - b.base[1]) / (b.base[15] - b.base[1]); F[f"ratio at 1 {m}"] = b["new"][1] / b["return"][1]
+# villages
+for m in C.MODELS:
+    v = C.Villages(m); b = pd.DataFrame({a: [v.means(i, k).mean() for i in range(6)] for k, a in enumerate(("base", "new", "return"))}, index=C.LEVELS)
+    F[f"villages {m}"] = b.round(4).to_dict("index"); F[f"village ratio {m}"] = (b.new[1] - b.base[1]) / (b["return"][1] - b.base[1])
+    for nm, terms, l in (("P1", [(1, 0, 1), (-1, 0, 2)], .975), ("P2", [(1, 0, 1), (-1, 0, 2), (-1, 5, 1), (1, 5, 2)], .975), ("210 of 2 - 294 of 1", [(1, 1, 0), (-1, 0, 2)], .95), ("advantage at 12", [(1, 5, 1), (-1, 5, 2)], .95)):
+        F[f"villages {nm} {m}"] = {k: x for k, x in v.estimate(terms, l).items() if k != "values"}
+    F[f"share of rise by 5 countries {m}"] = (b.base[5] - b.base[1]) / (b.base[12] - b.base[1])
+# land use
+for m in C.MODELS:
+    a = C.land(m).advantage.unstack(); F[f"F1 {m}"] = C.t_interval(a[3].dropna(), 1 - .05 / 3); F[f"F2 {m}"] = C.t_interval((a[3] - a[15]).dropna(), 1 - .05 / 3)
+    a = C.land(m, 90, 2); q = a.advantage.unstack(); F[f"S1 {m}"] = C.t_interval(q[3], .975); F[f"S2 {m}"] = C.t_interval(q[3] - q[15], .975); F[f"land base 90 {m}"] = a.base.groupby("places").mean().round(4).to_dict(); F[f"land base 30 {m}"] = C.land(m, 30, 2).base.groupby("places").mean().round(4).to_dict()
+# account
+T = M.account_points(); F["account all"] = M.agreement(T)
+for (n, m), q in T.groupby(["data", "model"]): F[f"account {n} {m}"] = dict(B=q.B.iloc[0], slope=(q.measured_advantage @ q.predicted_advantage) / (q.predicted_advantage ** 2).sum(), predicted=q.predicted_advantage.round(4).tolist(), measured=q.measured_advantage.round(4).tolist())
+_, fits = C.collapse(); F["collapse"] = {str(k): float(v[1]) for k, v in fits.items()}
+Z = S.simulation(); F["simulation"] = {str(k): [float(np.corrcoef(q.predicted, q.advantage)[0, 1]), float(((q.advantage - q.predicted).abs()).max())] for k, q in Z.groupby("strength")}
+q = Z[Z.strength > 0]; F["simulation agreement"] = float(1 - ((q.advantage - q.predicted) ** 2).sum() / ((q.advantage - q.advantage.mean()) ** 2).sum())
+# account on the registered narrow/wide experiment
+A = C.read("iwildcam/design_places/members_places.csv").merge(C.read("iwildcam/design_places/images_places.csv")[["sample_id", "location"]], on="sample_id"); H = lambda x: float(((x.location.value_counts() / len(x)) ** 2).sum()); rows = []
+for (dr, an), q in A[A.animal > 0].groupby(["draw", "animal"]):
+    n, w = q[q.role == "few"], q[q.role == "many"]
+    if len(n):
+        for k in range(6):
+            a, b = q[(q.role == "new") & (q.replicate == k)], q[(q.role == "same") & (q.replicate == k)]
+            rows.append((an, H(n), H(w), H(pd.concat([n, b])) - H(pd.concat([n, a])), H(pd.concat([w, b])) - H(pd.concat([w, a]))))
+Q = pd.DataFrame(rows, columns=["animal", "narrow", "wide", "dn", "dw"]).groupby("animal").mean()
+for m in C.MODELS:
+    q = C.places(m); B = (q["wide"] - q["narrow"]).mean() / (Q.narrow - Q.wide).mean(); F[f"account on H3 {m}"] = dict(B=B, predicted_narrow=B * Q.dn.mean(), measured_narrow=(q["narrow + new place"] - q["narrow + known places"]).mean(), predicted_wide=B * Q.dw.mean(), measured_wide=(q["wide + new place"] - q["wide + known places"]).mean())
+json.dump(F, open(C.ROOT / "paper/results/facts.json", "w"), default=float, indent=1)
+for k, v in F.items(): print(k, "|", json.dumps(v, default=lambda x: round(float(x), 5))[:420])

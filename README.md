@@ -1,5 +1,38 @@
 # Snapdurian_deploy
 
+Code, registered designs, predictions and results for the manuscript *The value of new data depends on how many places a model has
+already seen*. A visit to a new place and a return to a known one are compared at equal numbers of records, on durian farms, at
+camera traps and in satellite images of land use and of villages.
+
+| Folder | What it holds |
+|---|---|
+| `sequential/`, `sites/`, `results/`, `notebooks/` | the farm study (below) |
+| [`iwildcam/`](iwildcam/) | camera traps: 870 pairs of locations, same animals from known places, untouched locations, narrow and wide archives, curve, second image model, false alarms |
+| [`satellite/`](satellite/) | land use (Functional Map of the World): two tests |
+| [`poverty/`](poverty/) | village wealth (PovertyMap) |
+| [`paper/`](paper/) | all figures, tables, statistics and Data S1 of the manuscript, computed from the results above |
+
+## Registered tests
+
+Every design, plan and script was committed before its models were trained. All outcomes are reported, whatever their direction.
+
+| Test | Registered in | Plan | Outcome |
+|---|---|---|---|
+| Farms H1, H2, H3 (H4 dropped, D4) | `a44d965` | `sequential/prelock_note.md` | supported |
+| 870 pairs of camera locations | `197a218` | `iwildcam/code/SITEPAIRS_ANALYSIS_PLAN.md` | no pass criterion; +0.0118 |
+| New place against the same animals from known places | `73a8e3c` | `iwildcam/code/SPECIES_CONTROL_PLAN.md` | confirmed |
+| The same at untouched locations (H1) | `67be04c` | `iwildcam/code/OOD_VALIDATION_PLAN.md` | confirmed |
+| Source chosen from five photographs (H2) | `67be04c` | same | not confirmed |
+| Narrow and wide archives (H3a, H3b) | `f33b640` | `iwildcam/code/PLACES_TEST_PLAN.md` | confirmed |
+| Both with a second image model | `e956f59` | `iwildcam/code/OVERNIGHT_PLAN.md` | confirmed |
+| Land use, first test (F1, F2, F3) | `b5965f3` | `satellite/code/FMOW_PLAN.md` | F1 (below 0.01) and F2 confirmed, F3 not confirmed |
+| Land use, larger archive (S1, S2) | `ff7e0f4` | `satellite/code/SIZE_PLAN.md` | S1 (below 0.01) confirmed; S2 confirmed with ResNet-50, not with ViT |
+| Village wealth (P1, P2) | `3c20119`, Amendment 1 in `c280abf` | `poverty/code/POVERTY_PLAN.md` | confirmed |
+
+The camera curve was registered as a calibration. The sampling account (`paper/`) was made after the experiments and was not registered.
+
+## The farm study
+
 A pre-registered study of a **deploy–collect–retrain loop** for a durian leaf-disease detector running in a
 progressive web app (SnapDurian), on new farms in Malaysia, 2026: Pahang → Penang → Johor (Bukit Gambir area) → Labis, Johor
 (site order fixed by D13 and D15: Klang cancelled; Johor is site 3; Malacca fell through and Labis is site 4 and the last new farm).
@@ -17,9 +50,10 @@ before the data it affects exist. If this README disagrees with the prelock plus
 [`results/summary.md`](results/summary.md). H1, H2 and H3 are supported; the pre-registered 640-vs-1280 rule did not favour 1280 (D6, D16). After the study the
 product moved to 1280 input from v4, as the base for later versions; this is a product decision outside the D6 rule (D17).
 
-## Second domain: iWildCam (retrospective, not pre-registered)
+## Camera traps: the first, retrospective analysis
 
-[`iwildcam/`](iwildcam/) rebuilds the H3 comparison on camera traps with WILDS-iWildCam v2.0. Along two chains of
+The tests on camera traps in the table above were registered. They followed an earlier analysis that was not: it rebuilds the H3
+comparison on camera traps with WILDS-iWildCam v2.0. Along two chains of
 four camera locations, 200 corpus images are swapped for 200 images of a new location, and the model is scored on
 the next location. A control repeats each swap with locations that were not chosen for it. This was designed after the
 durian results were known. Its code, frozen design, results and logs are all in that folder; see
@@ -63,7 +97,10 @@ notebooks/       Colab: evaluator check against Ultralytics; training of version
                  exploratory checks and the site figure
 results/exploratory/  exploratory analyses for the paper (not pre-registered)
 results/<site>/  scores, bootstrap replicates, QC and per-photo app results; results/summary.md
-iwildcam/        retrospective iWildCam replication: code, design, results, logs
+iwildcam/        camera traps: code, frozen designs, results, logs
+satellite/       land use: code, frozen designs, results
+poverty/         village wealth: code, frozen design, results, logs
+paper/           figures, tables, statistics and Data S1 of the manuscript
 data/, models/   local only (not committed): images, labels, ONNX files
 ```
 
@@ -124,8 +161,10 @@ Run after the last site; inputs are the locked test sets and the scores above. O
   study versions, are all 640.
 - Weights of the deployed versions are **not** released (commercial reasons). Their SHA-256 are public here and
   the files can be provided confidentially to editors and reviewers for verification.
-- Planned but not yet pre-registered: an offline replication on GWHD 2021; its plan will be committed before any
-  GWHD model is trained or scored.
+- The offline replication on GWHD 2021 that the prelock planned (section 8) was not carried out. The camera-trap and satellite tests
+  took its place.
+- iWildCam and Functional Map of the World are public through WILDS, and so is PovertyMap (a copy at Hugging Face,
+  `1aurent/PovertyMap`, was used). Their images are not copied here.
 
 ## License
 

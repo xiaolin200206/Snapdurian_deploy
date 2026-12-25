@@ -1,0 +1,184 @@
+"""Reads the released result files and returns the tables behind every figure. Run from the root of the repository."""
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+ROOT = Path(__file__).resolve().parent.parent
+MODELS = {"ResNet-50": "resnet50", "ViT-B/16": "vit"}
+SIX = [24, 32, 36, 48, 49, 52]  # animals that the archive can show at every number of places
+CURVE = {"ResNet-50": "iwildcam/results_curve/curve_rows.csv", "ViT-B/16": "iwildcam/results_overnight/curve_vit/curve_rows.csv"}
+PLACES = {"ResNet-50": "iwildcam/results_places/places_rows.csv", "ViT-B/16": "iwildcam/results_overnight/places_vit/places_rows.csv"}
+FARMS = {"penang": ("Farm 2", "Penang", ["v0", "R0_s1", "R0_s2"], "S1"), "johor": ("Farm 3", "Johor", ["v1", "R1_s1", "R1_s2"], "S2"),
+         "labis": ("Farm 4", "Labis", ["v2", "R2_s1", "R2_s2"], "S3")}
+
+
+def read(p):
+    return pd.read_csv(ROOT / p)
+
+
+def t_interval(x, level=0.95):
+    """Mean, interval, t, degrees of freedom and two-sided P of a one-sample t test."""
+    x = np.asarray(x, float)
+    n, m = len(x), x.mean()
+    s = x.std(ddof=1) / n ** 0.5
+    q = stats.t.ppf(0.5 + level / 2, n - 1)
+    return dict(mean=m, low=m - q * s, high=m + q * s, t=m / s, df=n - 1, p=2 * stats.t.sf(abs(m / s), n - 1), n=n, positive=int((x > 0).sum()))
+
+
+def two_way(e, col, level=0.95, n_boot=20000, seed=1):
+    """Two-way (pigeonhole) bootstrap: sources and targets are resampled independently."""
+    p = e.pivot(index="source", columns="target", values=col)
+    W, V, r = p.notna().to_numpy(float), p.fillna(0).to_numpy(), np.random.default_rng(seed)
+    a, b = (r.multinomial(k, [1 / k] * k, n_boot).astype(float) for k in p.shape)
+    x = ((a @ V) * b).sum(1) / ((a @ W) * b).sum(1)
+    lo, hi = np.percentile(x, [50 * (1 - level), 50 * (1 + level)])
+    return dict(mean=e[col].mean(), low=lo, high=hi, p=max(2 * min((x <= 0).mean(), (x >= 0).mean()), 1 / n_boot), n=len(e))
+
+
+# ------------------------------------------------------------------------------------------------ farms
+def farm_swap():
+    rows = []
+    for s, (farm, name, old, new) in FARMS.items():
+        m = json.loads((ROOT / f"results/{s}/scores.json").read_text("utf-8"))["models"]
+        for arm, ks in (("archive kept", old), ("newest farm swapped in", [f"{new}_s{i}" for i in range(3)])):
+            rows += [dict(scored_on=f"{farm}, {name}", training_set=arm, seed=i, model=k, mAP50=m[k]["mAP50_core"]) for i, k in enumerate(ks)]
+    return pd.DataFrame(rows)
+
+
+def farm_photos():
+    sc = json.loads((ROOT / "results/exploratory/field_photo_value.json").read_text("utf-8"))["scores"]
+    rows = []
+    for s, (farm, name, _, _) in FARMS.items():
+        for kind, ns in (("C", (400, 800, 1269, 1589)), ("F", (80, 160, 320))):
+            for n in ns:
+                rows += [dict(scored_on=f"{farm}, {name}", archive_photographs=n if kind == "C" else 1269, photographs_of_farm_1=0 if kind == "C" else n, seed=q,
+                              mAP50=sc[f"{s}|{kind}|{n}|{q}"]) for q in range(3)]
+    return pd.DataFrame(rows)
+
+
+def farm_trees():
+    pt = json.loads((ROOT / "results/exploratory/per_tree.json").read_text("utf-8"))
+    return pd.DataFrame([dict(farm=FARMS[s][1], tree=int(r["tree"]), photographs=int(r["photos"]), boxes=int(r["core_boxes"]), swap_minus_archive=r["H3"], newer_minus_older=r["H1"])
+                         for s in FARMS for r in pt[s]["rows"]])
+
+
+# ------------------------------------------------------------------------------------------------ camera traps
+def control():
+    c = read("iwildcam/results_species/species_control_effects.csv")
+    c = c[(c.metric == "animals") & c.shares_animal & c.in_primary].copy()
+    c["new_minus_same"] = c.new_site - c.old_same
+    return c[["source", "target", "new_site", "old_same", "old_random", "new_minus_same"]]
+
+
+def untouched(main=True):
+    o = read("iwildcam/results_ood/ood_effects.csv")
+    o = o[(o.main_group == main) & o.shares_animal].copy()
+    o["new_minus_same"] = o.new_site - o.old_same
+    return o[["source", "target", "new_site", "old_same", "new_minus_same"]]
+
+
+def places(model):
+    """Recall of eight animals for six training sets; every draw, repetition and target location counts equally within an animal."""
+    names = dict(few_base="narrow", few_same="narrow + known places", few_new="narrow + new place", many_base="wide", many_same="wide + known places", many_new="wide + new place")
+    return read(PLACES[model]).groupby("animal")[list(names)].mean().rename(columns=names)
+
+
+def curve(model):
+    t = read(CURVE[model]).groupby(["animal", "places"])[["base", "new", "return"]].mean()
+    return t.loc[SIX].assign(advantage=lambda x: x["new"] - x["return"])
+
+
+# ------------------------------------------------------------------------------------------------ villages
+LEVELS = [1, 2, 3, 5, 8, 12]
+
+
+class Villages:
+    """Correlations of all models of the village test, with the two intervals of the registered plan."""
+
+    def __init__(self, model, metric="within"):
+        d = ROOT / "poverty"
+        self.draws, v = pd.read_csv(d / "design_poverty/draws.csv"), pd.read_csv(d / "design_poverty/villages.csv")
+        self.countries = sorted(v.country.unique())
+        self.size = v.country.value_counts()
+        at = {c: i for i, c in enumerate(self.countries)}
+        self.T = np.array([[at[c] for c in x.split()] for x in self.draws.targets])
+        z = np.load(d / f"results_poverty/scores_{MODELS[model]}.npz")
+        self.S = z["scores"].astype(float)[..., {"within": 4, "published": 0, "urban": 1, "rural": 2, "rmse": 3}[metric]]
+        arch, new = [x.split() for x in self.draws.archive], self.draws.new.to_numpy()
+        self.uses = {(i, li): np.array([c in a[:p] for a in arch]) | (new == c) for i, c in enumerate(self.countries) for li, p in enumerate(LEVELS)}
+
+    def means(self, li, arm, mask=None, leave=None):
+        """Mean correlation in each target country. arm: 0 archive alone, 1 with a new country, 2 with a return visit."""
+        mask = np.ones(len(self.T), bool) if mask is None else mask
+        num, den = np.zeros(23), np.zeros(23)
+        np.add.at(num, self.T[mask], self.S[mask, li, arm])
+        np.add.at(den, self.T[mask], 1.0)
+        x = num / np.where(den > 0, den, np.nan)
+        if leave is not None:
+            x[leave] = np.nan
+        return x
+
+    def estimate(self, terms, level=0.95):
+        """terms: (weight, index of the number of countries, arm). Interval over targets, and jackknife over countries in all roles."""
+        val = sum(w * self.means(li, a) for w, li, a in terms)
+        left = np.array([np.nanmean(sum(w * self.means(li, a, ~self.uses[c, li], c) for w, li, a in terms)) for c in range(23)])
+        r, q, s = t_interval(val, level), stats.t.ppf(0.5 + level / 2, 22), np.sqrt(22 / 23 * ((left - left.mean()) ** 2).sum())
+        r.update(jack_low=r["mean"] - q * s, jack_high=r["mean"] + q * s, jack_t=r["mean"] / s, jack_p=2 * stats.t.sf(abs(r["mean"] / s), 22), values=val)
+        return r
+
+
+# ------------------------------------------------------------------------------------------------ land use
+def land(model, images=30, test=1):
+    if test == 1:
+        t = read(f"satellite/results_fmow/fmow_rows_{MODELS[model]}.csv")
+    else:
+        t = read(f"satellite/results_size/size_rows_{MODELS[model]}.csv")
+        t = t[t["size"] == images // 2]
+    g = t.groupby(["category", "places"])[["base", "new", "return"]].mean()
+    return g.assign(advantage=g["new"] - g["return"])
+
+
+def every_level(g):
+    n = g.groupby("category").size()
+    return g.loc[n[n == n.max()].index]
+
+
+# ------------------------------------------------------------------------------------------------ the sampling account
+def account(levels, base, archive, visit):
+    """B from the scores of the archives alone, and the advantage of a new place that follows: 2 f (1 - f) B / p."""
+    x, f = 1 / np.asarray(levels, float), visit / (archive + visit)
+    B = -np.polyfit(x, base, 1)[0]
+    return B, 2 * f * (1 - f) * B * x
+
+
+def concentration(p, n, v, arm):
+    """Sum of the squared shares of the places. n records spread over p places; arm 0 alone, 1 with v records of a new place, 2 with v of a known one."""
+    b = np.array([n // p + (i < n % p) for i in range(p)], float)
+    if arm == 0:
+        return (b ** 2).sum() / n ** 2
+    if arm == 1:
+        return ((b ** 2).sum() + v ** 2) / (n + v) ** 2
+    return np.mean([((b ** 2).sum() + 2 * b[i] * v + v ** 2) / (n + v) ** 2 for i in range(p)])
+
+
+def collapse():
+    """Scores of all 18 training sets of the curves against their concentration, with a least-squares fit on concentration and 1/N."""
+    rows = []
+    for model in MODELS:
+        c, v = curve(model).groupby("places")[["base", "new", "return"]].mean(), Villages(model)
+        for i, p in enumerate([1, 2, 3, 5, 8, 15]):
+            for arm, y in ((0, c.base[p]), (1, c.base[p] + c["new"][p]), (2, c.base[p] + c["return"][p])):
+                rows.append(("Camera traps", model, p, arm, concentration(p, 15, 6, arm), 15 if arm == 0 else 21, y))
+        for i, p in enumerate(LEVELS):
+            for arm in range(3):
+                rows.append(("Village wealth", model, p, arm, concentration(p, 210, 84, arm), 210 if arm == 0 else 294, v.means(i, arm).mean()))
+    t = pd.DataFrame(rows, columns=["data", "model", "places", "arm", "concentration", "units", "score"])
+    fits = {}
+    for k, g in t.groupby(["data", "model"]):
+        X = np.c_[np.ones(len(g)), g.concentration, 1 / g.units]
+        b = np.linalg.lstsq(X, g.score, rcond=None)[0]
+        fits[k] = (b, 1 - ((g.score - X @ b) ** 2).sum() / ((g.score - g.score.mean()) ** 2).sum())
+    return t, fits
