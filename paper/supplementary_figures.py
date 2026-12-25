@@ -119,7 +119,7 @@ def fig_s6():
 
 
 def fig_s3():
-    f = plt.figure(figsize=(18.4 * CM, 6.9 * CM))
+    f = plt.figure(figsize=(18.4 * CM, 7.2 * CM))
     v = C.Villages("ViT-B/16")
     ax = panel(f, 1.35, 0.6, 3.9, 4.9)
     for arm, col in ((1, NEW), (2, KNOWN)):

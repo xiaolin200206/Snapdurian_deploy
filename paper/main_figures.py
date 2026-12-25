@@ -11,7 +11,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 
 def fig1():
-    f = plt.figure(figsize=(18.4 * CM, 5.9 * CM))
+    f = plt.figure(figsize=(18.4 * CM, 6.1 * CM))
     # A: images of a new place against images of the same animals from known places
     ax, c = panel(f, 1.35, 0.75, 3.75, 3.75), C.control()
     for i, (k, col) in enumerate((("new_site", NEW), ("old_same", KNOWN), ("old_random", GREY))):
@@ -126,7 +126,7 @@ def fig3():
     ax = panel(f, 1.35, 0.6, 4.5, 6.05)
     slopes(ax, 210, 294, [(M[i, 0], M[i, 2], M[i, 1]) for i in (0, 1, 5)],
            [("1 country", 3, -0.0085, "left"), ("2 countries", 3, -0.0085, "left"), ("12 countries", 3, -0.0085, "left")], "Correlation with measured wealth", "Villages in training", (0.5, 0.66), (16, 42))
-    ax.text(299, M[0, 1], "New\ncountry", va="center")
+    ax.text(299, M[0, 1] - 0.0045, "New\ncountry", va="center")
     ax.text(299, M[0, 2], "Known\ncountry", va="center")
     ax = panel(f, 7.45, 0.6, 4.1, 6.05)
     for arm, col in ((1, NEW), (2, KNOWN)):

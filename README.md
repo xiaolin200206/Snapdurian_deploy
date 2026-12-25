@@ -178,7 +178,7 @@ Run after the last site; inputs are the locked test sets and the scores above. O
 
 ## License
 
-No license has been chosen yet; until one is added, all rights are reserved.
+The code and the results in this repository are released under the [MIT license](LICENSE). The public image collections keep their own licenses. Model weights and the older photograph archive are not part of the repository.
 
 ---
 
