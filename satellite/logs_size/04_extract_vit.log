@@ -1,0 +1,14 @@
+Extracting 153577 images with vit.
+  batch 0/600
+  batch 50/600
+  batch 100/600
+  batch 150/600
+  batch 200/600
+  batch 250/600
+  batch 300/600
+  batch 350/600
+  batch 400/600
+  batch 450/600
+  batch 500/600
+  batch 550/600
+Saved (153577, 768) to /root/autodl-tmp/features_size/vit.pt

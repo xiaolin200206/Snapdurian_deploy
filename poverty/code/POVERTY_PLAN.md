@@ -71,3 +71,12 @@ published can come out below zero, and it will be reported if it does.
 - 23 countries are few. The images come from another satellite than in the first satellite tests and are much coarser
   (30 m per pixel), but it is again a country-level comparison.
 - The test is run once. All results are reported whatever their direction. No further data set is planned after it.
+
+## Amendment 1 (25 December 2026, before any feature was saved, any model trained or anything scored)
+
+The first run stopped by itself while it matched images to villages: 2,127 of the 19,669 villages of the design had no
+image, above the limit of 20. The release stores latitude and longitude in single precision, so the fifth decimal used in
+the hash differs by one in 2,126 cases, and one village is missing from the release. The script now also
+accepts the keys of positions up to 0.000004 degrees (half a meter) away. Two images may not match the same village. The
+design files, the tests and the analysis are unchanged. The cause was found from positions and years alone, without
+using wealth. The results of the satellite test with a larger archive (`results_size/`) are in the same commit.

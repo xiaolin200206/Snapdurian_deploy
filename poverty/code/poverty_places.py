@@ -38,6 +38,17 @@ def key_of(lat, lon, year) -> list[str]:
     return [hashlib.sha256(f"{a:.5f}|{b:.5f}|{int(c)}".encode()).hexdigest()[:16] for a, b, c in zip(lat, lon, year)]
 
 
+def match(m: pd.DataFrame, keys: set[str]) -> list[str]:
+    """Design key of every image. The release stores positions in single precision, so the fifth decimal can be off by one."""
+    out = key_of(m.lat, m.lon, m.year)
+    for i, (key, a, b, c) in enumerate(zip(out, m.lat, m.lon, m.year)):
+        if key not in keys:
+            near = [(a + x, b + y) for x in (0, -4e-6, 4e-6) for y in (0, -4e-6, 4e-6)]  # the error is below 2e-6
+            found = [k for k in key_of(*zip(*near), [c] * 9) if k in keys]
+            out[i] = found[0] if len(set(found)) == 1 else key
+    return out
+
+
 def command_prepare(args) -> None:
     D = paths(Path(args.root))
     if D["design"].exists():
@@ -111,9 +122,11 @@ def command_extract(args) -> None:
                     xs[k].append(n(rgb).cpu().numpy().astype(np.float16))
         print(f"  file {i + 1}/{len(files)}", flush=True)
     m = pd.concat(meta, ignore_index=True)
-    m["key"] = key_of(m.lat, m.lon, m.year)
+    m["key"] = match(m, set(villages.key))
+    if m["key"].duplicated().any():
+        raise RuntimeError("Two images match the same village")
     m["at"] = np.arange(len(m))
-    j = villages.merge(m.drop(columns="country").drop_duplicates("key"), on="key", how="left")
+    j = villages.merge(m.drop(columns="country"), on="key", how="left")
     lost = int(j["at"].isna().sum())
     print(f"{len(m)} images read, {len(villages)} villages in the design, {lost} without an image.")
     if lost > 20:
