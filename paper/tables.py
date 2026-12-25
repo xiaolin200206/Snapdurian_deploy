@@ -51,18 +51,18 @@ def tabS1():
     a = report(sp, "new_site - old_same")
     head = ["Test", "Commit, time", "Registered criterion", "Outcome"]
     rows = [
-        ("New place against the same animals from known places (Fig. 1A)", "73a8e3c\n24 Dec 21:58", "95% interval above zero", f"Confirmed: {a[0]:+.4f} [{a[1]:.4f}, {a[2]:.4f}], *P* = 0.009"),
-        ("The same at untouched locations, main group (Fig. 1B)", "67be04c\n24 Dec 22:28", "97.5% interval above zero", "Confirmed: +0.0210 [0.0090, 0.0339], *P* < 0.001"),
+        ("New place against the same animals from known places (fig. S3A)", "73a8e3c\n24 Dec 21:58", "95% interval above zero", f"Confirmed: {a[0]:+.4f} [{a[1]:.4f}, {a[2]:.4f}], *P* = 0.009"),
+        ("The same at untouched locations, main group (fig. S3B)", "67be04c\n24 Dec 22:28", "97.5% interval above zero", "Confirmed: +0.0210 [0.0090, 0.0339], *P* < 0.001"),
         ("Source chosen from five photographs of the target against a random source", "67be04c", "97.5% interval above zero", "Not confirmed: +0.0072 [−0.0007, 0.0152], *t*_{31} = 2.1, *P* = 0.04"),
-        ("Narrow archive: new place against known places (Fig. 2B)", "f33b640\n24 Dec 23:19", "Two 97.5% intervals above zero", f"Confirmed: {t('H3a ResNet-50')}, {q('H3a ResNet-50')}"),
-        ("That advantage, narrow minus wide archive (Fig. 2B)", "f33b640", "Two 97.5% intervals above zero", f"Confirmed: {t('H3b ResNet-50')}, {q('H3b ResNet-50')}"),
+        ("Narrow archive: new place against known places (Fig. 1C)", "f33b640\n24 Dec 23:19", "Two 97.5% intervals above zero", f"Confirmed: {t('H3a ResNet-50')}, {q('H3a ResNet-50')}"),
+        ("That advantage, narrow minus wide archive (Fig. 1C)", "f33b640", "Two 97.5% intervals above zero", f"Confirmed: {t('H3b ResNet-50')}, {q('H3b ResNet-50')}"),
         ("Both with a second image model (fig. S1)", "e956f59\n25 Dec 02:38", "Two 97.5% intervals above zero", f"Confirmed: {t('H3a ViT-B/16')}, {q('H3a ViT-B/16')}; {t('H3b ViT-B/16')}, {q('H3b ViT-B/16')}"),
-        ("Land use F1: archive of 3 countries, new country against return visit (fig. S6A)", "b5965f3\n25 Dec 02:45", "Two 98.3% intervals above zero", f"Confirmed, below 0.01: {t('F1 ResNet-50')}, {q('F1 ResNet-50')}. ViT confirmed: {t('F1 ViT-B/16')}, {q('F1 ViT-B/16')}"),
+        ("Land use F1: archive of 3 countries, new country against return visit (fig. S7A)", "b5965f3\n25 Dec 02:45", "Two 98.3% intervals above zero", f"Confirmed, below 0.01: {t('F1 ResNet-50')}, {q('F1 ResNet-50')}. ViT confirmed: {t('F1 ViT-B/16')}, {q('F1 ViT-B/16')}"),
         ("Land use F2: that advantage, 3 minus 15 countries", "b5965f3", "Two 98.3% intervals above zero", f"Confirmed: {t('F2 ResNet-50')}, {q('F2 ResNet-50')}. ViT confirmed: {t('F2 ViT-B/16')}, {q('F2 ViT-B/16')}"),
         ("Land use F3: the schedule of the camera traps (more than a third of the first advantage left at 3 countries, less than a third at 15)", "b5965f3", "Both parts with two 98.3% intervals above zero", "Not confirmed with either image model: second part +0.0007 [−0.0033, 0.0046]; ViT +0.0050 [−0.0029, 0.0129]"),
-        ("Land use S1: as F1, with 90 images of each category (fig. S6C)", "ff7e0f4\n25 Dec 07:28", "Two 97.5% intervals above zero", f"Confirmed, below 0.01: {t('S1 ResNet-50')}, {q('S1 ResNet-50')}. ViT confirmed: {t('S1 ViT-B/16')}, {q('S1 ViT-B/16')}"),
+        ("Land use S1: as F1, with 90 images of each category (fig. S7C)", "ff7e0f4\n25 Dec 07:28", "Two 97.5% intervals above zero", f"Confirmed, below 0.01: {t('S1 ResNet-50')}, {q('S1 ResNet-50')}. ViT confirmed: {t('S1 ViT-B/16')}, {q('S1 ViT-B/16')}"),
         ("Land use S2: as F2, with 90 images", "ff7e0f4", "Two 97.5% intervals above zero", f"Confirmed: {t('S2 ResNet-50')}, {q('S2 ResNet-50')}. ViT not confirmed: {t('S2 ViT-B/16')}, {q('S2 ViT-B/16')}"),
-        ("Villages P1: archive of 1 country, new country against known country (Fig. 3)", "3c20119\n25 Dec 08:00; amended c280abf 12:06", "Two 97.5% intervals above zero", f"Confirmed, above 0.01: {j('villages P1 ResNet-50')}, {qj('villages P1 ResNet-50')}. ViT confirmed: {j('villages P1 ViT-B/16')}, {qj('villages P1 ViT-B/16')}"),
+        ("Villages P1: archive of 1 country, new country against known country (Fig. 2)", "3c20119\n25 Dec 08:00; amended c280abf 12:06", "Two 97.5% intervals above zero", f"Confirmed, above 0.01: {j('villages P1 ResNet-50')}, {qj('villages P1 ResNet-50')}. ViT confirmed: {j('villages P1 ViT-B/16')}, {qj('villages P1 ViT-B/16')}"),
         ("Villages P2: that advantage, 1 minus 12 countries", "3c20119, c280abf", "Two 97.5% intervals above zero", f"Confirmed: {j('villages P2 ResNet-50')}, {qj('villages P2 ResNet-50')}. ViT confirmed: {j('villages P2 ViT-B/16')}, {qj('villages P2 ViT-B/16')}"),
     ]
     V, H = "ViT-B/16", "7477f25"
@@ -81,19 +81,19 @@ def tabS1():
     rows += [
         ("V1: archive of 126 + 63 + 21 villages, return to the country with 21 against return to that with 126", H + "\n25 Dec 16:35", four, L("V1")),
         ("V2: archive of 3 countries (70 + 70 + 70) against 5 (170 + 4 × 10)", H, four, L("V2")),
-        ("V3: size of the 20 advantages in villages (Fig. 5A)", H, "*R*^{2} at least 0.5 and slope from 0.67 to 1.5", f"Not confirmed with either image model: *R*^{{2}} = {a[0]['R2']:.2f}, slope {a[0]['slope']:.2f}; ViT {a[1]['R2']:.2f}, {a[1]['slope']:.2f}".replace("-", "−")),
-        ("V4: equal cost, 5 countries with 86 villages against 1 with 700 (Fig. 5B)", H, four, L("V4")),
-        ("V5: equal cost, 5 countries with 86 villages against 10 with 9 (Fig. 5B)", H, four, L("V5")),
-        ("C1: camera traps, return to the place with 2 bursts against return to that with 9 (Fig. 5C)", H, two_, L("C1")),
-        ("W1: narrow archive, new place against known places, all weights trained (Fig. 5D)", H, two_, f"Confirmed: predicted {F['network account']['predicted_narrow']:+.4f}, measured {t('W1')}, {q('W1')}"),
-        ("W2: that advantage, narrow minus wide archive (Fig. 5D)", H, two_, f"Confirmed: {t('W2')}, {q('W2')}"),
+        ("V3: size of the 20 advantages in villages (Fig. 4C)", H, "*R*^{2} at least 0.5 and slope from 0.67 to 1.5", f"Not confirmed with either image model: *R*^{{2}} = {a[0]['R2']:.2f}, slope {a[0]['slope']:.2f}; ViT {a[1]['R2']:.2f}, {a[1]['slope']:.2f}".replace("-", "−")),
+        ("V4: equal cost, 5 countries with 86 villages against 1 with 700 (Fig. 4A)", H, four, L("V4")),
+        ("V5: equal cost, 5 countries with 86 villages against 10 with 9 (Fig. 4A)", H, four, L("V5")),
+        ("C1: camera traps, return to the place with 2 bursts against return to that with 9 (Fig. 4B)", H, two_, L("C1")),
+        ("W1: narrow archive, new place against known places, all weights trained (Fig. 1D)", H, two_, f"Confirmed: predicted {F['network account']['predicted_narrow']:+.4f}, measured {t('W1')}, {q('W1')}"),
+        ("W2: that advantage, narrow minus wide archive (Fig. 1D)", H, two_, f"Confirmed: {t('W2')}, {q('W2')}"),
     ]
     return head, rows, [2.05, 0.95, 1.25, 2.25]
 
 
-def tabS2():
+def tabS4():
     sp, oo = "iwildcam/results_species/species_control_report.md", "iwildcam/results_ood/ood_report.md"
-    head = ["Images that replace archive images", "30 locations (Fig. 1A), 444 pairs", "Untouched, main group (Fig. 1B), 252 pairs", "Untouched, other groups, 73 pairs"]
+    head = ["Images that replace archive images", "30 locations (fig. S3A), 444 pairs", "Untouched, main group (fig. S3B), 252 pairs", "Untouched, other groups, 73 pairs"]
     f = lambda x: f"{x[0]:+.4f} {ci(x[1], x[2], 4)}".replace("-", "−")
     rows = [("New location", f(report(sp, "new_site")), f(report(oo, "new_site, main group")), f(report(oo, "new_site, other groups"))),
             ("Same animals, known locations", f(report(sp, "old_same")), f(report(oo, "old_same, main group")), f(report(oo, "old_same, other groups"))),
@@ -102,7 +102,7 @@ def tabS2():
     return head, rows, [1.7, 1.6, 1.6, 1.6]
 
 
-def tabS3():
+def tabS2():
     head = ["Animal (class)", "Places in the wide archive", "Test locations", "Narrow, new", "Narrow, known", "Wide, new", "Wide, known", "ViT, narrow, new", "ViT, narrow, known", "ViT, wide, new", "ViT, wide, known"]
     t = C.read(C.PLACES["ResNet-50"])
     d = json.loads((R / "iwildcam/design_places/design_places.json").read_text("utf-8"))
@@ -115,7 +115,7 @@ def tabS3():
     return head, rows, [1.35, 0.65, 0.6, 0.49, 0.49, 0.49, 0.49, 0.485, 0.485, 0.485, 0.485]
 
 
-def tabS4():
+def tabS3():
     head = ["Image model", "Places", "Recall before", "Gain, new place", "Gain, return visit", "Advantage [95% interval]", "Above zero"]
     rows = []
     for m in C.MODELS:

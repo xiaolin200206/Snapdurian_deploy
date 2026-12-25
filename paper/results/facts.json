@@ -1302,5 +1302,20 @@
   "countries": 207,
   "effective": 16.945177547702595,
   "half_from": 8
+ },
+ "animals counted in places": {
+  "animals": 58,
+  "images": 78255,
+  "below_six": 29,
+  "median": 6.011842601172614,
+  "below_six_by_sequences": 27,
+  "median_by_sequences": 6.689602978530916,
+  "median_places": 15.5,
+  "buffalo": {
+   "images": 1444.0,
+   "places": 19.0,
+   "effective": 2.321129921365025,
+   "effective_by_sequences": 3.485535029627048
+  }
  }
 }

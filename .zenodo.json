@@ -1,0 +1,14 @@
+{
+    "title": "Snapdurian_deploy: Code, registered designs, predictions and results",
+    "description": "Code, registered designs, predictions fixed in advance, and results of two studies by Lin Ding Shan: (1) prospective deployment of a leaf-disease detector on durian farms, and (2) the value of new data depends on how many places a model has already seen.",
+    "creators": [
+        {
+            "name": "Lin, Ding Shan",
+            "orcid": "0009-0009-6031-8479",
+            "affiliation": "SnapDurian"
+        }
+    ],
+    "license": "mit",
+    "upload_type": "software",
+    "access_right": "open"
+}

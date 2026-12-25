@@ -87,6 +87,14 @@ def places(model):
     return read(PLACES[model]).groupby("animal")[list(names)].mean().rename(columns=names)
 
 
+def archive_places(draw, animal):
+    """Image sequences (bursts) of one animal by place in one pair of archives, and in the first of the visits that both receive."""
+    d = "iwildcam/design_places/"
+    t = read(d + "members_places.csv").merge(read(d + "images_places.csv")[["sample_id", "location", "sequence"]], on="sample_id")
+    t = t[(t.draw == draw) & (t.animal == animal) & (t.replicate <= 0)].drop_duplicates(["role", "sequence"])
+    return {k: g.groupby("location").size() for k, g in t.groupby("role") if k in ("few", "many", "new", "same")}
+
+
 def curve(model):
     t = read(CURVE[model]).groupby(["animal", "places"])[["base", "new", "return"]].mean()
     return t.loc[SIX].assign(advantage=lambda x: x["new"] - x["return"])
@@ -218,3 +226,14 @@ def locked_cameras(model):
 def effective_number(counts):
     s = np.asarray(counts, float) / np.sum(counts)
     return 1 / (s ** 2).sum()
+
+
+NOT_ANIMALS = {0: "empty", 82: "unknown bird", 172: "motorcycle"}  # classes of iWildCam with at least 100 training images that are no kind of animal
+
+
+def animals_in_places(least=100):
+    """Animals with at least `least` images in the training part of iWildCam: images, places that supplied them, and places that they are worth."""
+    t = read("paper/results/camera_images_by_place.csv")
+    t = t[(t.split == "training") & ~t["class"].isin(NOT_ANIMALS)]
+    g = t.groupby("class").images.agg(images="sum", places="count", effective=effective_number)
+    return g.assign(effective_by_sequences=t.groupby("class").sequences.agg(effective_number))[g.images >= least]

@@ -1,4 +1,4 @@
-"""Figures S1 to S6. Run from the root of the repository: python paper/supplementary_figures.py"""
+"""Figures S1 to S7. Run from the root of the repository: python paper/supplementary_figures.py"""
 import numpy as np
 import pandas as pd
 
@@ -80,7 +80,58 @@ def fig_s2():
     save(f, OUT, "figS2")
 
 
-def fig_s6():
+REGISTERED = dict(new_site=(0.0279, 0.0190, 0.0367), old_same=(0.0121, 0.0059, 0.0217), old_random=(0.0004, -0.0011, 0.0019))  # iwildcam/results_species
+
+
+def fig_s3():
+    """New places and the same animals from known places: an archive as it comes."""
+    f = plt.figure(figsize=(18.4 * CM, 6.1 * CM))
+    # A: images of a new place against images of the same animals from known places
+    ax, c = panel(f, 1.35, 0.75, 3.75, 3.75), C.control()
+    for i, (k, col) in enumerate((("new_site", NEW), ("old_same", KNOWN), ("old_random", GREY))):
+        r = REGISTERED[k]
+        assert abs(c[k].mean() - r[0]) < 1e-4
+        ax.plot([i, i], r[1:], color=col, lw=1.5, solid_capstyle="round")
+        ax.plot(i, r[0], "o", color=col, ms=6, **DOT)
+        ax.text(i + 0.15, r[0] + (0.0032 if i == 2 else 0), f"+{r[0]:.4f}" if i == 2 else f"+{r[0]:.3f}", va="center")
+    ax.axhline(0, color=INK, lw=0.6)
+    ax.set_xticks(range(3), ["New\nplace", "Same\nanimals,\nknown\nplaces", "Random,\nknown\nplaces"])
+    ax.set(xlim=(-0.4, 2.75), ylabel="Gain in recall", ylim=(-0.004, 0.04))
+    ax.set_yticks([0, 0.01, 0.02, 0.03, 0.04])
+    ax.set_title("444 pairs of camera locations", fontsize=7, pad=4)
+    # B: untouched locations
+    ax = panel(f, 6.75, 0.75, 4.6, 3.75)
+    d = C.untouched().groupby("target")[["new_site", "old_same", "new_minus_same"]].mean().sort_values("new_minus_same")
+    y = np.arange(len(d))
+    ax.hlines(y, d.old_same, d.new_site, color=LIGHT, lw=1.5, zorder=1)
+    ax.plot(d.old_same, y, "o", color=KNOWN, ms=4.4, label="Same animals,\nknown places", **DOT)
+    ax.plot(d.new_site, y, "o", color=NEW, ms=4.4, label="New place", **DOT)
+    ax.axvline(0, color=INK, lw=0.6)
+    ax.set_yticks([])
+    ax.set(ylabel="12 untouched locations", xlabel="Gain in recall", ylim=(-0.7, len(d) - 0.3), xlim=(-0.022, 0.088))
+    ax.set_xticks([0, 0.04, 0.08])
+    ax.legend(loc="lower right", bbox_to_anchor=(1.09, -0.02), handletextpad=0.1, labelspacing=0.35)
+    # C: every animal, against the number of places at which the archive shows it
+    ax, h = panel(f, 13.1, 0.75, 5.0, 3.75), C.by_animal()
+    h = h[h.pairs >= 5]
+    same = h.groupby("places_in_archive").cumcount() - (h.groupby("places_in_archive").places_in_archive.transform("size") - 1) / 2
+    x = h.places_in_archive * 1.075 ** same
+    ax.vlines(x, h.gain_known_places, h.gain_new_place, color=LIGHT, lw=1.2, zorder=1)
+    ax.plot(x, h.gain_known_places, "o", color=KNOWN, ms=4.2, **DOT)
+    ax.plot(x, h.gain_new_place, "o", color=NEW, ms=4.2, zorder=3, **DOT)
+    ax.axhline(0, color=INK, lw=0.6)
+    for a, name, dx, dy, ha in ((148, "Lowland paca", 1.13, 0, "left"), (36, "Impala", 1, 0.022, "center")):
+        ax.text(x[a] * dx, max(h.gain_new_place[a], h.gain_known_places[a]) + dy, name, ha=ha, va="center")
+    places_axis(ax, [2, 4, 8, 16, 32], "Places at which the archive shows the animal")
+    ax.set(xlim=(2.3, 45), ylim=(-0.03, 0.29), ylabel="Gain in recall")
+    ax.set_yticks([0, 0.1, 0.2])
+    ax.set_title("17 animals at untouched locations", fontsize=7, pad=4)
+    for x, s in ((0.05, "A"), (6.05, "B"), (11.8, "C")):
+        tag(f, x, 0.1, s)
+    save(f, OUT, "figS3")
+
+
+def fig_s7():
     f = plt.figure(figsize=(18.4 * CM, 6.4 * CM))
     t = M.account_points()
     look = {"ResNet-50": dict(color=INK, marker="o", ms=4.4, line="-"), "ViT-B/16": dict(color=VIO, marker="s", ms=4.0, line=(0, (4, 2)))}
@@ -115,10 +166,10 @@ def fig_s6():
     ax.set(ylim=(0, 0.21), ylabel="Recall before the visit")
     for x, s in ((0.05, "A"), (5.05, "B"), (9.15, "C"), (13.1, "D")):
         tag(f, x, 0.1, s)
-    save(f, OUT, "figS6")
+    save(f, OUT, "figS7")
 
 
-def fig_s3():
+def fig_s4():
     f = plt.figure(figsize=(18.4 * CM, 7.2 * CM))
     v = C.Villages("ViT-B/16")
     ax = panel(f, 1.35, 0.6, 3.9, 4.9)
@@ -157,7 +208,7 @@ def fig_s3():
     ax.set(ylim=(0, 0.05), xlim=(-0.3, 3.3), xlabel="Likeness of the new\ncountry to the target", ylabel="Gain in correlation")
     for a, s in ((0.05, "A"), (5.9, "B"), (12.95, "C")):
         tag(f, a, 0.1, s)
-    save(f, OUT, "figS3")
+    save(f, OUT, "figS4")
     return rows, r
 
 
@@ -171,7 +222,7 @@ def likeness(model):
     return g
 
 
-def fig_s4():
+def fig_s5():
     t, fits = C.collapse()
     f = plt.figure(figsize=(18.4 * CM, 6.4 * CM))
     for j, k in enumerate((("Camera traps", "ResNet-50"), ("Camera traps", "ViT-B/16"), ("Village wealth", "ResNet-50"), ("Village wealth", "ViT-B/16"))):
@@ -193,7 +244,7 @@ def fig_s4():
         elif j == 2:
             ax.set_ylabel("Correlation with measured wealth")
         tag(f, 0.05 + j * 4.5, 0.1, "ABCD"[j])
-    save(f, OUT, "figS4")
+    save(f, OUT, "figS5")
     return t, fits
 
 
@@ -208,7 +259,7 @@ def simulation():
     return t.reset_index()
 
 
-def fig_s5():
+def fig_s6():
     t = simulation()
     f = plt.figure(figsize=(18.4 * CM, 5.9 * CM))
     for j, (s, g) in enumerate(t.groupby("strength")):
@@ -222,7 +273,7 @@ def fig_s5():
         ax.set_title("Same link in all countries" if s == 0 else f"Links differ, strength {s:g}", fontsize=7, pad=3)
         ax.set_ylabel("Advantage of the new country") if j == 0 else ax.set_yticklabels([])
         tag(f, 0.05 if j == 0 else 1.0 + j * 4.3, 0.1, "ABCD"[j])
-    save(f, OUT, "figS5")
+    save(f, OUT, "figS6")
     return t
 
 
@@ -230,7 +281,8 @@ if __name__ == "__main__":
     places_figure("figS1", "ViT-B/16")
     fig_s2()
     fig_s3()
-    _, fits = fig_s4()
+    fig_s4()
+    _, fits = fig_s5()
     print({k: round(float(v[1]), 4) for k, v in fits.items()})
-    print(fig_s5().round(4).to_string())
-    fig_s6()
+    print(fig_s6().round(4).to_string())
+    fig_s7()
