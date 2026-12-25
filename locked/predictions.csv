@@ -1,0 +1,191 @@
+data,model,kind,training_set,predicted
+villages,resnet50,advantage,105+105|84|1,0.023789
+villages,resnet50,advantage if only the number of countries counted,105+105|84|1,0.023789
+villages,resnet50,advantage,168+42|84|1,0.038062
+villages,resnet50,advantage if only the number of countries counted,168+42|84|1,0.023789
+villages,resnet50,advantage,168+42|84|2,0.009515
+villages,resnet50,advantage if only the number of countries counted,168+42|84|2,0.023789
+villages,resnet50,advantage,70+70+70|84|1,0.015859
+villages,resnet50,advantage if only the number of countries counted,70+70+70|84|1,0.015859
+villages,resnet50,advantage,126+63+21|84|1,0.028546
+villages,resnet50,advantage if only the number of countries counted,126+63+21|84|1,0.015859
+villages,resnet50,advantage,126+63+21|84|2,0.014273
+villages,resnet50,advantage if only the number of countries counted,126+63+21|84|2,0.015859
+villages,resnet50,advantage,126+63+21|84|3,0.004758
+villages,resnet50,advantage if only the number of countries counted,126+63+21|84|3,0.015859
+villages,resnet50,advantage,168+21+21|84|1,0.038062
+villages,resnet50,advantage if only the number of countries counted,168+21+21|84|1,0.015859
+villages,resnet50,advantage,168+21+21|84|3,0.004758
+villages,resnet50,advantage if only the number of countries counted,168+21+21|84|3,0.015859
+villages,resnet50,advantage,42x5|84|1,0.009515
+villages,resnet50,advantage if only the number of countries counted,42x5|84|1,0.009515
+villages,resnet50,advantage,126+21x4|84|1,0.028546
+villages,resnet50,advantage if only the number of countries counted,126+21x4|84|1,0.009515
+villages,resnet50,advantage,126+21x4|84|5,0.004758
+villages,resnet50,advantage if only the number of countries counted,126+21x4|84|5,0.009515
+villages,resnet50,advantage,170+10x4|84|1,0.038515
+villages,resnet50,advantage if only the number of countries counted,170+10x4|84|1,0.009515
+villages,resnet50,advantage,170+10x4|84|5,0.002266
+villages,resnet50,advantage if only the number of countries counted,170+10x4|84|5,0.009515
+villages,resnet50,advantage,105+105|42|1,0.016190
+villages,resnet50,advantage if only the number of countries counted,105+105|42|1,0.016190
+villages,resnet50,advantage,126+63+21|42|1,0.019427
+villages,resnet50,advantage if only the number of countries counted,126+63+21|42|1,0.010793
+villages,resnet50,advantage,126+63+21|42|3,0.003238
+villages,resnet50,advantage if only the number of countries counted,126+63+21|42|3,0.010793
+villages,resnet50,advantage,105+105|168|1,0.028781
+villages,resnet50,advantage if only the number of countries counted,105+105|168|1,0.028781
+villages,resnet50,advantage,126+63+21|168|1,0.034538
+villages,resnet50,advantage if only the number of countries counted,126+63+21|168|1,0.019188
+villages,resnet50,advantage,126+63+21|168|3,0.005756
+villages,resnet50,advantage if only the number of countries counted,126+63+21|168|3,0.019188
+villages,resnet50,score,105+105|0|,0.577871
+villages,resnet50,score,168+42|0|,0.557543
+villages,resnet50,score,70+70+70|0|,0.596693
+villages,resnet50,score,126+63+21|0|,0.582388
+villages,resnet50,score,168+21+21|0|,0.559802
+villages,resnet50,score,42x5|0|,0.611751
+villages,resnet50,score,126+21x4|0|,0.589164
+villages,resnet50,score,170+10x4|0|,0.559305
+villages,resnet50,score,105+105|84|new,0.618467
+villages,resnet50,score,105+105|84|1,0.595420
+villages,resnet50,score,168+42|84|new,0.608096
+villages,resnet50,score,168+42|84|1,0.571219
+villages,resnet50,score,168+42|84|2,0.598877
+villages,resnet50,score,70+70+70|84|new,0.628070
+villages,resnet50,score,70+70+70|84|1,0.612705
+villages,resnet50,score,126+63+21|84|new,0.620772
+villages,resnet50,score,126+63+21|84|1,0.593115
+villages,resnet50,score,126+63+21|84|2,0.606943
+villages,resnet50,score,126+63+21|84|3,0.616162
+villages,resnet50,score,168+21+21|84|new,0.609248
+villages,resnet50,score,168+21+21|84|1,0.572372
+villages,resnet50,score,168+21+21|84|3,0.604639
+villages,resnet50,score,42x5|84|new,0.635753
+villages,resnet50,score,42x5|84|1,0.626534
+villages,resnet50,score,126+21x4|84|new,0.624229
+villages,resnet50,score,126+21x4|84|1,0.596572
+villages,resnet50,score,126+21x4|84|5,0.619620
+villages,resnet50,score,170+10x4|84|new,0.608995
+villages,resnet50,score,170+10x4|84|1,0.571679
+villages,resnet50,score,170+10x4|84|5,0.606800
+villages,resnet50,score,105+105|42|new,0.604913
+villages,resnet50,score,105+105|42|1,0.589228
+villages,resnet50,score,126+63+21|42|new,0.608050
+villages,resnet50,score,126+63+21|42|1,0.589228
+villages,resnet50,score,126+63+21|42|3,0.604913
+villages,resnet50,score,105+105|168|new,0.629070
+villages,resnet50,score,105+105|168|1,0.601185
+villages,resnet50,score,126+63+21|168|new,0.630464
+villages,resnet50,score,126+63+21|168|1,0.597002
+villages,resnet50,score,126+63+21|168|3,0.624887
+villages,resnet50,test,V1,0.023789
+villages,resnet50,test,V2,0.038591
+villages,resnet50,archives,105+105 - 170+10x4,0.019163
+villages,resnet50,budget,1x700,0.575691
+villages,resnet50,budget,2x316,0.629655
+villages,resnet50,budget,3x188,0.645370
+villages,resnet50,budget,5x86,0.651429
+villages,resnet50,budget,8x28,0.625068
+villages,resnet50,budget,10x9,0.519641
+villages,resnet50,test,V4,0.075738
+villages,resnet50,test,V5,0.131789
+cameras,resnet50,advantage,graded|large,0.076371
+cameras,resnet50,advantage,graded|small,0.016971
+cameras,resnet50,archives,equal - graded,0.036036
+cameras,resnet50,test,C1,0.059400
+villages,vit,advantage,105+105|84|1,0.014607
+villages,vit,advantage if only the number of countries counted,105+105|84|1,0.014607
+villages,vit,advantage,168+42|84|1,0.023371
+villages,vit,advantage if only the number of countries counted,168+42|84|1,0.014607
+villages,vit,advantage,168+42|84|2,0.005843
+villages,vit,advantage if only the number of countries counted,168+42|84|2,0.014607
+villages,vit,advantage,70+70+70|84|1,0.009738
+villages,vit,advantage if only the number of countries counted,70+70+70|84|1,0.009738
+villages,vit,advantage,126+63+21|84|1,0.017528
+villages,vit,advantage if only the number of countries counted,126+63+21|84|1,0.009738
+villages,vit,advantage,126+63+21|84|2,0.008764
+villages,vit,advantage if only the number of countries counted,126+63+21|84|2,0.009738
+villages,vit,advantage,126+63+21|84|3,0.002921
+villages,vit,advantage if only the number of countries counted,126+63+21|84|3,0.009738
+villages,vit,advantage,168+21+21|84|1,0.023371
+villages,vit,advantage if only the number of countries counted,168+21+21|84|1,0.009738
+villages,vit,advantage,168+21+21|84|3,0.002921
+villages,vit,advantage if only the number of countries counted,168+21+21|84|3,0.009738
+villages,vit,advantage,42x5|84|1,0.005843
+villages,vit,advantage if only the number of countries counted,42x5|84|1,0.005843
+villages,vit,advantage,126+21x4|84|1,0.017528
+villages,vit,advantage if only the number of countries counted,126+21x4|84|1,0.005843
+villages,vit,advantage,126+21x4|84|5,0.002921
+villages,vit,advantage if only the number of countries counted,126+21x4|84|5,0.005843
+villages,vit,advantage,170+10x4|84|1,0.023649
+villages,vit,advantage if only the number of countries counted,170+10x4|84|1,0.005843
+villages,vit,advantage,170+10x4|84|5,0.001391
+villages,vit,advantage if only the number of countries counted,170+10x4|84|5,0.005843
+villages,vit,advantage,105+105|42|1,0.009941
+villages,vit,advantage if only the number of countries counted,105+105|42|1,0.009941
+villages,vit,advantage,126+63+21|42|1,0.011929
+villages,vit,advantage if only the number of countries counted,126+63+21|42|1,0.006627
+villages,vit,advantage,126+63+21|42|3,0.001988
+villages,vit,advantage if only the number of countries counted,126+63+21|42|3,0.006627
+villages,vit,advantage,105+105|168|1,0.017672
+villages,vit,advantage if only the number of countries counted,105+105|168|1,0.017672
+villages,vit,advantage,126+63+21|168|1,0.021207
+villages,vit,advantage if only the number of countries counted,126+63+21|168|1,0.011782
+villages,vit,advantage,126+63+21|168|3,0.003534
+villages,vit,advantage if only the number of countries counted,126+63+21|168|3,0.011782
+villages,vit,score,105+105|0|,0.678833
+villages,vit,score,168+42|0|,0.665588
+villages,vit,score,70+70+70|0|,0.691096
+villages,vit,score,126+63+21|0|,0.681776
+villages,vit,score,168+21+21|0|,0.667059
+villages,vit,score,42x5|0|,0.700907
+villages,vit,score,126+21x4|0|,0.686191
+villages,vit,score,170+10x4|0|,0.666736
+villages,vit,score,105+105|84|new,0.701992
+villages,vit,score,105+105|84|1,0.686975
+villages,vit,score,168+42|84|new,0.695235
+villages,vit,score,168+42|84|1,0.671208
+villages,vit,score,168+42|84|2,0.689228
+villages,vit,score,70+70+70|84|new,0.708249
+villages,vit,score,70+70+70|84|1,0.698238
+villages,vit,score,126+63+21|84|new,0.703494
+villages,vit,score,126+63+21|84|1,0.685474
+villages,vit,score,126+63+21|84|2,0.694484
+villages,vit,score,126+63+21|84|3,0.700490
+villages,vit,score,168+21+21|84|new,0.695985
+villages,vit,score,168+21+21|84|1,0.671959
+villages,vit,score,168+21+21|84|3,0.692982
+villages,vit,score,42x5|84|new,0.713254
+villages,vit,score,42x5|84|1,0.707248
+villages,vit,score,126+21x4|84|new,0.705746
+villages,vit,score,126+21x4|84|1,0.687726
+villages,vit,score,126+21x4|84|5,0.702743
+villages,vit,score,170+10x4|84|new,0.695820
+villages,vit,score,170+10x4|84|1,0.671508
+villages,vit,score,170+10x4|84|5,0.694390
+villages,vit,score,105+105|42|new,0.694532
+villages,vit,score,105+105|42|1,0.684312
+villages,vit,score,126+63+21|42|new,0.696576
+villages,vit,score,126+63+21|42|1,0.684312
+villages,vit,score,126+63+21|42|3,0.694532
+villages,vit,score,105+105|168|new,0.707072
+villages,vit,score,105+105|168|1,0.688904
+villages,vit,score,126+63+21|168|new,0.707980
+villages,vit,score,126+63+21|168|1,0.686178
+villages,vit,score,126+63+21|168|3,0.704347
+villages,vit,test,V1,0.014607
+villages,vit,test,V2,0.023695
+villages,vit,archives,105+105 - 170+10x4,0.011767
+villages,vit,budget,1x700,0.669350
+villages,vit,budget,2x316,0.704881
+villages,vit,budget,3x188,0.715582
+villages,vit,budget,5x86,0.720866
+villages,vit,budget,8x28,0.708864
+villages,vit,budget,10x9,0.656250
+villages,vit,test,V4,0.051517
+villages,vit,test,V5,0.064617
+cameras,vit,advantage,graded|large,0.066068
+cameras,vit,advantage,graded|small,0.014682
+cameras,vit,archives,equal - graded,0.031174
+cameras,vit,test,C1,0.051386

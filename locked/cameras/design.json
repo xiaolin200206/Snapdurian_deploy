@@ -1,0 +1,1046 @@
+{
+ "draws": [
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "new_places": [
+      271,
+      312,
+      60,
+      47,
+      293,
+      90
+     ],
+     "places": [
+      72,
+      135,
+      15
+     ],
+     "scored": true
+    },
+    {
+     "animal": 32,
+     "new_places": [
+      90,
+      219,
+      300,
+      166,
+      252,
+      142
+     ],
+     "places": [
+      256,
+      1,
+      97
+     ],
+     "scored": true
+    },
+    {
+     "animal": 36,
+     "new_places": [
+      219,
+      178,
+      252,
+      70,
+      233,
+      293
+     ],
+     "places": [
+      213,
+      256,
+      35
+     ],
+     "scored": true
+    },
+    {
+     "animal": 48,
+     "new_places": [
+      201,
+      206,
+      234,
+      133,
+      52,
+      47
+     ],
+     "places": [
+      141,
+      215,
+      209
+     ],
+     "scored": true
+    },
+    {
+     "animal": 49,
+     "new_places": [
+      142,
+      225,
+      90,
+      52,
+      208,
+      142
+     ],
+     "places": [
+      97,
+      121,
+      141
+     ],
+     "scored": true
+    },
+    {
+     "animal": 52,
+     "new_places": [
+      271,
+      293,
+      52,
+      300,
+      133,
+      312
+     ],
+     "places": [
+      215,
+      213,
+      138
+     ],
+     "scored": true
+    },
+    {
+     "animal": 115,
+     "new_places": [
+      316,
+      303,
+      164,
+      200,
+      316,
+      303
+     ],
+     "places": [
+      123,
+      298,
+      291
+     ],
+     "scored": true
+    },
+    {
+     "animal": 116,
+     "new_places": [
+      13,
+      303,
+      122,
+      281,
+      236,
+      173
+     ],
+     "places": [
+      33,
+      123,
+      291
+     ],
+     "scored": true
+    }
+   ],
+   "draw": 0
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "new_places": [
+      1,
+      140,
+      215,
+      12,
+      15,
+      72
+     ],
+     "places": [
+      90,
+      60,
+      233
+     ],
+     "scored": true
+    },
+    {
+     "animal": 32,
+     "scored": false
+    },
+    {
+     "animal": 36,
+     "new_places": [
+      213,
+      1,
+      140,
+      135,
+      61,
+      91
+     ],
+     "places": [
+      133,
+      166,
+      233
+     ],
+     "scored": true
+    },
+    {
+     "animal": 48,
+     "new_places": [
+      1,
+      209,
+      97,
+      141,
+      121,
+      72
+     ],
+     "places": [
+      133,
+      234,
+      52
+     ],
+     "scored": true
+    },
+    {
+     "animal": 49,
+     "new_places": [
+      213,
+      141,
+      121,
+      97,
+      161,
+      1
+     ],
+     "places": [
+      208,
+      90,
+      225
+     ],
+     "scored": true
+    },
+    {
+     "animal": 52,
+     "new_places": [
+      137,
+      61,
+      10,
+      290,
+      35,
+      215
+     ],
+     "places": [
+      293,
+      110,
+      90
+     ],
+     "scored": true
+    },
+    {
+     "animal": 115,
+     "new_places": [
+      123,
+      298,
+      33,
+      291,
+      123,
+      298
+     ],
+     "places": [
+      164,
+      173,
+      316
+     ],
+     "scored": true
+    },
+    {
+     "animal": 116,
+     "new_places": [
+      33,
+      71,
+      298,
+      113,
+      291,
+      33
+     ],
+     "places": [
+      13,
+      281,
+      303
+     ],
+     "scored": true
+    }
+   ],
+   "draw": 1
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "new_places": [
+      233,
+      47,
+      312,
+      72,
+      271,
+      233
+     ],
+     "places": [
+      12,
+      77,
+      15
+     ],
+     "scored": true
+    },
+    {
+     "animal": 32,
+     "new_places": [
+      256,
+      300,
+      166,
+      142,
+      252,
+      256
+     ],
+     "places": [
+      135,
+      219,
+      97
+     ],
+     "scored": true
+    },
+    {
+     "animal": 36,
+     "new_places": [
+      121,
+      233,
+      166,
+      213,
+      91,
+      142
+     ],
+     "places": [
+      1,
+      140,
+      178
+     ],
+     "scored": true
+    },
+    {
+     "animal": 48,
+     "new_places": [
+      206,
+      133,
+      121,
+      234,
+      96,
+      209
+     ],
+     "places": [
+      141,
+      1,
+      215
+     ],
+     "scored": true
+    },
+    {
+     "animal": 49,
+     "new_places": [
+      121,
+      225,
+      142,
+      161,
+      208,
+      213
+     ],
+     "places": [
+      97,
+      52,
+      90
+     ],
+     "scored": true
+    },
+    {
+     "animal": 52,
+     "new_places": [
+      213,
+      10,
+      208,
+      312,
+      271,
+      300
+     ],
+     "places": [
+      290,
+      35,
+      90
+     ],
+     "scored": true
+    },
+    {
+     "animal": 115,
+     "scored": false
+    },
+    {
+     "animal": 116,
+     "new_places": [
+      303,
+      281,
+      236,
+      113,
+      200,
+      122
+     ],
+     "places": [
+      33,
+      71,
+      13
+     ],
+     "scored": true
+    }
+   ],
+   "draw": 2
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "new_places": [
+      52,
+      15,
+      12,
+      77,
+      140,
+      293
+     ],
+     "places": [
+      72,
+      234,
+      233
+     ],
+     "scored": true
+    },
+    {
+     "animal": 32,
+     "new_places": [
+      135,
+      90,
+      97,
+      219,
+      14,
+      247
+     ],
+     "places": [
+      300,
+      252,
+      256
+     ],
+     "scored": true
+    },
+    {
+     "animal": 36,
+     "new_places": [
+      138,
+      140,
+      61,
+      135,
+      178,
+      35
+     ],
+     "places": [
+      213,
+      142,
+      256
+     ],
+     "scored": true
+    },
+    {
+     "animal": 48,
+     "new_places": [
+      141,
+      1,
+      52,
+      97,
+      215,
+      201
+     ],
+     "places": [
+      133,
+      206,
+      121
+     ],
+     "scored": true
+    },
+    {
+     "animal": 49,
+     "new_places": [
+      141,
+      97,
+      52,
+      90,
+      1,
+      141
+     ],
+     "places": [
+      142,
+      252,
+      121
+     ],
+     "scored": true
+    },
+    {
+     "animal": 52,
+     "new_places": [
+      61,
+      293,
+      135,
+      52,
+      137,
+      140
+     ],
+     "places": [
+      312,
+      133,
+      10
+     ],
+     "scored": true
+    },
+    {
+     "animal": 116,
+     "new_places": [
+      13,
+      71,
+      33,
+      291,
+      173,
+      316
+     ],
+     "places": [
+      303,
+      281,
+      236
+     ],
+     "scored": true
+    }
+   ],
+   "draw": 3
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "new_places": [
+      312,
+      35,
+      293,
+      47,
+      140,
+      271
+     ],
+     "places": [
+      90,
+      138,
+      72
+     ],
+     "scored": true
+    },
+    {
+     "animal": 32,
+     "new_places": [
+      252,
+      166,
+      14,
+      219,
+      142,
+      252
+     ],
+     "places": [
+      256,
+      201,
+      135
+     ],
+     "scored": true
+    },
+    {
+     "animal": 36,
+     "new_places": [
+      133,
+      140,
+      252,
+      293,
+      219,
+      213
+     ],
+     "places": [
+      70,
+      208,
+      233
+     ],
+     "scored": true
+    },
+    {
+     "animal": 48,
+     "new_places": [
+      47,
+      121,
+      52,
+      206,
+      133,
+      209
+     ],
+     "places": [
+      97,
+      124,
+      1
+     ],
+     "scored": true
+    },
+    {
+     "animal": 49,
+     "new_places": [
+      225,
+      142,
+      121,
+      52,
+      161,
+      213
+     ],
+     "places": [
+      97,
+      90,
+      141
+     ],
+     "scored": true
+    },
+    {
+     "animal": 52,
+     "new_places": [
+      271,
+      137,
+      133,
+      252,
+      52,
+      213
+     ],
+     "places": [
+      290,
+      110,
+      135
+     ],
+     "scored": true
+    },
+    {
+     "animal": 115,
+     "new_places": [
+      316,
+      200,
+      33,
+      316,
+      200,
+      33
+     ],
+     "places": [
+      123,
+      291,
+      303
+     ],
+     "scored": true
+    },
+    {
+     "animal": 116,
+     "new_places": [
+      236,
+      316,
+      113,
+      200,
+      33,
+      173
+     ],
+     "places": [
+      303,
+      122,
+      291
+     ],
+     "scored": true
+    }
+   ],
+   "draw": 4
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "new_places": [
+      1,
+      72,
+      215,
+      90,
+      97,
+      233
+     ],
+     "places": [
+      12,
+      60,
+      47
+     ],
+     "scored": true
+    },
+    {
+     "animal": 32,
+     "scored": false
+    },
+    {
+     "animal": 36,
+     "new_places": [
+      70,
+      233,
+      91,
+      256,
+      61,
+      178
+     ],
+     "places": [
+      140,
+      213,
+      166
+     ],
+     "scored": true
+    },
+    {
+     "animal": 48,
+     "new_places": [
+      72,
+      234,
+      201,
+      215,
+      141,
+      1
+     ],
+     "places": [
+      133,
+      206,
+      121
+     ],
+     "scored": true
+    },
+    {
+     "animal": 49,
+     "new_places": [
+      90,
+      141,
+      1,
+      208,
+      97,
+      90
+     ],
+     "places": [
+      213,
+      252,
+      52
+     ],
+     "scored": true
+    },
+    {
+     "animal": 52,
+     "new_places": [
+      85,
+      10,
+      290,
+      300,
+      208,
+      201
+     ],
+     "places": [
+      137,
+      293,
+      47
+     ],
+     "scored": true
+    },
+    {
+     "animal": 115,
+     "scored": false
+    },
+    {
+     "animal": 116,
+     "new_places": [
+      281,
+      303,
+      291,
+      71,
+      122,
+      298
+     ],
+     "places": [
+      33,
+      316,
+      113
+     ],
+     "scored": true
+    }
+   ],
+   "draw": 5
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "new_places": [
+      271,
+      215,
+      293,
+      77,
+      97,
+      312
+     ],
+     "places": [
+      90,
+      15,
+      52
+     ],
+     "scored": true
+    },
+    {
+     "animal": 32,
+     "scored": false
+    },
+    {
+     "animal": 36,
+     "new_places": [
+      138,
+      133,
+      135,
+      293,
+      256,
+      142
+     ],
+     "places": [
+      140,
+      161,
+      213
+     ],
+     "scored": true
+    },
+    {
+     "animal": 48,
+     "scored": false
+    },
+    {
+     "animal": 49,
+     "new_places": [
+      141,
+      208,
+      142,
+      97,
+      121,
+      141
+     ],
+     "places": [
+      213,
+      90,
+      52
+     ],
+     "scored": true
+    },
+    {
+     "animal": 52,
+     "new_places": [
+      215,
+      271,
+      293,
+      135,
+      137,
+      208
+     ],
+     "places": [
+      70,
+      85,
+      201
+     ],
+     "scored": true
+    },
+    {
+     "animal": 115,
+     "new_places": [
+      291,
+      33,
+      298,
+      200,
+      291,
+      33
+     ],
+     "places": [
+      164,
+      123,
+      316
+     ],
+     "scored": true
+    },
+    {
+     "animal": 116,
+     "new_places": [
+      291,
+      33,
+      236,
+      200,
+      298,
+      173
+     ],
+     "places": [
+      316,
+      13,
+      113
+     ],
+     "scored": true
+    }
+   ],
+   "draw": 6
+  },
+  {
+   "animals": [
+    {
+     "animal": 24,
+     "new_places": [
+      15,
+      90,
+      35,
+      140,
+      52,
+      72
+     ],
+     "places": [
+      97,
+      135,
+      233
+     ],
+     "scored": true
+    },
+    {
+     "animal": 32,
+     "new_places": [
+      166,
+      300,
+      252,
+      90,
+      166,
+      300
+     ],
+     "places": [
+      256,
+      14,
+      97
+     ],
+     "scored": true
+    },
+    {
+     "animal": 36,
+     "new_places": [
+      61,
+      252,
+      35,
+      213,
+      140,
+      1
+     ],
+     "places": [
+      133,
+      208,
+      293
+     ],
+     "scored": true
+    },
+    {
+     "animal": 48,
+     "new_places": [
+      96,
+      201,
+      72,
+      47,
+      52,
+      234
+     ],
+     "places": [
+      97,
+      209,
+      215
+     ],
+     "scored": true
+    },
+    {
+     "animal": 49,
+     "new_places": [
+      161,
+      213,
+      1,
+      225,
+      90,
+      52
+     ],
+     "places": [
+      208,
+      142,
+      141
+     ],
+     "scored": true
+    },
+    {
+     "animal": 52,
+     "new_places": [
+      252,
+      10,
+      300,
+      90,
+      85,
+      47
+     ],
+     "places": [
+      293,
+      110,
+      271
+     ],
+     "scored": true
+    },
+    {
+     "animal": 115,
+     "scored": false
+    },
+    {
+     "animal": 116,
+     "new_places": [
+      281,
+      13,
+      303,
+      113,
+      316,
+      71
+     ],
+     "places": [
+      298,
+      200,
+      33
+     ],
+     "scored": true
+    }
+   ],
+   "draw": 7
+  }
+ ],
+ "equal": [
+  5,
+  5,
+  5
+ ],
+ "graded": [
+  9,
+  4,
+  2
+ ],
+ "images_per_burst": 2,
+ "images_sha256": "7e7ddf4aabeeee4865dedaeea0bedad8c4d5dba94a7508ef5ed0b4f583f96632",
+ "members_sha256": "c2b3a65e060860c3552f8a254534b51b9ec60e66a0096e01ff6100461d1a7137",
+ "n_replicates": 6,
+ "n_visit_bursts": 6,
+ "places_design_sha256": "02efb8fbc058062a548eae12c6af23a3eea792abb989804561e6a9add86567f0",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "version": "locked-cameras-v1"
+}
