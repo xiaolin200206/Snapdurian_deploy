@@ -1,31 +1,15 @@
 """Every number that the manuscript states, computed from the released result files (independent of the figure code where possible)."""
-import sys, json, itertools
+import sys, json
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import numpy as np, pandas as pd
 from scipy import stats
 import common as C, main_figures as M, supplementary_figures as S
 F = {}
-# farms
-t = C.farm_swap().groupby(["scored_on", "training_set"]).mAP50.mean().unstack(); d = t["newest farm swapped in"] - t["archive kept"]
-F["swap"] = d.values.tolist()
-tr = C.farm_trees(); h = tr.swap_minus_archive.to_numpy(); s = np.array(list(itertools.product([1, -1], repeat=len(h)))) @ h / len(h)
-F["trees"] = [int((h > 0).sum()), len(h), float((abs(s) >= abs(h.mean()) - 1e-12).mean())]
-p = C.farm_photos(); g = p.groupby(["scored_on", "archive_photographs", "photographs_of_farm_1"]).mAP50.mean()
-farms = list(t.index)
-F["last320"] = [g[f, 1589, 0] - g[f, 1269, 0] for f in farms]; F["plus80"] = [g[f, 1269, 80] - g[f, 1269, 0] for f in farms]; F["f80_minus_archive"] = [g[f, 1269, 80] - g[f, 1589, 0] for f in farms]
-r = json.loads((C.ROOT / "results/exploratory/public_replication.json").read_text("utf-8")); F["public_keys"] = list(r)[:20]
-# earlier farm runs
-e = S.earlier(); w = e.pivot_table(index=["eval_on", "heldout"], columns=["k", "m"], values="mAP50")
-for ev in ("heldout", "sabah"):
-    q = w.loc[ev]
-    for (a, b) in (((7, "15"), (2, "50")), ((4, "50"), (2, "all")), ((7, "50"), (4, "all"))):
-        x = q[a] - q[b]; rng = np.random.default_rng(0); bs = x.to_numpy()[rng.integers(0, 8, (10000, 8))].mean(1)
-        F[f"earlier {ev} {a}-{b}"] = [q[a].mean(), q[b].mean(), x.mean(), *np.percentile(bs, [2.5, 97.5]), int((x > 0).sum())]
 # cameras
-P = C.read("iwildcam/results_pairs/pair_effects.csv"); P = P[P.metric == "covered"]; F["pairs870"] = [P.effect.mean(), len(P)]
-F["most shared"] = P[P.overlap == P.groupby("target").overlap.transform("max")].groupby("target").effect.mean().mean()
 c = C.control(); F["control"] = [len(c), c.source.nunique(), c.target.nunique(), c.new_site.mean(), c.old_same.mean(), c.old_random.mean(), c.new_minus_same.mean(), c.new_minus_same.mean() / c.new_site.mean(), C.two_way(c, "new_minus_same")["p"]]
 u = C.untouched(); F["untouched"] = [len(u), u.source.nunique(), u.target.nunique(), u.new_minus_same.mean(), int((u.groupby("target").new_minus_same.mean() > 0).sum()), C.two_way(u, "new_minus_same", 0.975)["p"]]
+for k, late in (("untouched", True), ("30", False)):
+    h = C.by_animal(late); q = h[h.pairs >= 5]; r = stats.spearmanr(q.places_in_archive, q.gain_new_place); F[f"gain by animal, {k} locations"] = dict(animals=len(h), with_five_pairs=len(q), rank_correlation=r[0], p=r[1], with_images=stats.spearmanr(q.images_in_archive, q.gain_new_place)[0], advantage=stats.spearmanr(q.places_in_archive, q.gain_new_place - q.gain_known_places)[0], low_places=int(q.places_in_archive.min()), high_places=int(q.places_in_archive.max()))
 o = C.untouched(False); F["untouched other"] = [len(o), o.source.nunique(), o.target.nunique(), o.new_minus_same.mean(), o.new_site.mean(), o.old_same.mean()]
 for m in C.MODELS:
     q = C.places(m); F[f"places {m}"] = q.mean().round(4).to_dict()
@@ -46,7 +30,11 @@ for m in C.MODELS:
     a = C.land(m).advantage.unstack(); F[f"F1 {m}"] = C.t_interval(a[3].dropna(), 1 - .05 / 3); F[f"F2 {m}"] = C.t_interval((a[3] - a[15]).dropna(), 1 - .05 / 3)
     a = C.land(m, 90, 2); q = a.advantage.unstack(); F[f"S1 {m}"] = C.t_interval(q[3], .975); F[f"S2 {m}"] = C.t_interval(q[3] - q[15], .975); F[f"land base 90 {m}"] = a.base.groupby("places").mean().round(4).to_dict(); F[f"land base 30 {m}"] = C.land(m, 30, 2).base.groupby("places").mean().round(4).to_dict()
 # account
-T = M.account_points(); F["account all"] = M.agreement(T)
+T = M.account_points(); F["account all"] = M.agreement(T); W = M.forecasts(T); F["forecasts all"] = M.agreement(W)
+group = lambda t: t.data.where(~t.data.str.startswith("Land"), "Land use")
+for n, q in T.groupby(group(T)): F[f"account {n}"] = {**M.agreement(q), "largest": q.measured_advantage.max()}
+for n, q in T[T.data.str.startswith("Land")].groupby("data"): F[f"account {n}"] = M.agreement(q)
+for n, q in W.groupby(group(W)): F[f"forecasts {n}"] = M.agreement(q)
 for (n, m), q in T.groupby(["data", "model"]): F[f"account {n} {m}"] = dict(B=q.B.iloc[0], slope=(q.measured_advantage @ q.predicted_advantage) / (q.predicted_advantage ** 2).sum(), predicted=q.predicted_advantage.round(4).tolist(), measured=q.measured_advantage.round(4).tolist())
 _, fits = C.collapse(); F["collapse"] = {str(k): float(v[1]) for k, v in fits.items()}
 Z = S.simulation(); F["simulation"] = {str(k): [float(np.corrcoef(q.predicted, q.advantage)[0, 1]), float(((q.advantage - q.predicted).abs()).max())] for k, q in Z.groupby("strength")}

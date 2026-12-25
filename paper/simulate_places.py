@@ -1,4 +1,4 @@
-"""Invented data for the sampling account (fig. S7).
+"""Invented data for the sampling account (fig. S5).
 
 A world has 23 countries. The image features of a village depend on its wealth through a link that all countries share and,
 with strength a, through a link of the country's own. With a = 0 nothing about the link depends on the country.

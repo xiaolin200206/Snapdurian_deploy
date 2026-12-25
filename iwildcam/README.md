@@ -13,7 +13,8 @@ plan that were committed before its models were trained.
 | Curve over 1 to 15 places (calibration) | `design_curve/` | `OVERNIGHT_PLAN.md` | `iwildcam_places_curve.py` | `results_curve/` |
 | Second image model and false alarms | `design_overnight/` | `OVERNIGHT_PLAN.md` | `iwildcam_overnight.py` | `results_overnight/` |
 
-The rest of this file describes the retrospective analysis and the site pairs.
+The two chains and the 870 pairs belong to study 1 of the [front page](../README.md), the other analyses to study 2. The rest of this file describes the two
+analyses of study 1.
 
 ## Question
 

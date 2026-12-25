@@ -1,35 +1,44 @@
 # Snapdurian_deploy
 
-Code, registered designs, predictions and results for the manuscript *The value of new data depends on how many places a model has
-already seen*. A visit to a new place and a return to a known one are compared at equal numbers of records, on durian farms, at
-camera traps and in satellite images of land use and of villages.
+Code, registered designs, predictions and results of two studies by Lin Ding Shan, each with its own manuscript.
 
-| Folder | What it holds |
-|---|---|
-| `sequential/`, `sites/`, `results/`, `notebooks/` | the farm study (below) |
-| [`iwildcam/`](iwildcam/) | camera traps: 870 pairs of locations, same animals from known places, untouched locations, narrow and wide archives, curve, second image model, false alarms |
-| [`satellite/`](satellite/) | land use (Functional Map of the World): two tests |
-| [`poverty/`](poverty/) | village wealth (PovertyMap) |
-| [`paper/`](paper/) | all figures, tables, statistics and Data S1 of the manuscript, computed from the results above |
+**1. Prospective deployment on durian farms.** *Prospective deployment reveals the value of new-site data for agricultural and ecological vision models.* A leaf-disease
+detector is followed through four farms in a loop of deploying, collecting and retraining, and 870 pairs of camera locations show which location to add.
+
+**2. The value of new data.** *The value of new data depends on how many places a model has already seen.* A visit to a new place and a return to a known one are compared at
+equal numbers of records, at camera traps and in satellite images of villages and of land use. All of its data are public.
+
+| Folder | Study | What it holds |
+|---|---|---|
+| `sequential/`, `sites/`, `results/`, `notebooks/`, `dlcore/`, `dl.py` | 1 | the farm study (below) |
+| [`iwildcam/`](iwildcam/) | 1 and 2 | camera traps. Study 1: the two chains and the 870 pairs. Study 2: same animals from known places, untouched locations, narrow and wide archives, curve, second image model, false alarms |
+| [`satellite/`](satellite/) | 2 | land use (Functional Map of the World): two tests |
+| [`poverty/`](poverty/) | 2 | village wealth (PovertyMap) |
+| [`locked/`](locked/) | 2 | predictions fixed before the experiment: plan, predicted values, designs and code |
+| [`paper/`](paper/) | 2 | figures, tables, statistics and Data S1 of the second manuscript, computed from the results above |
+
+The two studies use the same 30 camera locations and the same archive of 12,000 images. For 10 of these locations the model with 200 images of the new location is the
+same in the 870 pairs (study 1) and in the comparison with the same animals from known places (study 2).
 
 ## Registered tests
 
 Every design, plan and script was committed before its models were trained. All outcomes are reported, whatever their direction.
 
-| Test | Registered in | Plan | Outcome |
-|---|---|---|---|
-| Farms H1, H2, H3 (H4 dropped, D4) | `a44d965` | `sequential/prelock_note.md` | supported |
-| 870 pairs of camera locations | `197a218` | `iwildcam/code/SITEPAIRS_ANALYSIS_PLAN.md` | no pass criterion; +0.0118 |
-| New place against the same animals from known places | `73a8e3c` | `iwildcam/code/SPECIES_CONTROL_PLAN.md` | confirmed |
-| The same at untouched locations (H1) | `67be04c` | `iwildcam/code/OOD_VALIDATION_PLAN.md` | confirmed |
-| Source chosen from five photographs (H2) | `67be04c` | same | not confirmed |
-| Narrow and wide archives (H3a, H3b) | `f33b640` | `iwildcam/code/PLACES_TEST_PLAN.md` | confirmed |
-| Both with a second image model | `e956f59` | `iwildcam/code/OVERNIGHT_PLAN.md` | confirmed |
-| Land use, first test (F1, F2, F3) | `b5965f3` | `satellite/code/FMOW_PLAN.md` | F1 (below 0.01) and F2 confirmed, F3 not confirmed |
-| Land use, larger archive (S1, S2) | `ff7e0f4` | `satellite/code/SIZE_PLAN.md` | S1 (below 0.01) confirmed; S2 confirmed with ResNet-50, not with ViT |
-| Village wealth (P1, P2) | `3c20119`, Amendment 1 in `c280abf` | `poverty/code/POVERTY_PLAN.md` | confirmed |
+| Study | Test | Registered in | Plan | Outcome |
+|---|---|---|---|---|
+| 1 | Farms H1, H2, H3 (H4 dropped, D4) | `a44d965` | `sequential/prelock_note.md` | supported |
+| 1 | 870 pairs of camera locations | `197a218` | `iwildcam/code/SITEPAIRS_ANALYSIS_PLAN.md` | no pass criterion; +0.0118 |
+| 2 | New place against the same animals from known places | `73a8e3c` | `iwildcam/code/SPECIES_CONTROL_PLAN.md` | confirmed |
+| 2 | The same at untouched locations (H1) | `67be04c` | `iwildcam/code/OOD_VALIDATION_PLAN.md` | confirmed |
+| 2 | Source chosen from five photographs (H2) | `67be04c` | same | not confirmed |
+| 2 | Narrow and wide archives (H3a, H3b) | `f33b640` | `iwildcam/code/PLACES_TEST_PLAN.md` | confirmed |
+| 2 | Both with a second image model | `e956f59` | `iwildcam/code/OVERNIGHT_PLAN.md` | confirmed |
+| 2 | Land use, first test (F1, F2, F3) | `b5965f3` | `satellite/code/FMOW_PLAN.md` | F1 (below 0.01) and F2 confirmed, F3 not confirmed |
+| 2 | Land use, larger archive (S1, S2) | `ff7e0f4` | `satellite/code/SIZE_PLAN.md` | S1 (below 0.01) confirmed; S2 confirmed with ResNet-50, not with ViT |
+| 2 | Village wealth (P1, P2) | `3c20119`, Amendment 1 in `c280abf` | `poverty/code/POVERTY_PLAN.md` | confirmed |
+| 2 | Predictions fixed before the experiment: villages V1 to V5, camera traps C1, whole network W1 and W2 | the commit that adds `locked/` | `locked/PLAN.md` | not run yet |
 
-The camera curve was registered as a calibration. The sampling account (`paper/`) was made after the experiments and was not registered.
+The camera curve was registered as a calibration. The sampling account (`paper/`) was made after the other tests and was not registered then. `locked/` puts it to the test.
 
 ## The farm study
 
@@ -100,7 +109,8 @@ results/<site>/  scores, bootstrap replicates, QC and per-photo app results; res
 iwildcam/        camera traps: code, frozen designs, results, logs
 satellite/       land use: code, frozen designs, results
 poverty/         village wealth: code, frozen design, results, logs
-paper/           figures, tables, statistics and Data S1 of the manuscript
+locked/          predictions fixed before the experiment: plan, predicted values, designs, code
+paper/           figures, tables, statistics and Data S1 of the second manuscript
 data/, models/   local only (not committed): images, labels, ONNX files
 ```
 

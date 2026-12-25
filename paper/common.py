@@ -11,8 +11,6 @@ MODELS = {"ResNet-50": "resnet50", "ViT-B/16": "vit"}
 SIX = [24, 32, 36, 48, 49, 52]  # animals that the archive can show at every number of places
 CURVE = {"ResNet-50": "iwildcam/results_curve/curve_rows.csv", "ViT-B/16": "iwildcam/results_overnight/curve_vit/curve_rows.csv"}
 PLACES = {"ResNet-50": "iwildcam/results_places/places_rows.csv", "ViT-B/16": "iwildcam/results_overnight/places_vit/places_rows.csv"}
-FARMS = {"penang": ("Farm 2", "Penang", ["v0", "R0_s1", "R0_s2"], "S1"), "johor": ("Farm 3", "Johor", ["v1", "R1_s1", "R1_s2"], "S2"),
-         "labis": ("Farm 4", "Labis", ["v2", "R2_s1", "R2_s2"], "S3")}
 
 
 def read(p):
@@ -38,33 +36,6 @@ def two_way(e, col, level=0.95, n_boot=20000, seed=1):
     return dict(mean=e[col].mean(), low=lo, high=hi, p=max(2 * min((x <= 0).mean(), (x >= 0).mean()), 1 / n_boot), n=len(e))
 
 
-# ------------------------------------------------------------------------------------------------ farms
-def farm_swap():
-    rows = []
-    for s, (farm, name, old, new) in FARMS.items():
-        m = json.loads((ROOT / f"results/{s}/scores.json").read_text("utf-8"))["models"]
-        for arm, ks in (("archive kept", old), ("newest farm swapped in", [f"{new}_s{i}" for i in range(3)])):
-            rows += [dict(scored_on=f"{farm}, {name}", training_set=arm, seed=i, model=k, mAP50=m[k]["mAP50_core"]) for i, k in enumerate(ks)]
-    return pd.DataFrame(rows)
-
-
-def farm_photos():
-    sc = json.loads((ROOT / "results/exploratory/field_photo_value.json").read_text("utf-8"))["scores"]
-    rows = []
-    for s, (farm, name, _, _) in FARMS.items():
-        for kind, ns in (("C", (400, 800, 1269, 1589)), ("F", (80, 160, 320))):
-            for n in ns:
-                rows += [dict(scored_on=f"{farm}, {name}", archive_photographs=n if kind == "C" else 1269, photographs_of_farm_1=0 if kind == "C" else n, seed=q,
-                              mAP50=sc[f"{s}|{kind}|{n}|{q}"]) for q in range(3)]
-    return pd.DataFrame(rows)
-
-
-def farm_trees():
-    pt = json.loads((ROOT / "results/exploratory/per_tree.json").read_text("utf-8"))
-    return pd.DataFrame([dict(farm=FARMS[s][1], tree=int(r["tree"]), photographs=int(r["photos"]), boxes=int(r["core_boxes"]), swap_minus_archive=r["H3"], newer_minus_older=r["H1"])
-                         for s in FARMS for r in pt[s]["rows"]])
-
-
 # ------------------------------------------------------------------------------------------------ camera traps
 def control():
     c = read("iwildcam/results_species/species_control_effects.csv")
@@ -78,6 +49,35 @@ def untouched(main=True):
     o = o[(o.main_group == main) & o.shares_animal].copy()
     o["new_minus_same"] = o.new_site - o.old_same
     return o[["source", "target", "new_site", "old_same", "new_minus_same"]]
+
+
+def by_animal(untouched_locations=True):
+    """Gain in recall of each animal from images of a new location and from as many images of it from known ones, with the number of places at which
+    the archive shows it. Pairs whose source supplies at least ten images of the animal (iwildcam/code/iwildcam_explore_places.py)."""
+    d = ROOT / "iwildcam"
+    pairs = json.loads((d / "design_pairs/design_pairs.json").read_text("utf-8"))
+    archive = pd.read_csv(d / "design_pairs/universe_pairs.csv", low_memory=False).query("role == 'corpus_train'").groupby("y")
+    added = pd.read_csv(d / "design_species/members_species.csv").query("arm == 'new_site'").groupby(["source", "y"]).size()
+    if untouched_locations:
+        z = np.load(d / "results_ood/predictions_ood.npz")
+        common = {t["location"]: t["core_animals"] for t in json.loads((d / "design_ood/design_ood.json").read_text("utf-8"))["targets"]}
+    else:
+        z = np.load(d / "results_species/predictions_species.npz")
+        common = {s["location"]: [y for y in s["covered_core_labels"] if y] for s in pairs["sites"]}
+    at, rows = {str(m): i for i, m in enumerate(z["models"])}, []
+    for target, animals in common.items():
+        y, pred = z[f"y_{target}"], z[f"pred_{target}"]
+        for a in animals:
+            r = (pred[:, :, y == a] == a).mean((1, 2))
+            rows += [(a, target, r[at["baseline"]], r[at[f"new_site_{s}"]] - r[at["baseline"]], r[at[f"old_same_{s}"]] - r[at["baseline"]])
+                     for s in pairs["pool"] if s != target and added.get((s, a), 0) >= 10]
+    g = pd.DataFrame(rows, columns=["animal", "target", "recall_of_archive", "gain_new_place", "gain_known_places"]).groupby("animal")
+    h = g[["recall_of_archive", "gain_new_place", "gain_known_places"]].mean()
+    h.insert(0, "places_in_archive", archive.location.nunique().reindex(h.index))
+    h.insert(1, "images_in_archive", archive.size().reindex(h.index))
+    h.insert(2, "pairs", g.size())
+    h.insert(3, "targets", g.target.nunique())
+    return h.sort_values(["places_in_archive", "images_in_archive"])
 
 
 def places(model):

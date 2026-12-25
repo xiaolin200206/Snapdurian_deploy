@@ -1,4 +1,4 @@
-"""Figures S1 to S8. Run from the root of the repository: python paper/supplementary_figures.py"""
+"""Figures S1 to S6. Run from the root of the repository: python paper/supplementary_figures.py"""
 import numpy as np
 import pandas as pd
 
@@ -7,38 +7,6 @@ import main_figures as M
 from style import CM, DOT, GREY, INK, KNOWN, LIGHT, NEW, VIO, panel, places_axis, plt, save, tag
 
 OUT = M.OUT
-
-
-def s2():
-    """870 pairs of locations: which new location helps."""
-    e = C.read("iwildcam/results_pairs/pair_effects.csv")
-    e = e[e.metric == "covered"].copy()
-    f = plt.figure(figsize=(12.1 * CM, 6.3 * CM))
-    ax = panel(f, 1.4, 0.6, 4.6, 4.5)
-    ax.plot(100 * e.overlap, e.effect, "o", color=GREY, ms=2, alpha=0.45, mec="none")
-    e["third"] = pd.qcut(e.overlap.rank(method="first"), 3, labels=False)
-    g = e.groupby("third")[["overlap", "effect"]].mean()
-    ax.plot(100 * g.overlap, g.effect, "o-", color=NEW, ms=5.5, lw=1.6, mec="white", mew=0.6)
-    ax.axhline(0, color=INK, lw=0.6)
-    ax.set(xlabel="Common classes of the target that are\nfrequent at the source (%)", ylabel="Change in recall", ylim=(-0.12, 0.26))
-    ax = panel(f, 9.0, 0.6, 2.95, 4.5)
-    rand = e.groupby("target").effect.mean()
-    rows = [("Best in hindsight", e.groupby("target").effect.max()), ("Most shared classes", e[e.overlap == e.groupby("target").overlap.transform("max")].groupby("target").effect.mean()),
-            ("Most similar images", e.loc[e.groupby("target").visual_similarity.idxmax()].set_index("target").effect), ("Average location", rand),
-            ("Least like the archive", e.loc[e.groupby("target").novelty.idxmax()].set_index("target").effect)]
-    for i, (n, v) in enumerate(rows[::-1]):
-        r = C.t_interval(v)
-        ax.plot([r["low"], r["high"]], [i, i], color=INK, lw=1.4, solid_capstyle="round")
-        ax.plot(r["mean"], i, "o", color=INK, ms=5, **DOT)
-    ax.axvline(0, color=INK, lw=0.6)
-    ax.set_yticks(range(5), [n for n, _ in rows[::-1]])
-    ax.tick_params(axis="y", length=0)
-    ax.set(xlabel="Change in recall", xlim=(-0.01, 0.085), ylim=(-0.6, 4.6))
-    ax.set_xticks([0, 0.04, 0.08])
-    tag(f, 0.05, 0.1, "A")
-    tag(f, 6.45, 0.1, "B")
-    save(f, OUT, "figS2")
-    return e, {n: v for n, v in rows}
 
 
 def places_figure(name, model):
@@ -92,7 +60,7 @@ def alarms(model):
     return t.pivot(index="animal", columns=["archive", "arm"])
 
 
-def s4():
+def fig_s2():
     f = plt.figure(figsize=(12.1 * CM, 6.6 * CM))
     for j, (col, scale, lab, lim) in enumerate((("alarm", 1000, "False alarms per 1000 images of other subjects", (0, 6.5)), ("f1", 1, "F1 score at the natural mix of images", (0.3, 0.8)))):
         ax = panel(f, 3.3 + j * 4.5, 0.6, 4.0, 4.7)
@@ -109,10 +77,10 @@ def s4():
             ax.set_xlabel("F1 score at the\nnatural mix of images")
             ax.legend(loc="lower right", bbox_to_anchor=(1.12, 0.9), handletextpad=0.1, ncol=2, columnspacing=0.8)
         tag(f, 0.05 if j == 0 else 7.3, 0.1, "AB"[j])
-    save(f, OUT, "figS4")
+    save(f, OUT, "figS2")
 
 
-def s8():
+def fig_s6():
     f = plt.figure(figsize=(18.4 * CM, 6.4 * CM))
     t = M.account_points()
     look = {"ResNet-50": dict(color=INK, marker="o", ms=4.4, line="-"), "ViT-B/16": dict(color=VIO, marker="s", ms=4.0, line=(0, (4, 2)))}
@@ -147,10 +115,10 @@ def s8():
     ax.set(ylim=(0, 0.21), ylabel="Recall before the visit")
     for x, s in ((0.05, "A"), (5.05, "B"), (9.15, "C"), (13.1, "D")):
         tag(f, x, 0.1, s)
-    save(f, OUT, "figS8")
+    save(f, OUT, "figS6")
 
 
-def s5():
+def fig_s3():
     f = plt.figure(figsize=(18.4 * CM, 6.9 * CM))
     v = C.Villages("ViT-B/16")
     ax = panel(f, 1.35, 0.6, 3.9, 4.9)
@@ -189,7 +157,7 @@ def s5():
     ax.set(ylim=(0, 0.05), xlim=(-0.3, 3.3), xlabel="Likeness of the new\ncountry to the target", ylabel="Gain in correlation")
     for a, s in ((0.05, "A"), (5.9, "B"), (12.95, "C")):
         tag(f, a, 0.1, s)
-    save(f, OUT, "figS5")
+    save(f, OUT, "figS3")
     return rows, r
 
 
@@ -203,7 +171,7 @@ def likeness(model):
     return g
 
 
-def s6():
+def fig_s4():
     t, fits = C.collapse()
     f = plt.figure(figsize=(18.4 * CM, 6.4 * CM))
     for j, k in enumerate((("Camera traps", "ResNet-50"), ("Camera traps", "ViT-B/16"), ("Village wealth", "ResNet-50"), ("Village wealth", "ViT-B/16"))):
@@ -225,7 +193,7 @@ def s6():
         elif j == 2:
             ax.set_ylabel("Correlation with measured wealth")
         tag(f, 0.05 + j * 4.5, 0.1, "ABCD"[j])
-    save(f, OUT, "figS6")
+    save(f, OUT, "figS4")
     return t, fits
 
 
@@ -240,7 +208,7 @@ def simulation():
     return t.reset_index()
 
 
-def s7():
+def fig_s5():
     t = simulation()
     f = plt.figure(figsize=(18.4 * CM, 5.9 * CM))
     for j, (s, g) in enumerate(t.groupby("strength")):
@@ -254,47 +222,15 @@ def s7():
         ax.set_title("Same link in all countries" if s == 0 else f"Links differ, strength {s:g}", fontsize=7, pad=3)
         ax.set_ylabel("Advantage of the new country") if j == 0 else ax.set_yticklabels([])
         tag(f, 0.05 if j == 0 else 1.0 + j * 4.3, 0.1, "ABCD"[j])
-    save(f, OUT, "figS7")
+    save(f, OUT, "figS5")
     return t
 
 
-def earlier():
-    """336 detectors trained before this study on 1, 2, 4 or 7 of eight other farms, with 15, 50 or all photographs of each."""
-    d = C.read("paper/data/earlier_farm_runs.csv")
-    d = d[d.eval_on.isin(["heldout", "sabah"])]
-    return d.groupby(["eval_on", "k", "m", "heldout"]).agg(mAP50=("mAP50", "mean"), photographs=("n_train", "mean")).reset_index()
-
-
-def s1():
-    d = earlier()
-    f = plt.figure(figsize=(12.1 * CM, 6.3 * CM))
-    cols = {1: "#bcd4f6", 2: "#7fb0ee", 4: KNOWN, 7: "#123f77"}
-    for j, (ev, title) in enumerate((("heldout", "Scored on the farm left out"), ("sabah", "Scored on two orchards in Sabah"))):
-        ax = panel(f, 1.4 + j * 5.4, 0.7, 4.7, 4.4)
-        for k, g in d[d.eval_on == ev].groupby("k"):
-            q = g.groupby("m")[["photographs", "mAP50"]].mean().sort_values("photographs")
-            ax.plot(q.photographs, q.mAP50, "-o", color=cols[k], lw=1.6, ms=4.4, mec="white", mew=0.6, label=f"{k} farm" + ("s" if k > 1 else ""))
-        ax.set_xscale("log")
-        ax.minorticks_off()
-        ax.set_xticks([20, 50, 100, 200, 500], ["20", "50", "100", "200", "500"])
-        ax.set(xlabel="Photographs in training", ylim=(0, 0.29), xlim=(12, 900))
-        ax.set_title(title, fontsize=7, pad=3)
-        if j == 0:
-            ax.set_ylabel("Detection score (mAP50)")
-            ax.legend(loc="upper left", handletextpad=0.4, labelspacing=0.25)
-        else:
-            ax.set_yticklabels([])
-        tag(f, 0.05 if j == 0 else 6.2, 0.1, "AB"[j])
-    save(f, OUT, "figS1")
-
-
 if __name__ == "__main__":
-    s1()
-    s2()
-    places_figure("figS3", "ViT-B/16")
-    s4()
-    s5()
-    _, fits = s6()
+    places_figure("figS1", "ViT-B/16")
+    fig_s2()
+    fig_s3()
+    _, fits = fig_s4()
     print({k: round(float(v[1]), 4) for k, v in fits.items()})
-    print(s7().round(4).to_string())
-    s8()
+    print(fig_s5().round(4).to_string())
+    fig_s6()

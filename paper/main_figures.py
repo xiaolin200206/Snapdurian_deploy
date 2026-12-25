@@ -11,70 +11,49 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 
 def fig1():
-    f = plt.figure(figsize=(18.4 * CM, 11.0 * CM))
-    # A: swap models
-    ax, t = panel(f, 1.35, 0.75, 4.6, 3.9), C.farm_swap()
-    for i, (s, g) in enumerate(t.groupby("scored_on")):
-        m = {}
-        for x, arm, c in ((i - 0.17, "archive kept", KNOWN), (i + 0.17, "newest farm swapped in", NEW)):
-            v = g[g.training_set == arm].mAP50
-            m[arm] = v.mean()
-            ax.plot([x - 0.13, x + 0.13], [v.mean()] * 2, color=c, lw=2, solid_capstyle="round", zorder=1)
-            ax.plot([x] * 3, v, "o", color=c, ms=4.4, **DOT)
-        ax.text(i, g.mAP50.max() + 0.017, f"+{m['newest farm swapped in'] - m['archive kept']:.3f}", ha="center")
-    ax.set_xticks(range(3), ["Farm 2\nPenang", "Farm 3\nJohor", "Farm 4\nLabis"])
-    ax.set(ylim=(0.25, 0.6), xlim=(-0.45, 2.45), ylabel="Detection score (mAP50)")
-    ax.plot([], [], "o", color=NEW, ms=4.4, label="Newest farm swapped in")
-    ax.plot([], [], "o", color=KNOWN, ms=4.4, label="Archive kept")
-    ax.legend(loc="lower right", bbox_to_anchor=(1.06, -0.03), handletextpad=0.1, labelspacing=0.3)
-    # B: photographs of a new farm against more of the archive
-    t = C.farm_photos()
-    for j, (s, g) in enumerate(t.groupby("scored_on")):
-        ax = panel(f, 7.75 + j * 3.6, 0.75, 3.1, 3.9)
-        a = g[g.photographs_of_farm_1 == 0].groupby("archive_photographs").mAP50
-        b = pd.concat([g[(g.photographs_of_farm_1 == 0) & (g.archive_photographs == 1269)], g[g.photographs_of_farm_1 > 0]]).groupby("photographs_of_farm_1").mAP50
-        for q, off, c, start in ((a, 0, KNOWN, 0), (b, 1269, NEW, 1)):
-            x, y = q.mean().index.to_numpy() + off, q.mean().to_numpy()
-            ax.fill_between(x, q.min(), q.max(), color=c, alpha=0.18, lw=0)
-            ax.plot(x, y, color=c, lw=1.6)
-            ax.plot(x[start:], y[start:], "o", color=c, ms=4, **DOT)
-        ax.set_title("Scored on " + s.split(", ")[1], fontsize=7, pad=3)
-        ax.set(ylim=(0.15, 0.55), xlim=(330, 1690))
-        ax.set_xticks([400, 800, 1200, 1600], ["400", "800", "1200", "1600"])
-        if j == 0:
-            ax.set_ylabel("Detection score (mAP50)")
-            ax.text(1235, 0.455, "Plus photographs\nof farm 1", ha="right", va="center")
-            ax.text(700, 0.205, "Archive only", ha="left", va="center")
-        else:
-            ax.set_yticklabels([])
-        if j == 1:
-            ax.set_xlabel("Photographs in training")
-    # C: same animals
-    ax, c = panel(f, 1.35, 6.55, 5.0, 3.1), C.control()
+    f = plt.figure(figsize=(18.4 * CM, 5.9 * CM))
+    # A: images of a new place against images of the same animals from known places
+    ax, c = panel(f, 1.35, 0.75, 3.75, 3.75), C.control()
     for i, (k, col) in enumerate((("new_site", NEW), ("old_same", KNOWN), ("old_random", GREY))):
         r = REGISTERED[k]
         assert abs(c[k].mean() - r[0]) < 1e-4
         ax.plot([i, i], r[1:], color=col, lw=1.5, solid_capstyle="round")
         ax.plot(i, r[0], "o", color=col, ms=6, **DOT)
-        ax.text(i + 0.13, r[0] + (0.0028 if i == 2 else 0), f"+{r[0]:.4f}" if i == 2 else f"+{r[0]:.3f}", va="center")
+        ax.text(i + 0.15, r[0] + (0.0032 if i == 2 else 0), f"+{r[0]:.4f}" if i == 2 else f"+{r[0]:.3f}", va="center")
     ax.axhline(0, color=INK, lw=0.6)
-    ax.set_xticks(range(3), ["New\nplace", "Same animals,\nknown places", "Random,\nknown\nplaces"])
-    ax.set(xlim=(-0.4, 2.65), ylabel="Gain in recall", ylim=(-0.004, 0.04))
+    ax.set_xticks(range(3), ["New\nplace", "Same\nanimals,\nknown\nplaces", "Random,\nknown\nplaces"])
+    ax.set(xlim=(-0.4, 2.75), ylabel="Gain in recall", ylim=(-0.004, 0.04))
     ax.set_yticks([0, 0.01, 0.02, 0.03, 0.04])
     ax.set_title("444 pairs of camera locations", fontsize=7, pad=4)
-    # D: untouched locations
-    ax = panel(f, 8.35, 6.55, 9.4, 3.35)
+    # B: untouched locations
+    ax = panel(f, 6.75, 0.75, 4.6, 3.75)
     d = C.untouched().groupby("target")[["new_site", "old_same", "new_minus_same"]].mean().sort_values("new_minus_same")
     y = np.arange(len(d))
     ax.hlines(y, d.old_same, d.new_site, color=LIGHT, lw=1.5, zorder=1)
-    ax.plot(d.old_same, y, "o", color=KNOWN, ms=4.8, label="Same animals, known places", **DOT)
-    ax.plot(d.new_site, y, "o", color=NEW, ms=4.8, label="New place", **DOT)
+    ax.plot(d.old_same, y, "o", color=KNOWN, ms=4.4, label="Same animals,\nknown places", **DOT)
+    ax.plot(d.new_site, y, "o", color=NEW, ms=4.4, label="New place", **DOT)
     ax.axvline(0, color=INK, lw=0.6)
     ax.set_yticks([])
-    ax.set(ylabel="12 untouched locations", xlabel="Gain in recall", ylim=(-0.7, len(d) - 0.3))
-    ax.legend(loc="lower left", bbox_to_anchor=(0.2, 0.98), ncol=2, handletextpad=0.1, columnspacing=1.2, borderaxespad=0)
-    for x, y_, s in ((0.05, 0.1, "A"), (6.45, 0.1, "B"), (0.05, 5.95, "C"), (7.55, 5.95, "D")):
-        tag(f, x, y_, s)
+    ax.set(ylabel="12 untouched locations", xlabel="Gain in recall", ylim=(-0.7, len(d) - 0.3), xlim=(-0.022, 0.088))
+    ax.set_xticks([0, 0.04, 0.08])
+    ax.legend(loc="lower right", bbox_to_anchor=(1.09, -0.02), handletextpad=0.1, labelspacing=0.35)
+    # C: every animal, against the number of places at which the archive shows it
+    ax, h = panel(f, 13.1, 0.75, 5.0, 3.75), C.by_animal()
+    h = h[h.pairs >= 5]
+    same = h.groupby("places_in_archive").cumcount() - (h.groupby("places_in_archive").places_in_archive.transform("size") - 1) / 2
+    x = h.places_in_archive * 1.075 ** same
+    ax.vlines(x, h.gain_known_places, h.gain_new_place, color=LIGHT, lw=1.2, zorder=1)
+    ax.plot(x, h.gain_known_places, "o", color=KNOWN, ms=4.2, **DOT)
+    ax.plot(x, h.gain_new_place, "o", color=NEW, ms=4.2, zorder=3, **DOT)
+    ax.axhline(0, color=INK, lw=0.6)
+    for a, name, dx, dy, ha in ((148, "Lowland paca", 1.13, 0, "left"), (36, "Impala", 1, 0.022, "center")):
+        ax.text(x[a] * dx, max(h.gain_new_place[a], h.gain_known_places[a]) + dy, name, ha=ha, va="center")
+    places_axis(ax, [2, 4, 8, 16, 32], "Places at which the archive shows the animal")
+    ax.set(xlim=(2.3, 45), ylim=(-0.03, 0.29), ylabel="Gain in recall")
+    ax.set_yticks([0, 0.1, 0.2])
+    ax.set_title("17 animals at untouched locations", fontsize=7, pad=4)
+    for x, s in ((0.05, "A"), (6.05, "B"), (11.8, "C")):
+        tag(f, x, 0.1, s)
     save(f, OUT, "fig1")
 
 
