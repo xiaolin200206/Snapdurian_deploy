@@ -1,0 +1,20 @@
+budget, resnet50: 3000 draws on 16 processors.
+draw 500/3000  about 1 min left
+draw 1000/3000  about 1 min left
+draw 1500/3000  about 1 min left
+draw 2000/3000  about 1 min left
+draw 2500/3000  about 0 min left
+draw 3000/3000  about 0 min left
+shares, resnet50: 6000 draws on 16 processors.
+draw 500/6000  about 6 min left
+draw 1000/6000  about 6 min left
+draw 1500/6000  about 5 min left
+draw 2000/6000  about 4 min left
+draw 2500/6000  about 4 min left
+draw 3000/6000  about 3 min left
+draw 3500/6000  about 3 min left
+draw 4000/6000  about 2 min left
+draw 4500/6000  about 2 min left
+draw 5000/6000  about 1 min left
+draw 5500/6000  about 1 min left
+draw 6000/6000  about 0 min left

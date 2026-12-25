@@ -50,5 +50,23 @@ for (dr, an), q in A[A.animal > 0].groupby(["draw", "animal"]):
 Q = pd.DataFrame(rows, columns=["animal", "narrow", "wide", "dn", "dw"]).groupby("animal").mean()
 for m in C.MODELS:
     q = C.places(m); B = (q["wide"] - q["narrow"]).mean() / (Q.narrow - Q.wide).mean(); F[f"account on H3 {m}"] = dict(B=B, predicted_narrow=B * Q.dn.mean(), measured_narrow=(q["narrow + new place"] - q["narrow + known places"]).mean(), predicted_wide=B * Q.dw.mean(), measured_wide=(q["wide + new place"] - q["wide + known places"]).mean())
+# predictions fixed before the experiment
+sys.path.insert(0, str(C.ROOT / "locked")); import villages_shares as W
+for m, b in C.MODELS.items():
+    t = C.locked_advantages(m); p, x = t.predicted.to_numpy(), t.measured.to_numpy(); even = t.archive.isin(["105+105", "70+70+70", "42x5"])
+    F[f"locked advantages {m}"] = dict(R2=1 - ((x - p) ** 2).sum() / ((x - x.mean()) ** 2).sum(), slope=(x @ p) / (p @ p), correlation=np.corrcoef(x, p)[0, 1], rank_correlation=stats.spearmanr(x, p)[0], mean_ratio=x.mean() / p.mean(), mean_abs=abs(x - p).mean(), slope_even=(x[even] @ p[even]) / (p[even] @ p[even]), slope_uneven=(x[~even] @ p[~even]) / (p[~even] @ p[~even]), smallest=x.min(), largest=x.max(), R2_count=1 - ((x - t.if_only_number_counted) ** 2).sum() / ((x - x.mean()) ** 2).sum(), correlation_count=np.corrcoef(x, t.if_only_number_counted)[0, 1])
+    q = C.locked_budget(m); F[f"locked budget {m}"] = dict(predicted=q.predicted.round(4).to_dict(), measured=q.measured.round(4).to_dict(), mean_abs=(q.measured - q.predicted).abs().mean(), correlation=np.corrcoef(q.measured, q.predicted)[0, 1])
+    v, d = sorted(C.read("poverty/design_poverty/villages.csv").country.unique()), C.read("locked/villages/draws_budget.csv")
+    G = W.Scores(np.load(C.ROOT / f"locked/results_villages/scores_budget_{b}.npz")["scores"], d, v, list(W.BUDGET))
+    for k in (1, 2, 3, 8, 10): F[f"locked budget, 5 minus {k} countries, {m}"] = {a: z for a, z in G.estimate([(1, 5), (-1, k)], 95).items() if a != "values"}
+    F[f"locked budget, first country {m}"] = dict(countries=int(d.archive.str.split().str[0].nunique()))
+    s = C.read(f"locked/results_villages/sets_{b}.csv"); F[f"locked scores {m}"] = dict(R2=1 - ((s.measured - s.predicted) ** 2).sum() / ((s.measured - s.measured.mean()) ** 2).sum(), mean_abs=(s.measured - s.predicted).abs().mean())
+    c = C.locked_cameras(m); F[f"locked cameras {m}"] = {**c.mean().round(4).to_dict(), "C1": C.t_interval(c.small - c.large, .975), "new - large": C.t_interval(c.new - c.large), "new - small": C.t_interval(c.new - c.small), "even - uneven": C.t_interval(c.equal - c.graded)}
+    for r in ("V1", "V2", "V4", "V5", "archive of two"): F[f"locked {r} {m}"] = C.locked_test(m, r)
+    F[f"locked C1 {m}"] = C.locked_test(m, "C1")
+q = C.places("whole network"); adv, wide = q["narrow + new place"] - q["narrow + known places"], q["wide + new place"] - q["wide + known places"]
+F["network"] = q.mean().round(4).to_dict(); F["W1"] = C.t_interval(adv, .975); F["W2"] = C.t_interval(adv - wide, .975); F["network wide"] = C.t_interval(wide); F["network wide30-narrow42known"] = C.t_interval(q["wide"] - q["narrow + known places"])
+K = json.loads((C.ROOT / "locked/parameters.json").read_text("utf-8"))["network"]; B = (q["wide"] - q["narrow"]).mean() / (K["narrow"] - K["wide"]); F["network account"] = dict(B=B, predicted_narrow=B * K["narrow_drop"], predicted_wide=B * K["wide_drop"])
+n = C.read("paper/results/fmow_images_by_country.csv").images; F["effective number of countries, land use"] = dict(images=int(n.sum()), countries=len(n), effective=C.effective_number(n), half_from=int((n.sort_values(ascending=False).cumsum() / n.sum() < .5).sum() + 1))
 json.dump(F, open(C.ROOT / "paper/results/facts.json", "w"), default=float, indent=1)
 for k, v in F.items(): print(k, "|", json.dumps(v, default=lambda x: round(float(x), 5))[:420])

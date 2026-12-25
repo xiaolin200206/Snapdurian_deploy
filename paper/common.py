@@ -10,7 +10,8 @@ ROOT = Path(__file__).resolve().parent.parent
 MODELS = {"ResNet-50": "resnet50", "ViT-B/16": "vit"}
 SIX = [24, 32, 36, 48, 49, 52]  # animals that the archive can show at every number of places
 CURVE = {"ResNet-50": "iwildcam/results_curve/curve_rows.csv", "ViT-B/16": "iwildcam/results_overnight/curve_vit/curve_rows.csv"}
-PLACES = {"ResNet-50": "iwildcam/results_places/places_rows.csv", "ViT-B/16": "iwildcam/results_overnight/places_vit/places_rows.csv"}
+PLACES = {"ResNet-50": "iwildcam/results_places/places_rows.csv", "ViT-B/16": "iwildcam/results_overnight/places_vit/places_rows.csv",
+          "whole network": "locked/results_network/places_rows.csv"}
 
 
 def read(p):
@@ -182,3 +183,38 @@ def collapse():
         b = np.linalg.lstsq(X, g.score, rcond=None)[0]
         fits[k] = (b, 1 - ((g.score - X @ b) ** 2).sum() / ((g.score - g.score.mean()) ** 2).sum())
     return t, fits
+
+
+# ------------------------------------------------------------------------------------------------ predictions fixed before the experiment (folder locked)
+SHARES = {"105+105": (105, 105), "168+42": (168, 42), "70+70+70": (70, 70, 70), "126+63+21": (126, 63, 21), "168+21+21": (168, 21, 21), "42x5": (42,) * 5, "126+21x4": (126, 21, 21, 21, 21), "170+10x4": (170, 10, 10, 10, 10)}
+
+
+def locked_advantages(model):
+    """The 20 advantages of a new country over a return visit, predicted before and measured, with 95% jackknife intervals."""
+    t = read(f"locked/results_villages/advantages_{MODELS[model]}.csv")
+    a, n, w = zip(*[x.split("|") for x in t.training_set])
+    return t.assign(archive=a, visit=[int(x) for x in n], country_has=[SHARES[k][int(j) - 1] for k, j in zip(a, w)]).assign(share=lambda x: x.country_has / 210)
+
+
+def locked_budget(model):
+    return read(f"locked/results_villages/budget_{MODELS[model]}.csv").set_index("countries")
+
+
+def locked_test(model, row):
+    """One registered row of a report in the folder locked: predicted, measured, the two intervals and the number of targets or animals above zero."""
+    for line in "".join((ROOT / f"locked/results_{k}/report_{MODELS[model]}.md").read_text("utf-8") for k in ("villages", "cameras")).split("\n"):
+        if line.startswith(f"| {row}"):
+            c = [x.strip() for x in line.strip("|").split("|")]
+            iv = [tuple(float(y) for y in x.strip("[]").split(",")) for x in c[3:5]]
+            return dict(predicted=float(c[1]), mean=float(c[2]), low=iv[0][0], high=iv[0][1], low2=iv[1][0], high2=iv[1][1], above=c[5])
+    raise KeyError(row)
+
+
+def locked_cameras(model):
+    """Recall of the archive with 9, 4 and 2 bursts and of the even one, and gains from a new place and from returns to the largest and the smallest one."""
+    return read(f"locked/results_cameras/rows_{MODELS[model]}.csv").groupby("animal")[["graded", "equal", "new", "large", "small"]].mean()
+
+
+def effective_number(counts):
+    s = np.asarray(counts, float) / np.sum(counts)
+    return 1 / (s ** 2).sum()

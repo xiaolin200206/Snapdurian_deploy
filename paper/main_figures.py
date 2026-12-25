@@ -1,4 +1,4 @@
-"""Figures 1 to 4. Run from the root of the repository: python paper/main_figures.py"""
+"""Figures 1 to 5. Run from the root of the repository: python paper/main_figures.py"""
 import numpy as np
 import pandas as pd
 from scipy import stats
@@ -258,8 +258,75 @@ def fig4():
     return t
 
 
+def fig5():
+    """Predictions fixed before the experiment (folder locked)."""
+    f = plt.figure(figsize=(18.4 * CM, 6.6 * CM))
+    look = {"ResNet-50": dict(color=INK, marker="o", ms=4.0), "ViT-B/16": dict(color=VIO, marker="s", ms=3.6)}
+    # A: the 20 advantages in villages
+    ax = panel(f, 1.35, 0.75, 3.75, 4.55)
+    ax.plot([0, 1], [0, 1], color=GREY, lw=0.9, zorder=1)
+    for model, w in look.items():
+        t = C.locked_advantages(model)
+        ax.plot(t.predicted, t.measured, w["marker"], color=w["color"], ms=w["ms"], label=model, **DOT)
+    ax.set(xlim=(0, 0.041), ylim=(0, 0.041), xlabel="Predicted before the experiment", ylabel="Measured advantage")
+    ax.set_xticks([0, 0.01, 0.02, 0.03, 0.04])
+    ax.set_yticks([0, 0.01, 0.02, 0.03, 0.04])
+    ax.legend(loc="upper left", bbox_to_anchor=(-0.02, 1.03), handletextpad=0.1, labelspacing=0.25)
+    ax.set_title("Villages, unequal shares", fontsize=7, pad=4)
+    # B: the same money
+    ax = panel(f, 6.55, 0.75, 3.55, 4.55)
+    for (model, w), ls, dy in zip(look.items(), ("-", (0, (4, 2))), (0.0125, 0.0125)):
+        t = C.locked_budget(model)
+        ax.plot(range(6), t.predicted, color=w["color"], lw=1.2, ls=ls, zorder=1)
+        ax.plot(range(6), t.measured, w["marker"], color=w["color"], ms=w["ms"] + 0.6, zorder=2, **DOT)
+        ax.text(3, t.measured[5] + dy, model, color=w["color"], ha="center", va="bottom")
+    ax.set_xticks(range(6), [f"{k}\n{n}" for k, n in t.villages_each.items()])
+    ax.set(xlim=(-0.4, 5.4), ylim=(0.5, 0.76), xlabel="Countries, and villages in each", ylabel="Correlation with measured wealth")
+    ax.set_yticks([0.5, 0.55, 0.6, 0.65, 0.7, 0.75])
+    ax.set_title("Equal cost, US$6.2 million", fontsize=7, pad=4)
+    # C: camera traps, unequal shares
+    ax, c = panel(f, 11.5, 0.75, 2.75, 4.55), C.locked_cameras("ResNet-50")
+    spread(ax, [c.large, c.small, c.new], (KNOWN, KNOWN, NEW), ["9", "2", "0"], 0.225)
+    ax.set(ylabel="Gain in recall", xlabel="Bursts that the archive\nholds from the place")
+    ax.set_title("Camera traps", fontsize=7, pad=4)
+    # D: the whole network
+    p = C.places("whole network")
+    ax = panel(f, 15.4, 0.75, 2.8, 4.55)
+    spread(ax, [p["narrow + known places"] - p["narrow"], p["narrow + new place"] - p["narrow"], p["wide + known places"] - p["wide"], p["wide + new place"] - p["wide"]], (KNOWN, NEW, KNOWN, NEW), ["Known", "New", "Known", "New"], 0.225, pairs=True, at=[0, 1, 2.6, 3.6])
+    ax.set_xticks([0.5, 3.1], ["3 places", "7 to 15\nplaces"])
+    ax.tick_params(axis="x", length=0)
+    ax.set_xlabel("Archive")
+    ax.set_title("All weights trained", fontsize=7, pad=4)
+    ax.set_yticklabels([])
+    ax.plot([], [], "o", color=NEW, ms=4.4, label="New place", **DOT)
+    ax.plot([], [], "o", color=KNOWN, ms=4.4, label="Known places", **DOT)
+    ax.legend(loc="upper right", bbox_to_anchor=(1.09, 1.03), handletextpad=0.1, labelspacing=0.25)
+    for x, s in ((0.05, "A"), (5.35, "B"), (10.35, "C"), (14.75, "D")):
+        tag(f, x, 0.1, s)
+    save(f, OUT, "fig5")
+
+
+def spread(ax, columns, colors, labels, top, pairs=False, at=None):
+    """Values of the eight animals, joined by lines, and their means with 95% intervals."""
+    at = list(range(len(columns))) if at is None else at
+    for i in range(len(columns) - 1):
+        if not pairs or i % 2 == 0:
+            for u, v in zip(columns[i], columns[i + 1]):
+                ax.plot(at[i:i + 2], [u, v], color=LIGHT, lw=0.8, zorder=1)
+    for x, v, c in zip(at, columns, colors):
+        r = C.t_interval(v)
+        ax.plot([x] * len(v), v, "o", color=c, ms=3.0, alpha=0.5, **DOT)
+        ax.plot([x, x], [r["low"], r["high"]], color=c, lw=1.7, solid_capstyle="round", zorder=3)
+        ax.plot(x, r["mean"], "o", color=c, ms=6, zorder=4, **DOT)
+    ax.axhline(0, color=INK, lw=0.6)
+    ax.set_xticks(at, labels)
+    ax.set(xlim=(at[0] - 0.55, at[-1] + 0.55), ylim=(-0.03, top))
+    ax.set_yticks([0, 0.05, 0.1, 0.15, 0.2])
+
+
 if __name__ == "__main__":
     fig1()
     fig2()
     fig3()
     fig4()
+    fig5()

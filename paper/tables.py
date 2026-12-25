@@ -65,6 +65,29 @@ def tabS1():
         ("Villages P1: archive of 1 country, new country against known country (Fig. 3)", "3c20119\n25 Dec 08:00; amended c280abf 12:06", "Two 97.5% intervals above zero", f"Confirmed, above 0.01: {j('villages P1 ResNet-50')}, {qj('villages P1 ResNet-50')}. ViT confirmed: {j('villages P1 ViT-B/16')}, {qj('villages P1 ViT-B/16')}"),
         ("Villages P2: that advantage, 1 minus 12 countries", "3c20119, c280abf", "Two 97.5% intervals above zero", f"Confirmed: {j('villages P2 ResNet-50')}, {qj('villages P2 ResNet-50')}. ViT confirmed: {j('villages P2 ViT-B/16')}, {qj('villages P2 ViT-B/16')}"),
     ]
+    V, H = "ViT-B/16", "7477f25"
+
+    def L(key, digits=4):
+        out = []
+        for m, lab in (("ResNet-50", ""), (V, "ViT ")):
+            r = F[f"locked {key} {m}"]
+            wide = max(((r["low"], r["high"]), (r["low2"], r["high2"])), key=lambda x: x[1] - x[0])
+            word = "confirmed" if min(r["low"], r["low2"]) > 0 else "not confirmed"
+            out.append(f"{lab + word if lab else word.capitalize()}: predicted {r['predicted']:+.4f}, measured {r['mean']:+.4f} [{wide[0]:.4f}, {wide[1]:.4f}]")
+        return ". ".join(out).replace("-", "−")
+
+    a = [F[f"locked advantages {m}"] for m in C.MODELS]
+    four, two_ = "Two 98.75% intervals above zero", "Two 97.5% intervals above zero"
+    rows += [
+        ("V1: archive of 126 + 63 + 21 villages, return to the country with 21 against return to that with 126", H + "\n25 Dec 16:35", four, L("V1")),
+        ("V2: archive of 3 countries (70 + 70 + 70) against 5 (170 + 4 × 10)", H, four, L("V2")),
+        ("V3: size of the 20 advantages in villages (Fig. 5A)", H, "*R*^{2} at least 0.5 and slope from 0.67 to 1.5", f"Not confirmed with either image model: *R*^{{2}} = {a[0]['R2']:.2f}, slope {a[0]['slope']:.2f}; ViT {a[1]['R2']:.2f}, {a[1]['slope']:.2f}".replace("-", "−")),
+        ("V4: equal cost, 5 countries with 86 villages against 1 with 700 (Fig. 5B)", H, four, L("V4")),
+        ("V5: equal cost, 5 countries with 86 villages against 10 with 9 (Fig. 5B)", H, four, L("V5")),
+        ("C1: camera traps, return to the place with 2 bursts against return to that with 9 (Fig. 5C)", H, two_, L("C1")),
+        ("W1: narrow archive, new place against known places, all weights trained (Fig. 5D)", H, two_, f"Confirmed: predicted {F['network account']['predicted_narrow']:+.4f}, measured {t('W1')}, {q('W1')}"),
+        ("W2: that advantage, narrow minus wide archive (Fig. 5D)", H, two_, f"Confirmed: {t('W2')}, {q('W2')}"),
+    ]
     return head, rows, [2.05, 0.95, 1.25, 2.25]
 
 
@@ -162,7 +185,48 @@ def tabS8():
     return head, rows, [0.75, 0.75, 0.65, 0.6, 0.6, 0.6, 0.65, 0.95, 0.95]
 
 
-ALL = {k: globals()[k] for k in ("tabS1", "tabS2", "tabS3", "tabS4", "tabS5", "tabS6", "tabS7", "tabS8")}
+def tabS9():
+    head = ["Archive (villages)", "Visit", "Return to", "ResNet-50: count", "Predicted", "Measured", "95% interval", "ViT-B/16: predicted", "Measured", "95% interval"]
+    a, b, rows, last = C.locked_advantages("ResNet-50"), C.locked_advantages("ViT-B/16"), [], None
+    assert (a.training_set == b.training_set).all()
+    for x, y in zip(a.itertuples(), b.itertuples()):
+        shares = C.SHARES[x.archive]
+        label = f"5 × 42" if x.archive == "42x5" else " + ".join(map(str, shares)) if len(shares) <= 3 else f"{shares[0]} + 4 × {shares[1]}"
+        rows.append((label if (x.archive, x.visit) != last else "", str(x.visit), str(x.country_has), f"{x.if_only_number_counted:.4f}", f"{x.predicted:.4f}", f"{x.measured:.4f}", ci(x.low_95, x.high_95, 4), f"{y.predicted:.4f}", f"{y.measured:.4f}", ci(y.low_95, y.high_95, 4)))
+        last = (x.archive, x.visit)
+    return head, rows, [0.85, 0.38, 0.47, 0.58, 0.58, 0.58, 0.95, 0.58, 0.58, 0.95]
+
+
+def tabS10():
+    F = json.loads((R / "paper/results/facts.json").read_text("utf-8"))
+    head = ["Image model", "Countries", "Villages in each", "Predicted", "Measured", "95% interval", "Lead of five countries"]
+    rows = []
+    for m in C.MODELS:
+        for k, r in C.locked_budget(m).iterrows():
+            e = F.get(f"locked budget, 5 minus {k} countries, {m}") if k != 5 else None
+            rows.append((m if k == 1 else "", str(k), str(int(r.villages_each)), n3(r.predicted), n3(r.measured), ci(r.low_95, r.high_95), "–" if e is None else f"{e['mean']:.3f} {ci(e['jack_low'], e['jack_high'])}"))
+    return head, rows, [0.9, 0.75, 0.75, 0.75, 0.75, 1.1, 1.5]
+
+
+def tabS11():
+    head = ["Experiment", "Quantity", "Predicted", "Measured", "Over animals", "Over locations", "Above zero"]
+    rows = []
+    names = [("new place minus place with 9", "New place minus return to the place with 9"), ("new place minus place with 2", "New place minus return to the place with 2"), ("archive 5+5+5 minus archive 9+4+2", "Archive of 5 + 5 + 5 minus archive of 9 + 4 + 2")]
+    for m in C.MODELS:
+        for i, (k, lab) in enumerate(names):
+            r = C.locked_test(m, k)
+            rows.append((f"Unequal shares (9, 4 and 2 bursts), {m}" if i == 0 else "", lab, s3(r["predicted"]), s3(r["mean"]), ci(r["low"], r["high"]), ci(r["low2"], r["high2"]), r["above"]))
+    F = json.loads((R / "paper/results/facts.json").read_text("utf-8"))["network account"]
+    text = (R / "locked/results_network/places_report.md").read_text("utf-8").split("\n")
+    for i, (k, lab, p) in enumerate((("narrow archive (3 places) + images from a new place", "Archive of 3 places, gain from a new place", None), ("narrow archive + images from its places", "Archive of 3 places, gain from known places", None), ("wide archive + the same images from a new place", "Archive of 7 to 15 places, gain from a new place", None),
+                                     ("wide archive + the same images from those 3 places", "Archive of 7 to 15 places, gain from known places", None), ("wide archive, new place - same places", "Archive of 7 to 15 places, new minus known places", F["predicted_wide"]))):
+        c = [x.strip() for x in next(q for q in text if q.startswith(f"| {k} |")).strip("|").split("|")]
+        iv = [tuple(float(z) for z in x.strip("[]").split(",")) for x in c[2:4]]
+        rows.append(("All weights trained, ResNet-50" if i == 0 else "", lab, "–" if p is None else s3(p), s3(float(c[1])), ci(*iv[0]), ci(*iv[1]), c[4]))
+    return head, rows, [1.15, 1.75, 0.6, 0.6, 0.95, 0.95, 0.5]
+
+
+ALL = {k: globals()[k] for k in ("tabS1", "tabS2", "tabS3", "tabS4", "tabS5", "tabS6", "tabS7", "tabS8", "tabS9", "tabS10", "tabS11")}
 if __name__ == "__main__":
     for k, f in ALL.items():
         h, r, w = f()
