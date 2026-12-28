@@ -1,0 +1,831 @@
+code,source_site,study,hospital
+01,International Genomics Consortium,Ovarian serous cystadenocarcinoma,
+02,MD Anderson Cancer Center,Glioblastoma multiforme,MD Anderson
+04,Gynecologic Oncology Group,Ovarian serous cystadenocarcinoma,
+05,Indivumed,Lung adenocarcinoma,
+06,Henry Ford Hospital,Glioblastoma multiforme,Henry Ford Hospital
+07,TGen,Cell Line Control,
+08,UCSF,Glioblastoma multiforme,UCSF
+09,UCSF,Ovarian serous cystadenocarcinoma,UCSF
+10,MD Anderson Cancer Center,Ovarian serous cystadenocarcinoma,MD Anderson
+11,MD Anderson Cancer Center,Lung squamous cell carcinoma,MD Anderson
+12,Duke,Glioblastoma multiforme,Duke
+13,Memorial Sloan Kettering,Ovarian serous cystadenocarcinoma,Memorial Sloan Kettering
+14,Emory University,Glioblastoma multiforme,Emory University
+15,Mayo Clinic - Rochester,Glioblastoma multiforme,Mayo Clinic
+16,Toronto Western Hospital,Glioblastoma multiforme,"University Health Network, Toronto"
+17,Washington University,Lung adenocarcinoma,Washington University in St. Louis
+18,Princess Margaret Hospital (Canada),Lung squamous cell carcinoma,"University Health Network, Toronto"
+19,Case Western,Glioblastoma multiforme,"Case Western and St. Joseph's, Phoenix"
+1Z,Johns Hopkins,Thymoma,Johns Hopkins
+20,Fox Chase Cancer Center,Ovarian serous cystadenocarcinoma,Fox Chase
+21,Fox Chase Cancer Center,Lung squamous cell carcinoma,Fox Chase
+22,Mayo Clinic - Rochester,Lung squamous cell carcinoma,Mayo Clinic
+23,Cedars Sinai,Ovarian serous cystadenocarcinoma,Cedars Sinai
+24,Washington University,Ovarian serous cystadenocarcinoma,Washington University in St. Louis
+25,Mayo Clinic - Rochester,Ovarian serous cystadenocarcinoma,Mayo Clinic
+26,University of Florida,Glioblastoma multiforme,University of Florida
+27,"Milan - Italy, Fondazione IRCCS Instituto Neuroligico C. Besta",Glioblastoma multiforme,"Besta, Milan"
+28,Cedars Sinai,Glioblastoma multiforme,Cedars Sinai
+29,Duke,Ovarian serous cystadenocarcinoma,Duke
+2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Memorial Sloan Kettering
+2E,University of Kansas Medical Center,Uterine Corpus Endometrial Carcinoma,University of Kansas
+2F,Erasmus MC,Bladder Urothelial Carcinoma,Erasmus MC
+2G,Erasmus MC,Testicular Germ Cell Tumors,Erasmus MC
+2H,Erasmus MC,Esophageal carcinoma,Erasmus MC
+2J,Mayo Clinic,Pancreatic adenocarcinoma,Mayo Clinic
+2K,Greenville Health System,Kidney renal papillary cell carcinoma,Greenville
+2L,Technical University of Munich,Pancreatic adenocarcinoma,Technical University of Munich
+2M,Technical University of Munich,Esophageal carcinoma,Technical University of Munich
+2N,Technical University of Munich,Stomach adenocarcinoma,Technical University of Munich
+2P,University of California San Diego,Pancreatic adenocarcinoma,University of California San Diego
+2V,University of California San Diego,Liver hepatocellular carcinoma,University of California San Diego
+2W,University of New Mexico,Cervical squamous cell carcinoma and endocervical adenocarcinoma,University of New Mexico
+2X,ABS IUPUI,Testicular Germ Cell Tumors,Indiana University
+2Y,Moffitt Cancer Center,Liver hepatocellular carcinoma,Moffitt Cancer Center
+2Z,Moffitt Cancer Center,Kidney renal papillary cell carcinoma,Moffitt Cancer Center
+30,Harvard,Ovarian serous cystadenocarcinoma,Harvard hospitals
+31,Imperial College,Ovarian serous cystadenocarcinoma,Imperial College
+32,St. Joseph's Hospital (AZ),Glioblastoma multiforme,"Case Western and St. Joseph's, Phoenix"
+33,Johns Hopkins,Lung squamous cell carcinoma,Johns Hopkins
+34,University of Pittsburgh,Lung squamous cell carcinoma,University of Pittsburgh
+35,Cureline,Lung adenocarcinoma,
+36,BC Cancer Agency,Ovarian serous cystadenocarcinoma,BC Cancer Agency
+37,Cureline,Lung squamous cell carcinoma,
+38,UNC,Lung adenocarcinoma,University of North Carolina
+39,MSKCC,Lung squamous cell carcinoma,Memorial Sloan Kettering
+3A,Moffitt Cancer Center,Pancreatic adenocarcinoma,Moffitt Cancer Center
+3B,Moffitt Cancer Center,Sarcoma,Moffitt Cancer Center
+3C,Columbia University,Breast invasive carcinoma,Columbia University
+3E,Columbia University,Pancreatic adenocarcinoma,Columbia University
+3G,MD Anderson Cancer Center,Thymoma,MD Anderson
+3H,MD Anderson Cancer Center,Mesothelioma,MD Anderson
+3J,Carle Cancer Center,Breast invasive carcinoma,Carle Cancer Center
+3K,Boston Medical Center,Liver hepatocellular carcinoma,Boston Medical Center
+3L,Albert Einstein Medical Center,Colon adenocarcinoma,Albert Einstein Medical Center
+3M,University of Kansas Medical Center,Stomach adenocarcinoma,University of Kansas
+3N,Greenville Health System,Skin Cutaneous Melanoma,Greenville
+3P,Greenville Health System,Ovarian serous cystadenocarcinoma,Greenville
+3Q,Greenville Health Systems,Thymoma,Greenville
+3R,University of New Mexico,Sarcoma,University of New Mexico
+3S,University of New Mexico,Thymoma,University of New Mexico
+3T,Emory University,Thymoma,Emory University
+3U,University of Chicago,Mesothelioma,University of Chicago
+3W,University of California San Diego,Sarcoma,University of California San Diego
+3X,Alberta Health Services,Cholangiocarcinoma,Alberta Health Services
+3Z,Mary Bird Perkins Cancer Center - Our Lady of the Lake,Kidney renal clear cell carcinoma,Mary Bird Perkins Cancer Center - Our Lady of the Lake
+41,Christiana Healthcare,Glioblastoma multiforme,Christiana Care
+42,Christiana Healthcare,Ovarian serous cystadenocarcinoma,Christiana Care
+43,Christiana Healthcare,Lung squamous cell carcinoma,Christiana Care
+44,Christiana Healthcare,Lung adenocarcinoma,Christiana Care
+46,St. Joseph's Medical Center (MD),Lung squamous cell carcinoma,"St. Joseph's, Maryland"
+49,Johns Hopkins,Lung adenocarcinoma,Johns Hopkins
+4A,Mary Bird Perkins Cancer Center - Our Lady of the Lake,Kidney renal papillary cell carcinoma,Mary Bird Perkins Cancer Center - Our Lady of the Lake
+4B,Mary Bird Perkins Cancer Center - Our Lady of the Lake,Lung adenocarcinoma,Mary Bird Perkins Cancer Center - Our Lady of the Lake
+4C,Mary Bird Perkins Cancer Center - Our Lady of the Lake,Thyroid carcinoma,Mary Bird Perkins Cancer Center - Our Lady of the Lake
+4D,Molecular Response,Ovarian serous cystadenocarcinoma,
+4E,Molecular Response,Uterine Corpus Endometrial Carcinoma,
+4G,Sapienza University of Rome,Cholangiocarcinoma,Sapienza University of Rome
+4H,"Proteogenex, Inc.",Breast invasive carcinoma,
+4J,"Proteogenex, Inc.",Cervical squamous cell carcinoma and endocervical adenocarcinoma,
+4K,"Proteogenex, Inc.",Testicular Germ Cell Tumors,
+4L,"Proteogenex, Inc.",Prostate adenocarcinoma,
+4N,Mary Bird Perkins Cancer Center - Our Lady of the Lake,Colon adenocarcinoma,Mary Bird Perkins Cancer Center - Our Lady of the Lake
+4P,Duke University,Head and Neck squamous cell carcinoma,Duke
+4Q,Duke University,Sarcoma,Duke
+4R,Duke University,Liver hepatocellular carcinoma,Duke
+4S,Duke University,Prostate adenocarcinoma,Duke
+4T,Duke University,Colon adenocarcinoma,Duke
+4V,Hospital Louis Pradel,Thymoma,Hospital Louis Pradel
+4W,University of Miami,Glioblastoma multiforme,University of Miami
+4X,Yale University,Thymoma,Yale University
+4Y,Medical College of Wisconsin,Sarcoma,Medical College of Wisconsin
+4Z,Barretos Cancer Hospital,Bladder Urothelial Carcinoma,Barretos Cancer Hospital
+50,University of Pittsburgh,Lung adenocarcinoma,University of Pittsburgh
+51,UNC,Lung squamous cell carcinoma,University of North Carolina
+52,University of Miami,Lung squamous cell carcinoma,University of Miami
+53,University of Miami,Lung adenocarcinoma,University of Miami
+55,International Genomics Consortium,Lung adenocarcinoma,
+56,International Genomics Consortium,Lung squamous cell carcinoma,
+57,International Genomics Consortium,Ovarian serous cystadenocarcinoma,
+58,Thoraxklinik at University Hospital Heidelberg,Lung squamous cell carcinoma,Heidelberg
+59,Roswell Park,Ovarian serous cystadenocarcinoma,Roswell Park
+5A,Wake Forest University,Cholangiocarcinoma,Wake Forest University
+5B,Medical College of Wisconsin,Uterine Corpus Endometrial Carcinoma,Medical College of Wisconsin
+5C,Cureline,Liver hepatocellular carcinoma,
+5D,University of Miami,Sarcoma,University of Miami
+5F,Duke University,Thyroid carcinoma,Duke
+5G,Cleveland Clinic Foundation,Thymoma,Cleveland Clinic
+5H,Retina Consultants Houston,Uveal Melanoma,Retina Consultants Houston
+5J,Cureline,Acute Myeloid Leukemia,
+5K,St. Joseph's Hospital AZ,Thymoma,"Case Western and St. Joseph's, Phoenix"
+5L,University of Sao Paulo,Breast invasive carcinoma,University of Sao Paulo
+5M,University of Sao Paulo,Colon adenocarcinoma,University of Sao Paulo
+5N,University Hospital Erlangen,Bladder Urothelial Carcinoma,University Hospital Erlangen
+5P,University Hospital Erlangen,Kidney renal papillary cell carcinoma,University Hospital Erlangen
+5Q,"Proteogenex, Inc",Pancreatic adenocarcinoma,
+5R,"Proteogenex, Inc",Liver hepatocellular carcinoma,
+5S,Holy Cross,Uterine Corpus Endometrial Carcinoma,Holy Cross
+5T,Holy Cross,Breast invasive carcinoma,Holy Cross
+5U,Regina Elena National Cancer Institute,Thymoma,Regina Elena National Cancer Institute
+5V,Roswell Park,Thymoma,Roswell Park
+5W,University of Alabama,Uterine Corpus Endometrial Carcinoma,University of Alabama
+5X,University of Alabama,Ovarian serous cystadenocarcinoma,University of Alabama
+60,Roswell Park,Lung squamous cell carcinoma,Roswell Park
+61,University of Pittsburgh,Ovarian serous cystadenocarcinoma,University of Pittsburgh
+62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Heidelberg
+63,Ontario Institute for Cancer Research,Lung squamous cell carcinoma,
+64,Fox Chase,Lung adenocarcinoma,Fox Chase
+65,Roswell Park,Glioblastoma multiforme,Roswell Park
+66,Indivumed,Lung squamous cell carcinoma,
+67,St Joseph's Medical Center (MD),Lung adenocarcinoma,"St. Joseph's, Maryland"
+68,Washington University - Cleveland Clinic,Lung squamous cell carcinoma,Cleveland Clinic
+69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Cleveland Clinic
+6A,University of Kansas,Lung squamous cell carcinoma,University of Kansas
+6D,University of Oklahoma HSC,Kidney renal clear cell carcinoma,University of Oklahoma HSC
+6G,University of Sao Paulo,Rectum adenocarcinoma,University of Sao Paulo
+6H,Test For lcml,Chronic Myelogenous Leukemia,
+70,ILSBio,Lung squamous cell carcinoma,
+71,ILSBio,Lung adenocarcinoma,
+72,NCH,Ovarian serous cystadenocarcinoma,
+73,Roswell Park,Lung adenocarcinoma,Roswell Park
+74,Swedish Neurosciences,Glioblastoma multiforme,Swedish Neurosciences
+75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,
+76,Thomas Jefferson University,Glioblastoma multiforme,Thomas Jefferson University
+77,Prince Charles Hospital,Lung squamous cell carcinoma,Prince Charles Hospital
+78,Prince Charles Hospital,Lung adenocarcinoma,Prince Charles Hospital
+79,Ontario Institute for Cancer Research (OICR)/Ottawa,Lung squamous cell carcinoma,
+80,Ontario Institute for Cancer Research (OICR)/Ottawa,Lung adenocarcinoma,
+81,CHI-Penrose Colorado,Glioblastoma multiforme,CHI-Penrose Colorado
+82,CHI-Penrose Colorado,Lung squamous cell carcinoma,CHI-Penrose Colorado
+83,CHI-Penrose Colorado,Lung adenocarcinoma,CHI-Penrose Colorado
+85,Asterand,Lung squamous cell carcinoma,
+86,Asterand,Lung adenocarcinoma,
+87,International Genomics Consortium,Glioblastoma multiforme,
+90,ABS - IUPUI,Lung squamous cell carcinoma,Indiana University
+91,ABS - IUPUI,Lung adenocarcinoma,Indiana University
+92,Washington University - St. Louis,Lung squamous cell carcinoma,Washington University in St. Louis
+93,Washington University - St. Louis,Lung adenocarcinoma,Washington University in St. Louis
+94,Washington University - Emory,Lung squamous cell carcinoma,Emory University
+95,Washington University - Emory,Lung adenocarcinoma,Emory University
+96,Washington University - NYU,Lung squamous cell carcinoma,New York University
+97,Washington University - NYU,Lung adenocarcinoma,New York University
+98,Washington University - Alabama,Lung squamous cell carcinoma,University of Alabama
+99,Washington University - Alabama,Lung adenocarcinoma,University of Alabama
+A1,UCSF,Breast invasive carcinoma,UCSF
+A2,Walter Reed,Breast invasive carcinoma,Walter Reed
+A3,International Genomics Consortium,Kidney renal clear cell carcinoma,
+A4,International Genomics Consortium,Kidney renal papillary cell carcinoma,
+A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Cedars Sinai
+A6,Christiana Healthcare,Colon adenocarcinoma,Christiana Care
+A7,Christiana Healthcare,Breast invasive carcinoma,Christiana Care
+A8,Indivumed,Breast invasive carcinoma,
+AA,Indivumed,Colon adenocarcinoma,
+AB,Washington University,Acute Myeloid Leukemia,Washington University in St. Louis
+AC,International Genomics Consortium,Breast invasive carcinoma,
+AD,International Genomics Consortium,Colon adenocarcinoma,
+AF,Christiana Healthcare,Rectum adenocarcinoma,Christiana Care
+AG,Indivumed,Rectum adenocarcinoma,
+AH,International Genomics Consortium,Rectum adenocarcinoma,
+AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,
+AK,Fox Chase,Kidney renal clear cell carcinoma,Fox Chase
+AL,Fox Chase,Kidney renal papillary cell carcinoma,Fox Chase
+AM,Cureline,Colon adenocarcinoma,
+AN,Cureline,Breast invasive carcinoma,
+AO,MSKCC,Breast invasive carcinoma,Memorial Sloan Kettering
+AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Memorial Sloan Kettering
+AQ,UNC,Breast invasive carcinoma,University of North Carolina
+AR,Mayo,Breast invasive carcinoma,Mayo Clinic
+AS,St. Joseph's Medical Center-(MD),Kidney renal clear cell carcinoma,"St. Joseph's, Maryland"
+AT,St. Joseph's Medical Center-(MD),Kidney renal papillary cell carcinoma,"St. Joseph's, Maryland"
+AU,St. Joseph's Medical Center-(MD),Colon adenocarcinoma,"St. Joseph's, Maryland"
+AV,NCH,Cell Line Control,
+AW,Cureline,Uterine Corpus Endometrial Carcinoma,
+AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,
+AY,UNC,Colon adenocarcinoma,University of North Carolina
+AZ,University of Pittsburgh,Colon adenocarcinoma,University of Pittsburgh
+B0,University of Pittsburgh,Kidney renal clear cell carcinoma,University of Pittsburgh
+B1,University of Pittsburgh,Kidney renal papillary cell carcinoma,University of Pittsburgh
+B2,Christiana Healthcare,Kidney renal clear cell carcinoma,Christiana Care
+B3,Christiana Healthcare,Kidney renal papillary cell carcinoma,Christiana Care
+B4,Cureline,Kidney renal clear cell carcinoma,
+B5,Duke,Uterine Corpus Endometrial Carcinoma,Duke
+B6,Duke,Breast invasive carcinoma,Duke
+B7,Cureline,Stomach adenocarcinoma,
+B8,UNC,Kidney renal clear cell carcinoma,University of North Carolina
+B9,UNC,Kidney renal papillary cell carcinoma,University of North Carolina
+BA,UNC,Head and Neck squamous cell carcinoma,University of North Carolina
+BB,Johns Hopkins,Head and Neck squamous cell carcinoma,Johns Hopkins
+BC,UNC,Liver hepatocellular carcinoma,University of North Carolina
+BD,University of Pittsburgh,Liver hepatocellular carcinoma,University of Pittsburgh
+BF,Cureline,Skin Cutaneous Melanoma,
+BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,University of Pittsburgh
+BH,University of Pittsburgh,Breast invasive carcinoma,University of Pittsburgh
+BI,University of Pittsburgh,Cervical squamous cell carcinoma and endocervical adenocarcinoma,University of Pittsburgh
+BJ,University of Pittsburgh,Thyroid carcinoma,University of Pittsburgh
+BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Christiana Care
+BL,Christiana Healthcare,Bladder Urothelial Carcinoma,Christiana Care
+BM,UNC,Rectum adenocarcinoma,University of North Carolina
+BP,MSKCC,Kidney renal clear cell carcinoma,Memorial Sloan Kettering
+BQ,MSKCC,Kidney renal papillary cell carcinoma,Memorial Sloan Kettering
+BR,Asterand,Stomach adenocarcinoma,
+BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,University of Hawaii
+BT,University of Pittsburgh,Bladder Urothelial Carcinoma,University of Pittsburgh
+BW,St. Joseph's Medical Center-(MD),Liver hepatocellular carcinoma,"St. Joseph's, Maryland"
+C4,Indivumed,Bladder Urothelial Carcinoma,
+C5,Medical College of Wisconsin,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Medical College of Wisconsin
+C8,ILSBio,Breast invasive carcinoma,
+C9,ILSBio,Head and Neck squamous cell carcinoma,
+CA,ILSBio,Colon adenocarcinoma,
+CB,ILSBio,Kidney renal clear cell carcinoma,
+CC,ILSBio,Liver hepatocellular carcinoma,
+CD,ILSBio,Stomach adenocarcinoma,
+CE,ILSBio,Thyroid carcinoma,
+CF,ILSBio,Bladder Urothelial Carcinoma,
+CG,Indivumed,Stomach adenocarcinoma,
+CH,Indivumed,Prostate adenocarcinoma,
+CI,University of Pittsburgh,Rectum adenocarcinoma,University of Pittsburgh
+CJ,MD Anderson Cancer Center,Kidney renal clear cell carcinoma,MD Anderson
+CK,Harvard,Colon adenocarcinoma,Harvard hospitals
+CL,Harvard,Rectum adenocarcinoma,Harvard hospitals
+CM,MSKCC,Colon adenocarcinoma,Memorial Sloan Kettering
+CN,University of Pittsburgh,Head and Neck squamous cell carcinoma,University of Pittsburgh
+CQ,"University Health Network, Toronto",Head and Neck squamous cell carcinoma,"University Health Network, Toronto"
+CR,Vanderbilt University,Head and Neck squamous cell carcinoma,Vanderbilt University
+CS,Thomas Jefferson University,Brain Lower Grade Glioma,Thomas Jefferson University
+CU,UNC,Bladder Urothelial Carcinoma,University of North Carolina
+CV,MD Anderson Cancer Center,Head and Neck squamous cell carcinoma,MD Anderson
+CW,Mayo Clinic - Rochester,Kidney renal clear cell carcinoma,Mayo Clinic
+CX,Medical College of Georgia,Head and Neck squamous cell carcinoma,Medical College of Georgia
+CZ,Harvard,Kidney renal clear cell carcinoma,Harvard hospitals
+D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Mayo Clinic
+D3,MD Anderson,Skin Cutaneous Melanoma,MD Anderson
+D5,Greater Poland Cancer Center,Colon adenocarcinoma,Greater Poland Cancer Center
+D6,Greater Poland Cancer Center,Head and Neck squamous cell carcinoma,Greater Poland Cancer Center
+D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Greater Poland Cancer Center
+D8,Greater Poland Cancer Center,Breast invasive carcinoma,Greater Poland Cancer Center
+D9,Greater Poland Cancer Center,Skin Cutaneous Melanoma,Greater Poland Cancer Center
+DA,Yale,Skin Cutaneous Melanoma,Yale University
+DB,Mayo Clinic - Rochester,Brain Lower Grade Glioma,Mayo Clinic
+DC,MSKCC,Rectum adenocarcinoma,Memorial Sloan Kettering
+DD,Mayo Clinic - Rochester,Liver hepatocellular carcinoma,Mayo Clinic
+DE,University of North Carolina,Thyroid carcinoma,University of North Carolina
+DF,Ontario Institute for Cancer Research,Uterine Corpus Endometrial Carcinoma,
+DG,Ontario Institute for Cancer Research,Cervical squamous cell carcinoma and endocervical adenocarcinoma,
+DH,University of Florida,Brain Lower Grade Glioma,University of Florida
+DI,MD Anderson,Uterine Corpus Endometrial Carcinoma,MD Anderson
+DJ,Memorial Sloan Kettering,Thyroid carcinoma,Memorial Sloan Kettering
+DK,Memorial Sloan Kettering,Bladder Urothelial Carcinoma,Memorial Sloan Kettering
+DM,University Of Michigan,Colon adenocarcinoma,University of Michigan
+DO,Medical College of Georgia,Thyroid carcinoma,Medical College of Georgia
+DQ,University Of Michigan,Head and Neck squamous cell carcinoma,University of Michigan
+DR,University of Hawaii,Cervical squamous cell carcinoma and endocervical adenocarcinoma,University of Hawaii
+DS,Cedars Sinai,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Cedars Sinai
+DT,ILSBio,Rectum adenocarcinoma,
+DU,Henry Ford Hospital,Brain Lower Grade Glioma,Henry Ford Hospital
+DV,NCI Urologic Oncology Branch,Kidney renal clear cell carcinoma,National Institutes of Health
+DW,NCI Urologic Oncology Branch,Kidney renal papillary cell carcinoma,National Institutes of Health
+DX,Memorial Sloan Kettering,Sarcoma,Memorial Sloan Kettering
+DY,University Of Michigan,Rectum adenocarcinoma,University of Michigan
+DZ,Mayo Clinic - Rochester,Kidney renal papillary cell carcinoma,Mayo Clinic
+E1,Duke,Brain Lower Grade Glioma,Duke
+E2,Roswell Park,Breast invasive carcinoma,Roswell Park
+E3,Roswell Park,Thyroid carcinoma,Roswell Park
+E5,Roswell Park,Bladder Urothelial Carcinoma,Roswell Park
+E6,Roswell Park,Uterine Corpus Endometrial Carcinoma,Roswell Park
+E7,Asterand,Bladder Urothelial Carcinoma,
+E8,Asterand,Thyroid carcinoma,
+E9,Asterand,Breast invasive carcinoma,
+EA,Asterand,Cervical squamous cell carcinoma and endocervical adenocarcinoma,
+EB,Asterand,Skin Cutaneous Melanoma,
+EC,Asterand,Uterine Corpus Endometrial Carcinoma,
+ED,Asterand,Liver hepatocellular carcinoma,
+EE,University of Sydney,Skin Cutaneous Melanoma,University of Sydney
+EF,Cureline,Rectum adenocarcinoma,
+EI,Greater Poland Cancer Center,Rectum adenocarcinoma,Greater Poland Cancer Center
+EJ,University of Pittsburgh,Prostate adenocarcinoma,University of Pittsburgh
+EK,Gynecologic Oncology Group,Cervical squamous cell carcinoma and endocervical adenocarcinoma,
+EL,MD Anderson,Thyroid carcinoma,MD Anderson
+EM,University Health Network,Thyroid carcinoma,"University Health Network, Toronto"
+EO,University Health Network,Uterine Corpus Endometrial Carcinoma,"University Health Network, Toronto"
+EP,Christiana Healthcare,Liver hepatocellular carcinoma,Christiana Care
+EQ,Christiana Healthcare,Stomach adenocarcinoma,Christiana Care
+ER,University of Pittsburgh,Skin Cutaneous Melanoma,University of Pittsburgh
+ES,University of Florida,Liver hepatocellular carcinoma,University of Florida
+ET,Johns Hopkins,Thyroid carcinoma,Johns Hopkins
+EU,CHI-Penrose Colorado,Kidney renal clear cell carcinoma,CHI-Penrose Colorado
+EV,CHI-Penrose Colorado,Kidney renal papillary cell carcinoma,CHI-Penrose Colorado
+EW,University of Miami,Breast invasive carcinoma,University of Miami
+EX,University of North Carolina,Cervical squamous cell carcinoma and endocervical adenocarcinoma,University of North Carolina
+EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,University of North Carolina
+EZ,UNC,Brain Lower Grade Glioma,University of North Carolina
+F1,UNC,Stomach adenocarcinoma,University of North Carolina
+F2,UNC,Pancreatic adenocarcinoma,University of North Carolina
+F4,Asterand,Colon adenocarcinoma,
+F5,Asterand,Rectum adenocarcinoma,
+F6,Asterand,Brain Lower Grade Glioma,
+F7,Asterand,Head and Neck squamous cell carcinoma,
+F9,Asterand,Kidney renal papillary cell carcinoma,
+FA,Asterand,Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,
+FB,Asterand,Pancreatic adenocarcinoma,
+FC,Asterand,Prostate adenocarcinoma,
+FD,BLN - University Of Chicago,Bladder Urothelial Carcinoma,University of Chicago
+FE,Ohio State University,Thyroid carcinoma,Ohio State University
+FF,SingHealth,Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,SingHealth
+FG,Case Western,Brain Lower Grade Glioma,"Case Western and St. Joseph's, Phoenix"
+FH,CHI-Penrose Colorado,Thyroid carcinoma,CHI-Penrose Colorado
+FI,Washington University,Uterine Corpus Endometrial Carcinoma,Washington University in St. Louis
+FJ,BLN - Baylor,Bladder Urothelial Carcinoma,Baylor
+FK,Johns Hopkins,Thyroid carcinoma,Johns Hopkins
+FL,University of Hawaii - Normal Study,Uterine Corpus Endometrial Carcinoma,University of Hawaii
+FM,International Genomics Consortium,Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,
+FN,International Genomics Consortium,Brain Lower Grade Glioma,
+FP,International Genomics Consortium,Stomach adenocarcinoma,
+FQ,Johns Hopkins,Pancreatic adenocarcinoma,Johns Hopkins
+FR,University of North Carolina,Skin Cutaneous Melanoma,University of North Carolina
+FS,Essen,Skin Cutaneous Melanoma,Essen
+FT,BLN - University of Miami,Bladder Urothelial Carcinoma,University of Miami
+FU,International Genomics Consortium,Cervical squamous cell carcinoma and endocervical adenocarcinoma,
+FV,International Genomics Consortium,Liver hepatocellular carcinoma,
+FW,International Genomics Consortium,Skin Cutaneous Melanoma,
+FX,International Genomics Consortium,Sarcoma,
+FY,International Genomics Consortium,Thyroid carcinoma,
+FZ,University of Pittsburgh,Pancreatic adenocarcinoma,University of Pittsburgh
+G2,MD Anderson,Bladder Urothelial Carcinoma,MD Anderson
+G3,Alberta Health Services,Liver hepatocellular carcinoma,Alberta Health Services
+G4,Roswell Park,Colon adenocarcinoma,Roswell Park
+G5,Roswell Park,Rectum adenocarcinoma,Roswell Park
+G6,Roswell Park,Kidney renal clear cell carcinoma,Roswell Park
+G7,Roswell Park,Kidney renal papillary cell carcinoma,Roswell Park
+G8,Roswell Park,Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,Roswell Park
+G9,Roswell Park,Prostate adenocarcinoma,Roswell Park
+GC,International Genomics Consortium,Bladder Urothelial Carcinoma,
+GD,ABS - IUPUI,Bladder Urothelial Carcinoma,Indiana University
+GE,ABS - IUPUI,Thyroid carcinoma,Indiana University
+GF,ABS - IUPUI,Skin Cutaneous Melanoma,Indiana University
+GG,ABS - IUPUI,Uterine Corpus Endometrial Carcinoma,Indiana University
+GH,ABS - IUPUI,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Indiana University
+GI,ABS - IUPUI,Breast invasive carcinoma,Indiana University
+GJ,ABS - IUPUI,Liver hepatocellular carcinoma,Indiana University
+GK,ABS - IUPUI,Kidney renal clear cell carcinoma,Indiana University
+GL,ABS - IUPUI,Kidney renal papillary cell carcinoma,Indiana University
+GM,MD Anderson,Breast invasive carcinoma,MD Anderson
+GN,Roswell,Skin Cutaneous Melanoma,Roswell Park
+GP,MD Anderson,Acute Myeloid Leukemia,MD Anderson
+GR,University of Nebraska Medical Center (UNMC),Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,University of Nebraska Medical Center (UNMC)
+GS,Fundacio Clinic per a la Recerca Biomedica,Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,Fundacio Clinic per a la Recerca Biomedica
+GU,BLN - UT Southwestern Medical Center at Dallas,Bladder Urothelial Carcinoma,UT Southwestern
+GV,BLN - Cleveland Clinic,Bladder Urothelial Carcinoma,Cleveland Clinic
+GZ,BC Cancer Agency,Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,BC Cancer Agency
+H1,Medical College of Georgia,Stomach adenocarcinoma,Medical College of Georgia
+H2,Christiana Healthcare,Thyroid carcinoma,Christiana Care
+H3,ABS - IUPUI,Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,Indiana University
+H4,Medical College of Georgia,Bladder Urothelial Carcinoma,Medical College of Georgia
+H5,Medical College of Georgia,Uterine Corpus Endometrial Carcinoma,Medical College of Georgia
+H6,Christiana Healthcare,Pancreatic adenocarcinoma,Christiana Care
+H7,ABS - IUPUI,Head and Neck squamous cell carcinoma,Indiana University
+H8,ABS - IUPUI,Pancreatic adenocarcinoma,Indiana University
+H9,ABS - IUPUI,Prostate adenocarcinoma,Indiana University
+HA,Alberta Health Services,Stomach adenocarcinoma,Alberta Health Services
+HB,University of North Carolina,Sarcoma,University of North Carolina
+HC,International Genomics Consortium,Prostate adenocarcinoma,
+HD,International Genomics Consortium,Head and Neck squamous cell carcinoma,
+HE,Ontario Institute for Cancer Research (OICR),Kidney renal papillary cell carcinoma,
+HF,Ontario Institute for Cancer Research (OICR),Stomach adenocarcinoma,
+HG,Roswell Park,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Roswell Park
+HH,Fox Chase,Stomach adenocarcinoma,Fox Chase
+HI,Fox Chase,Prostate adenocarcinoma,Fox Chase
+HJ,Fox Chase,Stomach adenocarcinoma,Fox Chase
+HK,Fox Chase,Brain Lower Grade Glioma,Fox Chase
+HL,Fox Chase,Head and Neck squamous cell carcinoma,Fox Chase
+HM,Christiana Healthcare,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Christiana Care
+HN,Ontario Institute for Cancer Research (OICR),Breast invasive carcinoma,
+HP,Ontario Institute for Cancer Research (OICR),Liver hepatocellular carcinoma,
+HQ,Ontario Institute for Cancer Research (OICR),Bladder Urothelial Carcinoma,
+HR,Ontario Institute for Cancer Research (OICR),Skin Cutaneous Melanoma,
+HS,Ontario Institute for Cancer Research (OICR),Sarcoma,
+HT,Case Western - St Joes,Brain Lower Grade Glioma,"Case Western and St. Joseph's, Phoenix"
+HU,National Cancer Center Korea,Stomach adenocarcinoma,National Cancer Center Korea
+HV,National Cancer Center Korea,Pancreatic adenocarcinoma,National Cancer Center Korea
+HW,MSKCC,Brain Lower Grade Glioma,Memorial Sloan Kettering
+HZ,International Genomics Consortium,Pancreatic adenocarcinoma,
+IA,Cleveland Clinic,Kidney renal papillary cell carcinoma,Cleveland Clinic
+IB,Alberta Health Services,Pancreatic adenocarcinoma,Alberta Health Services
+IC,University of Pittsburgh,Esophageal carcinoma,University of Pittsburgh
+IE,ABS - IUPUI,Sarcoma,Indiana University
+IF,University of Texas MD Anderson Cancer Center,Sarcoma,MD Anderson
+IG,Asterand,Esophageal carcinoma,
+IH,University of Miami,Skin Cutaneous Melanoma,University of Miami
+IJ,Christiana Healthcare,Acute Myeloid Leukemia,Christiana Care
+IK,Christiana Healthcare,Brain Lower Grade Glioma,Christiana Care
+IM,University of Miami,Thyroid carcinoma,University of Miami
+IN,University of Pittsburgh,Stomach adenocarcinoma,University of Pittsburgh
+IP,ABS - IUPUI,Stomach adenocarcinoma,Indiana University
+IQ,University of Miami,Head and Neck squamous cell carcinoma,University of Miami
+IR,Memorial Sloan Kettering,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Memorial Sloan Kettering
+IS,Memorial Sloan Kettering,Sarcoma,Memorial Sloan Kettering
+IW,Cedars Sinai,Sarcoma,Cedars Sinai
+IZ,ABS - Lahey Clinic,Kidney renal papillary cell carcinoma,Lahey Clinic
+J1,ABS - Lahey Clinic,Lung squamous cell carcinoma,Lahey Clinic
+J2,ABS - Lahey Clinic,Lung adenocarcinoma,Lahey Clinic
+J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Lahey Clinic
+J7,ILSBio,Kidney renal papillary cell carcinoma,
+J8,Mayo Clinic,Thyroid carcinoma,Mayo Clinic
+J9,Melbourne Health,Prostate adenocarcinoma,Melbourne Health
+JA,ABS - Research Metrics Pakistan,Head and Neck squamous cell carcinoma,
+JL,ABS - Research Metrics Pakistan,Breast invasive carcinoma,
+JU,BLN - Baylor,Uterine Corpus Endometrial Carcinoma,Baylor
+JV,BLN - Baylor,Sarcoma,Baylor
+JW,BLN - Baylor,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Baylor
+JX,Washington University,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Washington University in St. Louis
+JY,University Health Network,Esophageal carcinoma,"University Health Network, Toronto"
+JZ,University of Rochester,Esophageal carcinoma,University of Rochester
+K1,University of Pittsburgh,Sarcoma,University of Pittsburgh
+K4,ABS - Lahey Clinic,Bladder Urothelial Carcinoma,Lahey Clinic
+K6,ABS - Lahey Clinic,Uterine Corpus Endometrial Carcinoma,Lahey Clinic
+K7,ABS - Lahey Clinic,Liver hepatocellular carcinoma,Lahey Clinic
+K8,ABS - Lahey Clinic,Skin Cutaneous Melanoma,Lahey Clinic
+KA,ABS - Lahey Clinic,Esophageal carcinoma,Lahey Clinic
+KB,"University Health Network, Toronto",Stomach adenocarcinoma,"University Health Network, Toronto"
+KC,Cornell Medical College,Prostate adenocarcinoma,Cornell Medical College
+KD,Mount Sinai School of Medicine,Sarcoma,Mount Sinai School of Medicine
+KE,Mount Sinai School of Medicine,Uterine Corpus Endometrial Carcinoma,Mount Sinai School of Medicine
+KF,Christiana Healthcare,Sarcoma,Christiana Care
+KG,Baylor Network,Pancreatic adenocarcinoma,Baylor
+KH,Memorial Sloan Kettering,Esophageal carcinoma,Memorial Sloan Kettering
+KJ,University of Miami,Uterine Corpus Endometrial Carcinoma,University of Miami
+KK,MD Anderson Cancer Center,Prostate adenocarcinoma,MD Anderson
+KL,MSKCC,Kidney Chromophobe,Memorial Sloan Kettering
+KM,NCI Urologic Oncology Branch,Kidney Chromophobe,National Institutes of Health
+KN,Harvard,Kidney Chromophobe,Harvard hospitals
+KO,MD Anderson Cancer Center,Kidney Chromophobe,MD Anderson
+KP,British Columbia Cancer Agency,Uterine Corpus Endometrial Carcinoma,BC Cancer Agency
+KQ,Cornell Medical College,Bladder Urothelial Carcinoma,Cornell Medical College
+KR,University Of Michigan,Liver hepatocellular carcinoma,University of Michigan
+KS,University Of Michigan,Thyroid carcinoma,University of Michigan
+KT,Hartford,Brain Lower Grade Glioma,Hartford Hospital
+KU,Hartford,Head and Neck squamous cell carcinoma,Hartford Hospital
+KV,Hartford,Kidney renal papillary cell carcinoma,Hartford Hospital
+KZ,Hartford,Stomach adenocarcinoma,Hartford Hospital
+L1,Hartford,Pancreatic adenocarcinoma,Hartford Hospital
+L3,Gundersen Lutheran Health System,Lung squamous cell carcinoma,Gundersen Lutheran
+L4,Gundersen Lutheran Health System,Lung adenocarcinoma,Gundersen Lutheran
+L5,University of Michigan,Esophageal carcinoma,University of Michigan
+L6,National Institutes of Health,Thyroid carcinoma,National Institutes of Health
+L7,Christiana Care,Esophageal carcinoma,Christiana Care
+L8,University of Miami,Kidney renal papillary cell carcinoma,University of Miami
+L9,Candler,Lung adenocarcinoma,Candler
+LA,Candler,Lung squamous cell carcinoma,Candler
+LB,Candler,Pancreatic adenocarcinoma,Candler
+LC,Hartford Hospital,Bladder Urothelial Carcinoma,Hartford Hospital
+LD,Hartford Hospital,Breast invasive carcinoma,Hartford Hospital
+LG,Hartford Hospital,Liver hepatocellular carcinoma,Hartford Hospital
+LH,Hartford Hospital,Skin Cutaneous Melanoma,Hartford Hospital
+LI,Hartford Hospital,Sarcoma,Hartford Hospital
+LK,University of Pittsburgh,Mesothelioma,University of Pittsburgh
+LL,Candler,Breast invasive carcinoma,Candler
+LN,ILSBIO,Esophageal carcinoma,
+LP,ILSBIO,Cervical squamous cell carcinoma and endocervical adenocarcinoma,
+LQ,Gundersen Lutheran Health System,Breast invasive carcinoma,Gundersen Lutheran
+LS,Gundersen Lutheran Health System,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Gundersen Lutheran
+LT,Gundersen Lutheran Health System,Bladder Urothelial Carcinoma,Gundersen Lutheran
+M7,University of North Carolina,Prostate adenocarcinoma,University of North Carolina
+M8,Ontario Institute for Cancer Research (OICR),Pancreatic adenocarcinoma,
+M9,Ontario Institute for Cancer Research (OICR),Esophageal carcinoma,
+MA,MD Anderson Cancer Center,Cervical squamous cell carcinoma and endocervical adenocarcinoma,MD Anderson
+MB,University of Minnesota,Sarcoma,University of Minnesota
+ME,University of Minnesota,Lung adenocarcinoma,University of Minnesota
+MF,University of Minnesota,Lung squamous cell carcinoma,University of Minnesota
+MG,BLN - Baylor,Prostate adenocarcinoma,Baylor
+MH,BLN - Baylor,Kidney renal papillary cell carcinoma,Baylor
+MI,BLN - Baylor,Liver hepatocellular carcinoma,Baylor
+MJ,BLN - Baylor,Sarcoma,Baylor
+MK,BLN - Baylor,Thyroid carcinoma,Baylor
+ML,BLN - Baylor,Lung squamous cell carcinoma,Baylor
+MM,BLN - Baylor,Kidney renal clear cell carcinoma,Baylor
+MN,BLN - Baylor,Lung adenocarcinoma,Baylor
+MO,ILSBio,Sarcoma,
+MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Mayo Clinic
+MQ,Washington University - NYU,Mesothelioma,New York University
+MR,University of Minnesota,Liver hepatocellular carcinoma,University of Minnesota
+MS,University of Minnesota,Breast invasive carcinoma,University of Minnesota
+MT,University of Minnesota,Head and Neck squamous cell carcinoma,University of Minnesota
+MU,University of Minnesota,Cervical squamous cell carcinoma and endocervical adenocarcinoma,University of Minnesota
+MV,University of Minnesota,Bladder Urothelial Carcinoma,University of Minnesota
+MW,University of Miami,Kidney renal clear cell carcinoma,University of Miami
+MX,MSKCC,Stomach adenocarcinoma,Memorial Sloan Kettering
+MY,Montefiore Medical Center,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Montefiore Medical Center
+MZ,Montefiore Medical Center,Head and Neck squamous cell carcinoma,Montefiore Medical Center
+N1,Montefiore Medical Center,Sarcoma,Montefiore Medical Center
+N5,MSKCC,Uterine Carcinosarcoma,Memorial Sloan Kettering
+N6,University of Pittsburgh,Uterine Carcinosarcoma,University of Pittsburgh
+N7,Washington University,Uterine Carcinosarcoma,Washington University in St. Louis
+N8,University of North Carolina,Uterine Carcinosarcoma,University of North Carolina
+N9,MD Anderson,Uterine Carcinosarcoma,MD Anderson
+NA,Duke University,Uterine Carcinosarcoma,Duke
+NB,Washington University - CHUV,Lung adenocarcinoma,"CHUV, Lausanne"
+NC,Washington University - CHUV,Lung squamous cell carcinoma,"CHUV, Lausanne"
+ND,Cedars Sinai,Uterine Carcinosarcoma,Cedars Sinai
+NF,Mayo Clinic - Rochester,Uterine Carcinosarcoma,Mayo Clinic
+NG,Roswell Park,Uterine Carcinosarcoma,Roswell Park
+NH,Candler,Colon adenocarcinoma,Candler
+NI,Roswell Park,Liver hepatocellular carcinoma,Roswell Park
+NJ,Washington University - Rush University,Lung adenocarcinoma,Rush University
+NK,Washington University - Rush University,Lung squamous cell carcinoma,Rush University
+NM,Cambridge BioSource,Head and Neck squamous cell carcinoma,
+NP,International Genomics Consortium,Kidney Chromophobe,
+NQ,International Genomics Consortium,Mesothelioma,
+NS,Gundersen Lutheran Health System,Skin Cutaneous Melanoma,Gundersen Lutheran
+O1,Washington University - CALGB,Lung adenocarcinoma,
+O2,Washington University - CALGB,Lung squamous cell carcinoma,
+O8,Saint Mary's Health Care,Liver hepatocellular carcinoma,Saint Mary's Health Care
+O9,Saint Mary's Health Care,Kidney renal papillary cell carcinoma,Saint Mary's Health Care
+OC,Saint Mary's Health Care,Lung squamous cell carcinoma,Saint Mary's Health Care
+OD,Saint Mary's Health Care,Skin Cutaneous Melanoma,Saint Mary's Health Care
+OE,Saint Mary's Health Care,Pancreatic adenocarcinoma,Saint Mary's Health Care
+OJ,Saint Mary's Health Care,Thyroid carcinoma,Saint Mary's Health Care
+OK,Mount Sinai School of Medicine,Breast invasive carcinoma,Mount Sinai School of Medicine
+OL,University of Chicago,Breast invasive carcinoma,University of Chicago
+OR,University of Michigan,Adrenocortical carcinoma,University of Michigan
+OU,Roswell Park,Adrenocortical carcinoma,Roswell Park
+OW,International Genomics Consortium,Miscellaneous,
+OX,University of North Carolina,Glioblastoma multiforme,University of North Carolina
+OY,University of North Carolina,Ovarian serous cystadenocarcinoma,University of North Carolina
+P3,Fred Hutchinson,Head and Neck squamous cell carcinoma,Fred Hutchinson
+P4,MD Anderson Cancer Center,Kidney renal papillary cell carcinoma,MD Anderson
+P5,Cureline,Brain Lower Grade Glioma,
+P6,Translational Genomics Research Institute,Adrenocortical carcinoma,
+P7,Translational Genomics Research Institute,Pheochromocytoma and Paraganglioma,
+P8,University of Pittsburgh,Pheochromocytoma and Paraganglioma,University of Pittsburgh
+P9,University of Minnesota,Pancreatic adenocarcinoma,University of Minnesota
+PA,University of Minnesota,Adrenocortical carcinoma,University of Minnesota
+PB,University of Minnesota,Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,University of Minnesota
+PC,Fox Chase,Sarcoma,Fox Chase
+PD,Fox Chase,Liver hepatocellular carcinoma,Fox Chase
+PE,Fox Chase,Breast invasive carcinoma,Fox Chase
+PG,Montefiore Medical Center,Uterine Corpus Endometrial Carcinoma,Montefiore Medical Center
+PH,Gundersen Lutheran,Acute Myeloid Leukemia,Gundersen Lutheran
+PJ,Gundersen Lutheran,Kidney renal papillary cell carcinoma,Gundersen Lutheran
+PK,University Health Network,Adrenocortical carcinoma,"University Health Network, Toronto"
+PL,Institute of Human Virology Nigeria,Breast invasive carcinoma,
+PN,Institute of Human Virology Nigeria,Cervical squamous cell carcinoma and endocervical adenocarcinoma,
+PQ,University of Colorado Denver,Bladder Urothelial Carcinoma,University of Colorado Denver
+PR,Roswell Park,Pheochromocytoma and Paraganglioma,Roswell Park
+PT,Maine Medical Center,Sarcoma,Maine Medical Center
+PZ,ABS - Lahey Clinic,Pancreatic adenocarcinoma,Lahey Clinic
+Q1,University of Oklahoma HSC,Cervical squamous cell carcinoma and endocervical adenocarcinoma,University of Oklahoma HSC
+Q2,University of Oklahoma HSC,Kidney renal papillary cell carcinoma,University of Oklahoma HSC
+Q3,University of Oklahoma HSC,Pancreatic adenocarcinoma,University of Oklahoma HSC
+Q4,Emory University,Acute Myeloid Leukemia,Emory University
+Q9,Emory University,Esophageal carcinoma,Emory University
+QA,Emory University,Liver hepatocellular carcinoma,Emory University
+QB,Emory University,Skin Cutaneous Melanoma,Emory University
+QC,Emory University,Sarcoma,Emory University
+QD,Emory University,Thyroid carcinoma,Emory University
+QF,BLN - Baylor,Uterine Corpus Endometrial Carcinoma,Baylor
+QG,BLN - Baylor,Colon adenocarcinoma,Baylor
+QH,Fondazione-Besta,Brain Lower Grade Glioma,"Besta, Milan"
+QJ,Mount Sinai School of Medicine,Ovarian serous cystadenocarcinoma,Mount Sinai School of Medicine
+QK,Emory University - Winship Cancer Inst.,Head and Neck squamous cell carcinoma,Emory University
+QL,University of Chicago,Colon adenocarcinoma,University of Chicago
+QM,University of Oklahoma HSC,Uterine Carcinosarcoma,University of Oklahoma HSC
+QN,ILSBio,Uterine Carcinosarcoma,
+QQ,Roswell Park,Sarcoma,Roswell Park
+QR,National Institutes of Health,Pheochromocytoma and Paraganglioma,National Institutes of Health
+QS,Candler,Uterine Corpus Endometrial Carcinoma,Candler
+QT,University of North Carolina,Pheochromocytoma and Paraganglioma,University of North Carolina
+QU,Harvard Beth Israel,Prostate adenocarcinoma,Harvard hospitals
+QV,Instituto Nacional de Cancerologia,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Instituto Nacional de Cancerologia
+QW,Instituto Nacional de Cancerologia,Stomach adenocarcinoma,Instituto Nacional de Cancerologia
+R1,CHI-Penrose Colorado,Colon adenocarcinoma,CHI-Penrose Colorado
+R2,CHI-Penrose Colorado,Cervical squamous cell carcinoma and endocervical adenocarcinoma,CHI-Penrose Colorado
+R3,CHI-Penrose Colorado,Bladder Urothelial Carcinoma,CHI-Penrose Colorado
+R5,MD Anderson Cancer Center,Stomach adenocarcinoma,MD Anderson
+R6,MD Anderson Cancer Center,Esophageal carcinoma,MD Anderson
+R7,Gundersen Lutheran Health System,Head and Neck squamous cell carcinoma,Gundersen Lutheran
+R8,MD Anderson,Brain Lower Grade Glioma,MD Anderson
+R9,Candler,Ovarian serous cystadenocarcinoma,Candler
+RA,Candler,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Candler
+RB,Emory University,Pancreatic adenocarcinoma,Emory University
+RC,University of Utah,Liver hepatocellular carcinoma,University of Utah
+RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Peter MacCallum Cancer Center
+RE,Peter MacCallum Cancer Center,Esophageal carcinoma,Peter MacCallum Cancer Center
+RG,Montefiore Medical Center,Liver hepatocellular carcinoma,Montefiore Medical Center
+RH,BLN - Baylor,Head and Neck squamous cell carcinoma,Baylor
+RL,St. Joseph's Hospital AZ,Pancreatic adenocarcinoma,"Case Western and St. Joseph's, Phoenix"
+RM,St. Joseph's Hospital AZ,Pheochromocytoma and Paraganglioma,"Case Western and St. Joseph's, Phoenix"
+RN,St. Joseph's Hospital AZ,Sarcoma,"Case Western and St. Joseph's, Phoenix"
+RP,St. Joseph's Hospital AZ,Skin Cutaneous Melanoma,"Case Western and St. Joseph's, Phoenix"
+RQ,St. Joseph's Hospital AZ,Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,"Case Western and St. Joseph's, Phoenix"
+RR,St. Joseph's Hospital AZ,Glioblastoma multiforme,"Case Western and St. Joseph's, Phoenix"
+RS,Memorial Sloan Kettering Cancer Center,Head and Neck squamous cell carcinoma,Memorial Sloan Kettering
+RT,Cleveland Clinic Foundation,Pheochromocytoma and Paraganglioma,Cleveland Clinic
+RU,Northwestern University,Colon adenocarcinoma,Northwestern University
+RV,Northwestern University,Pancreatic adenocarcinoma,Northwestern University
+RW,Michigan University,Pheochromocytoma and Paraganglioma,University of Michigan
+RX,University of Minnesota,Pheochromocytoma and Paraganglioma,University of Minnesota
+RY,University of California San Francisco,Brain Lower Grade Glioma,UCSF
+RZ,Wills Eye Institute,Uveal Melanoma,Wills Eye Institute
+S2,Albert Einstein Medical Center,Lung adenocarcinoma,Albert Einstein Medical Center
+S3,Albert Einstein Medical Center,Breast invasive carcinoma,Albert Einstein Medical Center
+S4,University of Chicago,Pancreatic adenocarcinoma,University of Chicago
+S5,University of Oklahoma HSC,Bladder Urothelial Carcinoma,University of Oklahoma HSC
+S6,Gundersen Lutheran Health System,Testicular Germ Cell Tumors,Gundersen Lutheran
+S7,University Hospital Motol,Pheochromocytoma and Paraganglioma,University Hospital Motol
+S8,ABS - IUPUI,Esophageal carcinoma,Indiana University
+S9,Dept of Neurosurgery at University of Heidelberg,Brain Lower Grade Glioma,Heidelberg
+SA,ABS - IUPUI,Pheochromocytoma and Paraganglioma,Indiana University
+SB,Baylor College of Medicine,Testicular Germ Cell Tumors,Baylor
+SC,Memorial Sloan Kettering,Mesothelioma,Memorial Sloan Kettering
+SD,MD Anderson,Pancreatic adenocarcinoma,MD Anderson
+SE,Boston Medical Center,Pheochromocytoma and Paraganglioma,Boston Medical Center
+SG,Cleveland Clinic Foundation,Sarcoma,Cleveland Clinic
+SH,Papworth Hospital,Mesothelioma,Papworth Hospital
+SI,Washington University St. Louis,Sarcoma,Washington University in St. Louis
+SJ,Albert Einstein Medical Center,Uterine Corpus Endometrial Carcinoma,Albert Einstein Medical Center
+SK,St. Joseph's Hospital AZ,Colon adenocarcinoma,"Case Western and St. Joseph's, Phoenix"
+SL,St. Joseph's Hospital AZ,Uterine Corpus Endometrial Carcinoma,"Case Western and St. Joseph's, Phoenix"
+SN,BLN - Baylor,Testicular Germ Cell Tumors,Baylor
+SO,University of Minnesota,Testicular Germ Cell Tumors,University of Minnesota
+SP,University Health Network,Pheochromocytoma and Paraganglioma,"University Health Network, Toronto"
+SQ,International Genomics Consortium,Pheochromocytoma and Paraganglioma,
+SR,Tufts Medical Center,Pheochromocytoma and Paraganglioma,Tufts Medical Center
+SS,Medical College of Georgia,Colon adenocarcinoma,Medical College of Georgia
+ST,Global Bioclinical-Moldova,Head and Neck squamous cell carcinoma,
+SU,Global Bioclinical-Moldova,Prostate adenocarcinoma,
+SW,Global Bioclinical-Moldova,Stomach adenocarcinoma,
+SX,Mayo Clinic Arizona,Kidney renal papillary cell carcinoma,Mayo Clinic
+SY,Mayo Clinic Arizona,Bladder Urothelial Carcinoma,Mayo Clinic
+T1,St. Joseph's Hospital Arizona,Liver hepatocellular carcinoma,"Case Western and St. Joseph's, Phoenix"
+T2,St. University of Colorado Denver,Head and Neck squamous cell carcinoma,University of Colorado Denver
+T3,Molecular Response,Head and Neck squamous cell carcinoma,
+T6,Molecular Response,Lung adenocarcinoma,
+T7,Molecular Response,Kidney renal clear cell carcinoma,
+T9,Molecular Response,Colon adenocarcinoma,
+TE,Global BioClinical - Georgia,Skin Cutaneous Melanoma,
+TG,Global BioClinical - Georgia,Head and Neck squamous cell carcinoma,
+TK,Global BioClinical - Georgia,Prostate adenocarcinoma,
+TL,Global BioClinical - Georgia,Stomach adenocarcinoma,
+TM,The University of New South Wales,Brain Lower Grade Glioma,The University of New South Wales
+TN,Ohio State University,Head and Neck squamous cell carcinoma,Ohio State University
+TP,Maine Medical Center,Prostate adenocarcinoma,Maine Medical Center
+TQ,University of Sao Paulo,Brain Lower Grade Glioma,University of Sao Paulo
+TR,Global Bioclinical-Moldova,Skin Cutaneous Melanoma,
+TS,University of Pennsylvania,Mesothelioma,University of Pennsylvania
+TT,University of Pennsylvania,Pheochromocytoma and Paraganglioma,University of Pennsylvania
+TV,Wake Forest University,Breast invasive carcinoma,Wake Forest University
+UB,UCSF,Liver hepatocellular carcinoma,UCSF
+UC,University of Washington,Cervical squamous cell carcinoma and endocervical adenocarcinoma,University of Washington
+UD,University of Western Australia,Mesothelioma,University of Western Australia
+UE,Asterand,Sarcoma,
+UF,Barretos Cancer Hospital,Head and Neck squamous cell carcinoma,Barretos Cancer Hospital
+UJ,Boston Medical Center,Lung squamous cell carcinoma,Boston Medical Center
+UL,Boston Medical Center,Breast invasive carcinoma,Boston Medical Center
+UN,Boston Medical Center,Kidney renal papillary cell carcinoma,Boston Medical Center
+UP,Boston Medical Center,Head and Neck squamous cell carcinoma,Boston Medical Center
+UR,Boston Medical Center,Prostate adenocarcinoma,Boston Medical Center
+US,Garvan Institute of Medical Research,Pancreatic adenocarcinoma,Garvan Institute of Medical Research
+UT,Asbestos Diseases Research Institute,Mesothelioma,Asbestos Diseases Research Institute
+UU,Mary Bird Perkins Cancer Center - Our Lady of the Lake,Breast invasive carcinoma,Mary Bird Perkins Cancer Center - Our Lady of the Lake
+UV,Capital Biosciences,Liver hepatocellular carcinoma,
+UW,University of North Carolina,Kidney Chromophobe,University of North Carolina
+UY,University of California San Francisco,Bladder Urothelial Carcinoma,UCSF
+UZ,University of California San Francisco,Kidney renal papillary cell carcinoma,UCSF
+V1,University of California San Francisco,Prostate adenocarcinoma,UCSF
+V2,Cleveland Clinic Foundation,Prostate adenocarcinoma,Cleveland Clinic
+V3,Cleveland Clinic Foundation,Uveal Melanoma,Cleveland Clinic
+V4,Institut Curie,Uveal Melanoma,Institut Curie
+V5,Duke University,Esophageal carcinoma,Duke
+V6,Duke University,Stomach adenocarcinoma,Duke
+V7,Medical College of Georgia,Breast invasive carcinoma,Medical College of Georgia
+V8,Medical College of Georgia,Kidney renal clear cell carcinoma,Medical College of Georgia
+V9,Medical College of Georgia,Kidney renal papillary cell carcinoma,Medical College of Georgia
+VA,Alliance,Stomach adenocarcinoma,
+VB,Global BioClinical - Georgia,Lymphoid Neoplasm Diffuse Large B-cell Lymphoma,
+VD,University of Liverpool,Uveal Melanoma,University of Liverpool
+VF,University of Pennsylvania,Testicular Germ Cell Tumors,University of Pennsylvania
+VG,Institute of Human Virology Nigeria,Ovarian serous cystadenocarcinoma,
+VK,Institute of Human Virology Nigeria,Colon adenocarcinoma,
+VL,Institute of Human Virology Nigeria,Rectum adenocarcinoma,
+VM,Huntsman Cancer Institute,Brain Lower Grade Glioma,Huntsman Cancer Institute
+VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,National Institutes of Health
+VP,Washington University,Prostate adenocarcinoma,Washington University in St. Louis
+VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Barretos Cancer Hospital
+VR,Barretos Cancer Hospital,Esophageal carcinoma,Barretos Cancer Hospital
+VS,Barretos Cancer Hospital,Cervical squamous cell carcinoma and endocervical adenocarcinoma,Barretos Cancer Hospital
+VT,Vanderbilt,Sarcoma,Vanderbilt University
+VV,John Wayne Cancer Center,Brain Lower Grade Glioma,John Wayne Cancer Center
+VW,Northwestern University,Brain Lower Grade Glioma,Northwestern University
+VX,Northwestern University,Stomach adenocarcinoma,Northwestern University
+VZ,Albert Einstein Medical Center,Pheochromocytoma and Paraganglioma,Albert Einstein Medical Center
+W2,Medical College of Wisconsin,Pheochromocytoma and Paraganglioma,Medical College of Wisconsin
+W3,John Wayne Cancer Center,Skin Cutaneous Melanoma,John Wayne Cancer Center
+W4,University of North Carolina,Testicular Germ Cell Tumors,University of North Carolina
+W5,Mayo Clinic Rochester,Cholangiocarcinoma,Mayo Clinic
+W6,UCSF,Cholangiocarcinoma,UCSF
+W7,Garvan Institute of Medical Research,Cholangiocarcinoma,Garvan Institute of Medical Research
+W8,Greenville Health System,Breast invasive carcinoma,Greenville
+W9,University of Kansas,Brain Lower Grade Glioma,University of Kansas
+WA,University of Schleswig-Holstein,Head and Neck squamous cell carcinoma,University of Schleswig-Holstein
+WB,Erasmus MC,Pheochromocytoma and Paraganglioma,Erasmus MC
+WC,MD Anderson,Uveal Melanoma,MD Anderson
+WD,Emory University,Cholangiocarcinoma,Emory University
+WE,Norfolk and Norwich Hospital,Skin Cutaneous Melanoma,Norfolk and Norwich Hospital
+WF,Greenville Health System,Pancreatic adenocarcinoma,Greenville
+WG,Greenville Health System,Lung squamous cell carcinoma,Greenville
+WH,Greenville Health System,Brain Lower Grade Glioma,Greenville
+WJ,Greenville Health System,Liver hepatocellular carcinoma,Greenville
+WK,Brigham and Women's Hospital,Sarcoma,Harvard hospitals
+WL,University of Kansas,Cervical squamous cell carcinoma and endocervical adenocarcinoma,University of Kansas
+WM,University of Kansas,Kidney renal clear cell carcinoma,University of Kansas
+WN,University of Kansas,Kidney renal papillary cell carcinoma,University of Kansas
+WP,University of Kansas,Sarcoma,University of Kansas
+WQ,University of Kansas,Liver hepatocellular carcinoma,University of Kansas
+WR,University of Kansas,Ovarian serous cystadenocarcinoma,University of Kansas
+WS,University of Kansas,Colon adenocarcinoma,University of Kansas
+WT,University of Kansas,Breast invasive carcinoma,University of Kansas
+WU,Wake Forest University,Colon adenocarcinoma,Wake Forest University
+WW,Wake Forest University,Prostate adenocarcinoma,Wake Forest University
+WX,Yale University,Liver hepatocellular carcinoma,Yale University
+WY,Johns Hopkins,Brain Lower Grade Glioma,Johns Hopkins
+WZ,International Genomics Consortium,Testicular Germ Cell Tumors,
+X2,University of Washington,Sarcoma,University of Washington
+X3,Cleveland Clinic Foundation,Testicular Germ Cell Tumors,Cleveland Clinic
+X4,Institute for Medical Research,Prostate adenocarcinoma,Institute for Medical Research
+X5,Institute of Human Virology Nigeria,Bladder Urothelial Carcinoma,
+X6,University of Iowa,Sarcoma,University of Iowa
+X7,ABS IUPUI,Thymoma,Indiana University
+X8,St. Joseph's Hospital Arizona,Esophageal carcinoma,"Case Western and St. Joseph's, Phoenix"
+X9,"University of California, Davis",Sarcoma,"University of California, Davis"
+XA,University of Minnesota,Prostate adenocarcinoma,University of Minnesota
+XB,Albert Einstein Medical Center,Esophageal carcinoma,Albert Einstein Medical Center
+XC,Albert Einstein Medical Center,Lung squamous cell carcinoma,Albert Einstein Medical Center
+XD,Providence Portland Medical Center,Pancreatic adenocarcinoma,Providence Portland Medical Center
+XE,University of Southern California,Testicular Germ Cell Tumors,University of Southern California
+XF,University of Southern California,Bladder Urothelial Carcinoma,University of Southern California
+XG,BLN UT Southwestern Medical Center at Dallas,Pheochromocytoma and Paraganglioma,UT Southwestern
+XH,BLN Baylor,Thymoma,Baylor
+XJ,University of Kansas,Prostate adenocarcinoma,University of Kansas
+XK,Mayo Clinic Arizona,Prostate adenocarcinoma,Mayo Clinic
+XM,MSKCC,Thymoma,Memorial Sloan Kettering
+XN,University of Sao Paulo,Pancreatic adenocarcinoma,University of Sao Paulo
+XP,University of Sao Paulo,Esophageal carcinoma,University of Sao Paulo
+XQ,University of Sao Paulo,Prostate adenocarcinoma,University of Sao Paulo
+XR,University of Sao Paulo,Liver hepatocellular carcinoma,University of Sao Paulo
+XS,University of Sao Paulo,Cervical squamous cell carcinoma and endocervical adenocarcinoma,University of Sao Paulo
+XT,Johns Hopkins,Mesothelioma,Johns Hopkins
+XU,University Health Network,Thymoma,"University Health Network, Toronto"
+XV,Capital Biosciences,Skin Cutaneous Melanoma,
+XX,Spectrum Health,Breast invasive carcinoma,Spectrum Health
+XY,Spectrum Health,Testicular Germ Cell Tumors,Spectrum Health
+Y3,University of New Mexico,Acute Myeloid Leukemia,University of New Mexico
+Y5,University of Arizona,Sarcoma,University of Arizona
+Y6,University of Arizona,Prostate adenocarcinoma,University of Arizona
+Y8,Spectrum Health,Kidney renal papillary cell carcinoma,Spectrum Health
+YA,Spectrum Health,Liver hepatocellular carcinoma,Spectrum Health
+YB,Spectrum Health,Pancreatic adenocarcinoma,Spectrum Health
+YC,Spectrum Health,Bladder Urothelial Carcinoma,Spectrum Health
+YD,Spectrum Health,Skin Cutaneous Melanoma,Spectrum Health
+YF,University of Puerto Rico,Bladder Urothelial Carcinoma,University of Puerto Rico
+YG,University of Puerto Rico,Skin Cutaneous Melanoma,University of Puerto Rico
+YH,Stanford University,Pancreatic adenocarcinoma,Stanford University
+YJ,Stanford University,Prostate adenocarcinoma,Stanford University
+YL,PROCURE Biobank,Prostate adenocarcinoma,
+YN,University of Arizona,Skin Cutaneous Melanoma,University of Arizona
+YR,Barretos Cancer Hospital,Cholangiocarcinoma,Barretos Cancer Hospital
+YS,Barretos Cancer Hospital,Mesothelioma,Barretos Cancer Hospital
+YT,Barretos Cancer Hospital,Thymoma,Barretos Cancer Hospital
+YU,Barretos Cancer Hospital,Testicular Germ Cell Tumors,Barretos Cancer Hospital
+YV,MSKCC,Uveal Melanoma,Memorial Sloan Kettering
+YW,Albert Einstein Medical Center,Sarcoma,Albert Einstein Medical Center
+YX,Emory University,Stomach adenocarcinoma,Emory University
+YY,Roswell Park,Pancreatic adenocarcinoma,Roswell Park
+YZ,The Ohio State University,Uveal Melanoma,Ohio State University
+Z2,IDI-IRCCS,Skin Cutaneous Melanoma,IDI-IRCCS
+Z3,UCLA,Sarcoma,UCLA
+Z4,Cureline,Sarcoma,
+Z5,Cureline,Pancreatic adenocarcinoma,
+Z6,Cureline,Esophageal carcinoma,
+Z7,John Wayne Cancer Center,Breast invasive carcinoma,John Wayne Cancer Center
+Z8,John Wayne Cancer Center,Pancreatic adenocarcinoma,John Wayne Cancer Center
+ZA,Candler,Stomach adenocarcinoma,Candler
+ZB,Thoraxklinik,Thymoma,Heidelberg
+ZC,University of Mannheim,Thymoma,University of Mannheim
+ZD,ILSbio,Cholangiocarcinoma,
+ZE,Spectrum Health,Lung squamous cell carcinoma,Spectrum Health
+ZF,University of Sheffield,Bladder Urothelial Carcinoma,University of Sheffield
+ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,University Medical Center Hamburg-Eppendorf
+ZH,University of North Carolina,Cholangiocarcinoma,University of North Carolina
+ZJ,NCI HRE Branch,Cervical squamous cell carcinoma and endocervical adenocarcinoma,National Institutes of Health
+ZK,University of New Mexico,Cholangiocarcinoma,University of New Mexico
+ZL,Valley Hospital,Thymoma,Valley Hospital
+ZM,University of Ulm,Testicular Germ Cell Tumors,University of Ulm
+ZN,Brigham and Women's Hospital Division of Thoracic Surgery,Mesothelioma,Harvard hospitals
+ZP,Medical College of Wisconsin,Liver hepatocellular carcinoma,Medical College of Wisconsin
+ZQ,Tayside Tissue Bank,Stomach adenocarcinoma,Tayside Tissue Bank
+ZR,Tayside Tissue Bank,Esophageal carcinoma,Tayside Tissue Bank
+ZS,Tayside Tissue Bank,Liver hepatocellular carcinoma,Tayside Tissue Bank
+ZT,International Genomics Consortium,Thymoma,
+ZU,Spectrum Health,Cholangiocarcinoma,Spectrum Health
+ZW,University of Alabama,Pancreatic adenocarcinoma,University of Alabama
+ZX,University of Alabama,Cervical squamous cell carcinoma and endocervical adenocarcinoma,University of Alabama

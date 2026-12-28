@@ -15,6 +15,7 @@ equal numbers of records, at camera traps and in satellite images of villages an
 | [`satellite/`](satellite/) | 2 | land use (Functional Map of the World): two tests |
 | [`poverty/`](poverty/) | 2 | village wealth (PovertyMap) |
 | [`locked/`](locked/) | 2 | predictions fixed before the experiment: plan, predicted values, designs, code and results |
+| [`hospitals/`](hospitals/) | 2 | tumors under the microscope: a forecast made from archives alone and posted before any visit is trained |
 | [`paper/`](paper/) | 2 | figures, tables, statistics and Data S1 of the second manuscript, computed from the results above |
 
 The two studies use the same 30 camera locations and the same archive of 12,000 images. For 10 of these locations the model with 200 images of the new location is the
@@ -37,6 +38,7 @@ Every design, plan and script was committed before its models were trained. All 
 | 2 | Land use, larger archive (S1, S2) | `ff7e0f4` | `satellite/code/SIZE_PLAN.md` | S1 (below 0.01) confirmed; S2 confirmed with ResNet-50, not with ViT |
 | 2 | Village wealth (P1, P2) | `3c20119`, Amendment 1 in `c280abf` | `poverty/code/POVERTY_PLAN.md` | confirmed |
 | 2 | Predictions fixed before the experiment: villages V1 to V5, camera traps C1, whole network W1 and W2 | `7477f25` | `locked/PLAN.md` | V1, V2, V5, C1, W1 and W2 confirmed; V4 confirmed with ResNet-50, not with ViT; V3 (size of the advantages) not confirmed |
+| 2 | Hospitals, forecast from archives before any visit (H1, H2, H3) | first commit of `hospitals/` | `hospitals/PLAN.md` | registered, not run yet |
 
 The camera curve was registered as a calibration. The sampling account (`paper/`) was made after the other tests and was not registered then. `locked/` put it to the test: the models were trained after its predictions had been committed (`7477f25`, 25 December 2026, 16:35 UTC+8).
 
