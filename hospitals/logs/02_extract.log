@@ -1,0 +1,85 @@
+  dataset_internal_test_part000.tar: 5000 images
+  dataset_internal_test_part001.tar: 5000 images
+  dataset_internal_test_part002.tar: 5000 images
+  dataset_internal_test_part003.tar: 5000 images
+  dataset_internal_test_part004.tar: 5000 images
+  dataset_internal_test_part005.tar: 5000 images
+  dataset_internal_test_part006.tar: 5000 images
+  dataset_internal_test_part007.tar: 5000 images
+  dataset_internal_test_part008.tar: 860 images
+  dataset_internal_train_part000.tar: 5000 images
+  dataset_internal_train_part001.tar: 5000 images
+  dataset_internal_train_part002.tar: 5000 images
+  dataset_internal_train_part003.tar: 5000 images
+  dataset_internal_train_part004.tar: 5000 images
+  dataset_internal_train_part005.tar: 5000 images
+  dataset_internal_train_part006.tar: 5000 images
+  dataset_internal_train_part007.tar: 5000 images
+  dataset_internal_train_part008.tar: 5000 images
+  dataset_internal_train_part009.tar: 5000 images
+  dataset_internal_train_part010.tar: 5000 images
+  dataset_internal_train_part011.tar: 5000 images
+  dataset_internal_train_part012.tar: 5000 images
+  dataset_internal_train_part013.tar: 5000 images
+  dataset_internal_train_part014.tar: 5000 images
+  dataset_internal_train_part015.tar: 5000 images
+  dataset_internal_train_part016.tar: 5000 images
+  dataset_internal_train_part017.tar: 5000 images
+  dataset_internal_train_part018.tar: 5000 images
+  dataset_internal_train_part019.tar: 5000 images
+  dataset_internal_train_part020.tar: 5000 images
+  dataset_internal_train_part021.tar: 5000 images
+  dataset_internal_train_part022.tar: 5000 images
+  dataset_internal_train_part023.tar: 5000 images
+  dataset_internal_train_part024.tar: 5000 images
+  dataset_internal_train_part025.tar: 5000 images
+  dataset_internal_train_part026.tar: 5000 images
+  dataset_internal_train_part027.tar: 5000 images
+  dataset_internal_train_part028.tar: 5000 images
+  dataset_internal_train_part029.tar: 5000 images
+  dataset_internal_train_part030.tar: 5000 images
+  dataset_internal_train_part031.tar: 5000 images
+  dataset_internal_train_part032.tar: 5000 images
+  dataset_internal_train_part033.tar: 5000 images
+  dataset_internal_train_part034.tar: 5000 images
+  dataset_internal_train_part035.tar: 5000 images
+  dataset_internal_train_part036.tar: 5000 images
+  dataset_internal_train_part037.tar: 5000 images
+  dataset_internal_train_part038.tar: 80 images
+  dataset_internal_valid_part000.tar: 5000 images
+  dataset_internal_valid_part001.tar: 5000 images
+  dataset_internal_valid_part002.tar: 5000 images
+  dataset_internal_valid_part003.tar: 5000 images
+  dataset_internal_valid_part004.tar: 5000 images
+  dataset_internal_valid_part005.tar: 5000 images
+  dataset_internal_valid_part006.tar: 5000 images
+  dataset_internal_valid_part007.tar: 5000 images
+  dataset_internal_valid_part008.tar: 770 images
+271710 images in the files, 129938 in the design
+resnet50: 129938 images
+  batch 0/508
+  batch 50/508
+  batch 100/508
+  batch 150/508
+  batch 200/508
+  batch 250/508
+  batch 300/508
+  batch 350/508
+  batch 400/508
+  batch 450/508
+  batch 500/508
+  saved (129938, 2048)
+vit: 129938 images
+  batch 0/508
+  batch 50/508
+  batch 100/508
+  batch 150/508
+  batch 200/508
+  batch 250/508
+  batch 300/508
+  batch 350/508
+  batch 400/508
+  batch 450/508
+  batch 500/508
+  saved (129938, 768)
+=== FEATURES OK ===
