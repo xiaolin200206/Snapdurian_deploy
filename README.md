@@ -6,7 +6,7 @@ Code, registered designs, predictions and results of two studies by Lin Ding Sha
 detector is followed through four farms in a loop of deploying, collecting and retraining, and 870 pairs of camera locations show which location to add.
 
 **2. The value of new data.** *The value of new data depends on how many places a model has already seen.* A visit to a new place and a return to a known one are compared at
-equal numbers of records, at camera traps and in satellite images of villages and of land use. All of its data are public.
+equal numbers of records, at camera traps, in satellite images of villages and of land use, and in slides of tumors from hospitals. All of its data are public.
 
 | Folder | Study | What it holds |
 |---|---|---|
@@ -38,9 +38,9 @@ Every design, plan and script was committed before its models were trained. All 
 | 2 | Land use, larger archive (S1, S2) | `ff7e0f4` | `satellite/code/SIZE_PLAN.md` | S1 (below 0.01) confirmed; S2 confirmed with ResNet-50, not with ViT |
 | 2 | Village wealth (P1, P2) | `3c20119`, Amendment 1 in `c280abf` | `poverty/code/POVERTY_PLAN.md` | confirmed |
 | 2 | Predictions fixed before the experiment: villages V1 to V5, camera traps C1, whole network W1 and W2 | `7477f25` | `locked/PLAN.md` | V1, V2, V5, C1, W1 and W2 confirmed; V4 confirmed with ResNet-50, not with ViT; V3 (size of the advantages) not confirmed |
-| 2 | Hospitals, forecast from archives before any visit (H1, H2, H3) | first commit of `hospitals/` | `hospitals/PLAN.md` | registered, not run yet |
+| 2 | Hospitals, forecast from archives before any visit (H1, H2, H3) | `5b26590`; forecast `024b0ab` | `hospitals/PLAN.md` | all three confirmed with both image models |
 
-The camera curve was registered as a calibration. The sampling account (`paper/`) was made after the other tests and was not registered then. `locked/` put it to the test: the models were trained after its predictions had been committed (`7477f25`, 25 December 2026, 16:35 UTC+8).
+The camera curve was registered as a calibration. The sampling account (`paper/`) was made after the other tests and was not registered then. `locked/` put it to the test: the models were trained after its predictions had been committed (`7477f25`, 25 December 2026, 16:35 UTC+8). `hospitals/` did the same in a field that the account had never seen: the archives were trained first (`5b26590`, 29 December 2026, 01:31), the forecast made from them was committed (`024b0ab`, 02:06), and the visits were trained after that.
 
 ## The farm study
 

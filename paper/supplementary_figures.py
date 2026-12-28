@@ -1,4 +1,4 @@
-"""Figures S1 to S7. Run from the root of the repository: python paper/supplementary_figures.py"""
+"""Figures S1 to S8. Run from the root of the repository: python paper/supplementary_figures.py"""
 import numpy as np
 import pandas as pd
 
@@ -277,6 +277,46 @@ def fig_s6():
     return t
 
 
+def fig_s8():
+    """Two public collections counted in places."""
+    f = plt.figure(figsize=(18.4 * CM, 6.9 * CM))
+    n = C.read("paper/results/fmow_images_by_country.csv").images.sort_values(ascending=False).to_numpy()
+    ax, k = panel(f, 1.35, 0.75, 5.9, 4.9), C.effective_number(n)
+    x, y = np.arange(1, len(n) + 1), 100 * n.cumsum() / n.sum()
+    ax.plot(x, y, color=INK, lw=1.6)
+    half = int((y < 50).sum())
+    ax.plot([1, x[half], x[half]], [y[half]] * 2 + [0], color=GREY, lw=0.8, zorder=0)
+    ax.plot(x[half], y[half], "o", color=INK, ms=5, **DOT)
+    ax.plot(x[-1], 100, "o", color=INK, ms=5, **DOT)
+    ax.axvline(k, color=NEW, lw=1.4, zorder=0)
+    ax.text(x[half] / 1.12, y[half] + 4, f"{x[half]} countries\nhold half", ha="right", va="bottom")
+    ax.text(k * 1.08, 12, f"Worth {k:.0f} countries\n(1/$C$)", color=INK, va="center")
+    ax.text(x[-1] * 1.02, 93, f"{len(n)}\ncountries", ha="right", va="top")
+    ax.set_xscale("log")
+    ax.minorticks_off()
+    ax.set_xticks([1, 10, 100], [1, 10, 100])
+    ax.set(xlim=(0.95, 240), ylim=(0, 104), xlabel="Countries, from the one with most images", ylabel="Share of the images (%)")
+    ax.set_title(f"Land use from space, {n.sum():,} images", fontsize=7, pad=4)
+    ax, t = panel(f, 9.6, 0.75, 8.6, 4.9), C.animals_in_places()
+    ax.vlines(t.images, t.effective, t.places, color=LIGHT, lw=0.8, zorder=1)
+    ax.plot(t.images, t.places, "o", color="white", ms=3.6, mec=GREY, mew=0.7, ls="none", label="Places that supplied images")
+    ax.plot(t.images, t.effective, "o", color=NEW, ms=4.4, label="Places that they are worth (1/$C$)", **DOT)
+    ax.text(t.images[47] * 1.09, t.effective[47], "African buffalo", va="center")
+    ax.axhline(t.effective.median(), color=NEW, lw=1.0, ls=(0, (4, 3)), zorder=0)
+    ax.text(12800, t.effective.median() * 0.95, f"Median, {t.effective.median():.1f}", ha="right", va="top")
+    ax.set_xscale("log")
+    ax.set_yscale("log", base=2)
+    ax.minorticks_off()
+    ax.set_xticks([100, 1000, 10000], ["100", "1000", "10,000"])
+    ax.set_yticks([1, 2, 4, 8, 16, 32, 64], [1, 2, 4, 8, 16, 32, 64])
+    ax.set(xlim=(90, 13000), ylim=(0.9, 100), xlabel="Training images of the animal", ylabel="Places")
+    ax.legend(loc="upper left", bbox_to_anchor=(0.0, 1.03), handletextpad=0.1, labelspacing=0.3, ncol=2, columnspacing=1.2)
+    ax.set_title(f"{len(t)} animals at camera traps", fontsize=7, pad=4)
+    for x, s in ((0.05, "A"), (8.35, "B")):
+        tag(f, x, 0.1, s)
+    save(f, OUT, "figS8")
+
+
 if __name__ == "__main__":
     places_figure("figS1", "ViT-B/16")
     fig_s2()
@@ -286,3 +326,4 @@ if __name__ == "__main__":
     print({k: round(float(v[1]), 4) for k, v in fits.items()})
     print(fig_s6().round(4).to_string())
     fig_s7()
+    fig_s8()

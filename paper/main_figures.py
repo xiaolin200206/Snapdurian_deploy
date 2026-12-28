@@ -301,44 +301,56 @@ def fig4():
 
 
 def fig5():
-    """Two public collections counted in places."""
-    f = plt.figure(figsize=(18.4 * CM, 6.9 * CM))
-    n = C.read("paper/results/fmow_images_by_country.csv").images.sort_values(ascending=False).to_numpy()
-    ax, k = panel(f, 1.35, 0.75, 5.9, 4.9), C.effective_number(n)
-    x, y = np.arange(1, len(n) + 1), 100 * n.cumsum() / n.sum()
-    ax.plot(x, y, color=INK, lw=1.6)
-    half = int((y < 50).sum())
-    ax.plot([1, x[half], x[half]], [y[half]] * 2 + [0], color=GREY, lw=0.8, zorder=0)
-    ax.plot(x[half], y[half], "o", color=INK, ms=5, **DOT)
-    ax.plot(x[-1], 100, "o", color=INK, ms=5, **DOT)
-    ax.axvline(k, color=NEW, lw=1.4, zorder=0)
-    ax.text(x[half] / 1.12, y[half] + 4, f"{x[half]} countries\nhold half", ha="right", va="bottom")
-    ax.text(k * 1.08, 12, f"Worth {k:.0f} countries\n(1/$C$)", color=INK, va="center")
-    ax.text(x[-1] * 1.02, 93, f"{len(n)}\ncountries", ha="right", va="top")
-    ax.set_xscale("log")
-    ax.minorticks_off()
-    ax.set_xticks([1, 10, 100], [1, 10, 100])
-    ax.set(xlim=(0.95, 240), ylim=(0, 104), xlabel="Countries, from the one with most images", ylabel="Share of the images (%)")
-    ax.set_title(f"Land use from space, {n.sum():,} images", fontsize=7, pad=4)
-    ax, t = panel(f, 9.6, 0.75, 8.6, 4.9), C.animals_in_places()
-    ax.vlines(t.images, t.effective, t.places, color=LIGHT, lw=0.8, zorder=1)
-    ax.plot(t.images, t.places, "o", color="white", ms=3.6, mec=GREY, mew=0.7, ls="none", label="Places that supplied images")
-    ax.plot(t.images, t.effective, "o", color=NEW, ms=4.4, label="Places that they are worth (1/$C$)", **DOT)
-    ax.text(t.images[47] * 1.09, t.effective[47], "African buffalo", va="center")
-    ax.axhline(t.effective.median(), color=NEW, lw=1.0, ls=(0, (4, 3)), zorder=0)
-    ax.text(12800, t.effective.median() * 0.95, f"Median, {t.effective.median():.1f}", ha="right", va="top")
-    ax.set_xscale("log")
-    ax.set_yscale("log", base=2)
-    ax.minorticks_off()
-    ax.set_xticks([100, 1000, 10000], ["100", "1000", "10,000"])
-    ax.set_yticks([1, 2, 4, 8, 16, 32, 64], [1, 2, 4, 8, 16, 32, 64])
-    ax.set(xlim=(90, 13000), ylim=(0.9, 100), xlabel="Training images of the animal", ylabel="Places")
-    ax.legend(loc="upper left", bbox_to_anchor=(0.0, 1.03), handletextpad=0.1, labelspacing=0.3, ncol=2, columnspacing=1.2)
-    ax.set_title(f"{len(t)} animals at camera traps", fontsize=7, pad=4)
-    for x, s in ((0.05, "A"), (8.35, "B")):
-        tag(f, x, 0.1, s)
+    """Hospitals: a forecast from archives alone, posted before the visits were trained."""
+    H = C.hospital_code()
+    f = plt.figure(figsize=(18.4 * CM, 7.2 * CM))
+    look = {"ResNet-50": dict(color=INK, marker="o", ms=4.8), "ViT-B/16": dict(color=VIO, marker="s", ms=4.4)}
+    title = lambda s: ax.set_title(s, fontsize=7, pad=14)
+    x = np.array([H.CONCENTRATION[n] for n in H.LEVELS])
+    ax = panel(f, 1.35, 1.1, 4.75, 4.85)
+    title("Hospitals in the archive")
+    for model, w in look.items():
+        y = C.hospital_means(model).base.groupby("hospitals").mean()
+        b, a = np.polyfit(x, y, 1)
+        ax.plot([0, 1.04], [a, a + 1.04 * b], color=w["color"], lw=1.2, zorder=1)
+        ax.plot(x, y, w["marker"], color=w["color"], ms=w["ms"], **DOT)
+        ax.text(0.62, a + 0.62 * b + (0.012 if model != "ResNet-50" else -0.014), model, color=w["color"], ha="left" if model != "ResNet-50" else "right", va="center")
+    for n, c in zip(H.LEVELS, x):
+        ax.text(c, 0.262, n, ha="center", va="bottom")
+    ax.set(xlim=(0, 1.08), ylim=(0.06, 0.26), xlabel="Concentration of the 15 patients", ylabel="Recall at other hospitals")
+    ax.set_xticks([0, 0.5, 1], ["0", "0.5", "1"])
+    ax.set_yticks([0.1, 0.15, 0.2, 0.25])
+    ax = panel(f, 7.75, 1.1, 4.75, 4.85)
+    title("Forecast before the visits, and outcome")
+    for model, w in look.items():
+        t = C.hospital_curve(model)
+        ax.plot(t.index, t.forecast, color=w["color"], lw=1.2, zorder=1)
+        k = 0.97 if model == "ResNet-50" else 1.03
+        ax.vlines(t.index * k, t.low, t.high, color=w["color"], lw=1.4, zorder=2)
+        ax.plot(t.index * k, t["mean"], w["marker"], color=w["color"], ms=w["ms"], label=model, **DOT)
+    ax.axhline(0, color=INK, lw=0.6)
+    places_axis(ax, list(H.LEVELS), "Hospitals in the archive", 9.6)
+    ax.set(ylabel="Advantage of a new hospital")
+    ax.plot([], [], color="#555555", lw=1.2, label="Forecast")
+    ax.legend(loc="upper right", labelspacing=0.3, handlelength=1.3)
+    ax = panel(f, 14.35, 1.1, 3.7, 4.85)
+    title("Fewer patients, more hospitals")
+    for i, (model, w) in enumerate(look.items()):
+        m = C.hospital_means(model)
+        one, eight = m["return"].xs(1, level="hospitals"), m.base.xs(8, level="hospitals")
+        at = [2.6 * i, 2.6 * i + 1]
+        for u, v in zip(one, eight):
+            ax.plot(at, [u, v], color=LIGHT, lw=0.8, zorder=1)
+        for a, v in zip(at, (one, eight)):
+            ax.plot([a] * len(v), v, w["marker"], color=w["color"], ms=2.8, alpha=0.45, **DOT)
+            ax.plot(a, v.mean(), w["marker"], color=w["color"], ms=w["ms"] + 1.6, zorder=4, **DOT)
+        ax.plot(at, [one.mean(), eight.mean()], color=w["color"], lw=1.6, zorder=3)
+        ax.text(np.mean(at), 0.575, model, ha="center", va="bottom", color=w["color"])
+    ax.set_xticks([0, 1, 2.6, 3.6], ["1", "8", "1", "8"])
+    ax.set(xlim=(-0.5, 4.1), ylim=(0, 0.57), ylabel="Recall at other hospitals", xlabel="Hospitals that supplied\n21 patients (1) or 15 (8)")
+    for a, s in ((0.05, "A"), (6.45, "B"), (13.0, "C")):
+        tag(f, a, 0.1, s)
     save(f, OUT, "fig5")
-    return t
 
 
 def spread(ax, columns, colors, labels, top, pairs=False, at=None):

@@ -1,4 +1,4 @@
-"""Counts the images (and image sequences) of two public collections by place, for Fig. 5. It needs only the metadata files of the releases, no image:
+"""Counts the images (and image sequences) of two public collections by place, for fig. S8. It needs only the metadata files of the releases, no image:
     python paper/count_places.py --iwildcam <iwildcam_v2.0/metadata.csv> --fmow <fmow_v1.1/rgb_metadata.csv>
 Writes paper/results/camera_images_by_place.csv (camera traps, by class, location and split) and paper/results/fmow_images_by_country.csv."""
 import argparse

@@ -67,6 +67,21 @@ for m, b in C.MODELS.items():
 q = C.places("whole network"); adv, wide = q["narrow + new place"] - q["narrow + known places"], q["wide + new place"] - q["wide + known places"]
 F["network"] = q.mean().round(4).to_dict(); F["W1"] = C.t_interval(adv, .975); F["W2"] = C.t_interval(adv - wide, .975); F["network wide"] = C.t_interval(wide); F["network wide30-narrow42known"] = C.t_interval(q["wide"] - q["narrow + known places"])
 K = json.loads((C.ROOT / "locked/parameters.json").read_text("utf-8"))["network"]; B = (q["wide"] - q["narrow"]).mean() / (K["narrow"] - K["wide"]); F["network account"] = dict(B=B, predicted_narrow=B * K["narrow_drop"], predicted_wide=B * K["wide_drop"])
+# analyses added after the results
+for m in C.PLACES: F[f"one left out {m}"] = C.leave_one_out(m)
+for m in C.MODELS:
+    a, n, k = C.matched_curve(m); q = a.advantage.unstack(); F[f"curve, same tests {m}"] = dict(tests=n, test_locations=k, advantage=q.mean().round(4).to_dict(), animals_with_more_at_3_than_at_15=int((q[3] > q[15]).sum()))
+    F[f"small against large {m}"] = C.small_against_large(m).round(5).to_dict("records"); F[f"gain from 42 of a new country {m}"] = C.locked_visits(m, "105+105", (42, -1), (0, None)); F[f"gain from 168 of a known country {m}"] = C.locked_visits(m, "105+105", (168, 0), (0, None))
+# hospitals
+F["hospital agreement"] = {}
+for m in C.MODELS:
+    T = C.hospital_curve(m); f = C.hospital_forecast(m); H = C.hospital_code(); F[f"hospital forecast {m}"] = f; F[f"hospital curve {m}"] = T.round(6).to_dict("index")
+    for k in H.TESTS: F[f"hospital {k} {m}"] = {a: b for a, b in C.hospital_test(m, k).items() if a != "values"}
+    u = C.hospital_means(m).unstack(); q = u["return"][1]; F[f"hospital recall {m}"] = dict(patients21_of_1=q.mean(), patients15_of_8=u["base"][8].mean(), archives_rise_in=int((u["base"][8] > u["base"][1]).sum()), cancers=len(u))
+    F["hospital agreement"][m] = dict(advantages=H.agreement(pd.DataFrame(dict(predicted=T.forecast, measured=T["mean"]))), gains=H.agreement(pd.DataFrame(dict(predicted=[*T.forecast_new, *T.forecast_return], measured=[*T.gain_new, *T.gain_return]))))
+Z = pd.concat([C.hospital_curve(m) for m in C.MODELS]); F["hospital agreement"]["both"] = dict(advantages=H.agreement(pd.DataFrame(dict(predicted=Z.forecast, measured=Z["mean"]))), gains=H.agreement(pd.DataFrame(dict(predicted=[*Z.forecast_new, *Z.forecast_return], measured=[*Z.gain_new, *Z.gain_return]))))
+q = C.hospital_in_hand(); F["hospitals in hand"] = dict(both=H.agreement(q.rename(columns=dict(predicted_advantage="predicted", measured_advantage="measured"))), rows=q.round(6).to_dict("records"))
+for m in C.MODELS: F[f"hospital one cancer left out {m}"] = C.hospital_leave_one_out(m)
 n = C.read("paper/results/fmow_images_by_country.csv").images; F["effective number of countries, land use"] = dict(images=int(n.sum()), countries=len(n), effective=C.effective_number(n), half_from=int((n.sort_values(ascending=False).cumsum() / n.sum() < .5).sum() + 1))
 t = C.animals_in_places(); F["animals counted in places"] = dict(animals=len(t), images=int(t.images.sum()), below_six=int((t.effective < 6).sum()), median=t.effective.median(), below_six_by_sequences=int((t.effective_by_sequences < 6).sum()), median_by_sequences=t.effective_by_sequences.median(), median_places=t.places.median(), buffalo=t.loc[47].to_dict())
 json.dump(F, open(C.ROOT / "paper/results/facts.json", "w"), default=float, indent=1)

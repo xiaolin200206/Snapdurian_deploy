@@ -88,6 +88,22 @@ def tabS1():
         ("W1: narrow archive, new place against known places, all weights trained (Fig. 1D)", H, two_, f"Confirmed: predicted {F['network account']['predicted_narrow']:+.4f}, measured {t('W1')}, {q('W1')}"),
         ("W2: that advantage, narrow minus wide archive (Fig. 1D)", H, two_, f"Confirmed: {t('W2')}, {q('W2')}"),
     ]
+
+    def hospital(name):
+        out = []
+        for m, lab in (("ResNet-50", ""), (V, "ViT ")):
+            r = C.hospital_test(m, name)
+            wide = max(((r["low"], r["high"]), (r["site_low"], r["site_high"])), key=lambda x: x[1] - x[0])
+            word = r["verdict"].lower()
+            out.append(f"{lab + word if lab else word.capitalize()}: predicted {r['forecast']:+.4f}, measured {r['mean']:+.4f} [{wide[0]:.4f}, {wide[1]:.4f}]")
+        return ". ".join(out).replace("-", "−")
+
+    three = "Two 98.3% intervals above zero"
+    rows += [
+        ("H1: hospitals, archive of 1: 6 patients of a new hospital against 6 more of the known one (Fig. 5B)", "5b26590\n29 Dec 01:31; forecast 024b0ab 02:06", three, hospital("H1")),
+        ("H2: that advantage, 1 minus 8 hospitals (Fig. 5B)", "5b26590, 024b0ab", three, hospital("H2")),
+        ("H3: 15 patients of 8 hospitals against 21 patients of 1 (Fig. 5C)", "5b26590, 024b0ab", "Two 98.3% intervals on the side of zero that was predicted", hospital("H3")),
+    ]
     return head, rows, [2.05, 0.95, 1.25, 2.25]
 
 
@@ -116,15 +132,15 @@ def tabS2():
 
 
 def tabS3():
-    head = ["Image model", "Places", "Recall before", "Gain, new place", "Gain, return visit", "Advantage [95% interval]", "Above zero"]
+    head = ["Image model", "Places", "Recall before", "Gain, new place", "Gain, return visit", "Advantage [95% interval]", "Above zero", "Advantage, same tests"]
     rows = []
     for m in C.MODELS:
-        c = C.curve(m)
+        c, same = C.curve(m), C.matched_curve(m)[0]
         for p in (1, 2, 3, 5, 8, 15):
             x = c.xs(p, level="places")
-            r = C.t_interval(x.advantage)
-            rows.append((m if p == 1 else "", str(p), n3(x.base.mean()), s3(x["new"].mean()), s3(x["return"].mean()), f"{s3(r['mean'])} {ci(r['low'], r['high'])}", f"{r['positive']} of 6"))
-    return head, rows, [1.0, 0.6, 0.9, 1.0, 1.0, 1.4, 0.6]
+            r, k = C.t_interval(x.advantage), C.t_interval(same.xs(p, level="places").advantage)
+            rows.append((m if p == 1 else "", str(p), n3(x.base.mean()), s3(x["new"].mean()), s3(x["return"].mean()), f"{s3(r['mean'])} {ci(r['low'], r['high'])}", f"{r['positive']} of 6", f"{s3(k['mean'])} {ci(k['low'], k['high'])}"))
+    return head, rows, [0.8, 0.5, 0.6, 0.7, 0.75, 1.35, 0.5, 1.3]
 
 
 def tabS5():
@@ -226,7 +242,30 @@ def tabS11():
     return head, rows, [1.15, 1.75, 0.6, 0.6, 0.95, 0.95, 0.5]
 
 
-ALL = {k: globals()[k] for k in ("tabS1", "tabS2", "tabS3", "tabS4", "tabS5", "tabS6", "tabS7", "tabS8", "tabS9", "tabS10", "tabS11")}
+def tabS12():
+    head = ["Image model", "Hospitals", "Recall before", "Gain, new: predicted", "Measured", "Gain, return: predicted", "Measured", "Advantage: predicted", "Measured", "Over cancers", "Over hospitals", "Above zero"]
+    rows = []
+    for m in C.MODELS:
+        for n, r in C.hospital_curve(m).iterrows():
+            rows.append((m if n == 1 else "", str(n), n3(r.recall), s3(r.forecast_new), s3(r.gain_new), s3(r.forecast_return), s3(r.gain_return), s3(r.forecast), s3(r["mean"]), ci(r.low, r.high), ci(r.site_low, r.site_high), f"{int(r.positive)} of {int(r.n)}"))
+    return head, rows, [0.54, 0.5, 0.42, 0.49, 0.53, 0.49, 0.53, 0.55, 0.53, 0.74, 0.74, 0.44]
+
+
+def tabS13():
+    head = ["Cancer", "Patients", "Hospitals", "Tested at", "ResNet: 15 of 1", "15 of 8", "21 of 1", "New − known, 1", "New − known, 8", "ViT: 15 of 1", "15 of 8", "21 of 1", "New − known, 1", "New − known, 8"]
+    p = C.read("paper/results/patients_by_hospital.csv")
+    n = p.groupby("cancer").agg(patients=("patients", "sum"), hospitals=("hospital", "nunique"))
+    m, t = [C.hospital_means(k) for k in C.MODELS], C.hospital_rows("ResNet-50").groupby("cancer").target.nunique()
+    g = lambda x, c, k, a: x.loc[(c, k), a]
+    d3 = lambda x: "0.000" if abs(x) < 0.0005 else s3(x)
+    cells = lambda x, c: [n3(g(x, c, 1, "base")), n3(g(x, c, 8, "base")), n3(g(x, c, 1, "return")), d3(g(x, c, 1, "new") - g(x, c, 1, "return")), d3(g(x, c, 8, "new") - g(x, c, 8, "return"))]
+    rows = [(C.CANCERS[c], str(n.patients[c]), str(n.hospitals[c]), str(t[c]), *cells(m[0], c), *cells(m[1], c)) for c in sorted(C.CANCERS, key=lambda c: C.CANCERS[c])]
+    mean = [x.groupby("hospitals").mean().assign(cancer="all").set_index("cancer", append=True).swaplevel() for x in m]
+    rows.append(("**Mean**", "", "", "", *cells(mean[0], "all"), *cells(mean[1], "all")))
+    return head, rows, [1.15, 0.47, 0.5, 0.4, 0.4, 0.38, 0.38, 0.41, 0.41, 0.4, 0.38, 0.38, 0.42, 0.42]
+
+
+ALL = {k: globals()[k] for k in ("tabS1", "tabS2", "tabS3", "tabS4", "tabS5", "tabS6", "tabS7", "tabS8", "tabS9", "tabS10", "tabS11", "tabS12", "tabS13")}
 if __name__ == "__main__":
     for k, f in ALL.items():
         h, r, w = f()

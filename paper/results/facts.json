@@ -1297,6 +1297,881 @@
   "predicted_narrow": 0.06868674408024063,
   "predicted_wide": -0.015348983689338253
  },
+ "one left out ResNet-50": {
+  "mean": 0.05679482704266556,
+  "animals": [
+   0.0518903417372643,
+   0.06052302781676252
+  ],
+  "places": [
+   0.05455624300550146,
+   0.05775528323219144
+  ],
+  "n_animals": 8,
+  "n_places": 67
+ },
+ "one left out ViT-B/16": {
+  "mean": 0.035698338654321704,
+  "animals": [
+   0.0315118092780852,
+   0.038401679013957045
+  ],
+  "places": [
+   0.03473560812426523,
+   0.03628481661912707
+  ],
+  "n_animals": 8,
+  "n_places": 67
+ },
+ "one left out whole network": {
+  "mean": 0.05908273379522368,
+  "animals": [
+   0.05444435333680971,
+   0.062323087049588
+  ],
+  "places": [
+   0.056686844434231116,
+   0.060847976202908674
+  ],
+  "n_animals": 8,
+  "n_places": 67
+ },
+ "curve, same tests ResNet-50": {
+  "tests": 987,
+  "test_locations": 50,
+  "advantage": {
+   "1": 0.094,
+   "2": 0.0797,
+   "3": 0.061,
+   "5": 0.0342,
+   "8": 0.033,
+   "15": 0.0116
+  },
+  "animals_with_more_at_3_than_at_15": 6
+ },
+ "small against large ResNet-50": [
+  {
+   "archive": "105+105",
+   "villages_from_new_country": 84,
+   "villages_from_known_country": 168,
+   "known_country_has": 105,
+   "predicted": 0.01728,
+   "mean": 0.01037,
+   "jack_low": 0.0045,
+   "jack_high": 0.01624,
+   "jack_t": 3.66454,
+   "jack_p": 0.00136,
+   "df": 22,
+   "n": 23,
+   "positive": 23
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 84,
+   "villages_from_known_country": 168,
+   "known_country_has": 126,
+   "predicted": 0.02377,
+   "mean": 0.01024,
+   "jack_low": 0.00373,
+   "jack_high": 0.01675,
+   "jack_t": 3.26057,
+   "jack_p": 0.00358,
+   "df": 22,
+   "n": 23,
+   "positive": 23
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 84,
+   "villages_from_known_country": 168,
+   "known_country_has": 21,
+   "predicted": -0.00411,
+   "mean": -0.00389,
+   "jack_low": -0.00741,
+   "jack_high": -0.00036,
+   "jack_t": -2.28594,
+   "jack_p": 0.03225,
+   "df": 22,
+   "n": 23,
+   "positive": 2
+  },
+  {
+   "archive": "105+105",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 84,
+   "known_country_has": 105,
+   "predicted": 0.00949,
+   "mean": 0.00866,
+   "jack_low": 0.00346,
+   "jack_high": 0.01386,
+   "jack_t": 3.45514,
+   "jack_p": 0.00225,
+   "df": 22,
+   "n": 23,
+   "positive": 23
+  },
+  {
+   "archive": "105+105",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 168,
+   "known_country_has": 105,
+   "predicted": 0.00373,
+   "mean": -0.00032,
+   "jack_low": -0.00589,
+   "jack_high": 0.00525,
+   "jack_t": -0.1194,
+   "jack_p": 0.90604,
+   "df": 22,
+   "n": 23,
+   "positive": 9
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 84,
+   "known_country_has": 126,
+   "predicted": 0.01494,
+   "mean": 0.00861,
+   "jack_low": 0.00321,
+   "jack_high": 0.01401,
+   "jack_t": 3.30421,
+   "jack_p": 0.00323,
+   "df": 22,
+   "n": 23,
+   "positive": 23
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 84,
+   "known_country_has": 63,
+   "predicted": 0.00111,
+   "mean": 0.00294,
+   "jack_low": -0.00139,
+   "jack_high": 0.00727,
+   "jack_t": 1.40693,
+   "jack_p": 0.17342,
+   "df": 22,
+   "n": 23,
+   "positive": 21
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 84,
+   "known_country_has": 21,
+   "predicted": -0.00811,
+   "mean": -0.00363,
+   "jack_low": -0.00663,
+   "jack_high": -0.00063,
+   "jack_t": -2.51083,
+   "jack_p": 0.01989,
+   "df": 22,
+   "n": 23,
+   "positive": 1
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 168,
+   "known_country_has": 126,
+   "predicted": 0.01105,
+   "mean": 0.00112,
+   "jack_low": -0.00482,
+   "jack_high": 0.00706,
+   "jack_t": 0.3897,
+   "jack_p": 0.70051,
+   "df": 22,
+   "n": 23,
+   "positive": 11
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 168,
+   "known_country_has": 21,
+   "predicted": -0.01684,
+   "mean": -0.01301,
+   "jack_low": -0.01689,
+   "jack_high": -0.00913,
+   "jack_t": -6.95317,
+   "jack_p": 0.0,
+   "df": 22,
+   "n": 23,
+   "positive": 0
+  }
+ ],
+ "gain from 42 of a new country ResNet-50": {
+  "mean": 0.02653275402898805,
+  "jack_low": 0.020479214503662524,
+  "jack_high": 0.032586293554313576,
+  "jack_t": 9.089816588763643,
+  "jack_p": 6.653117851555382e-09,
+  "df": 22,
+  "n": 23,
+  "positive": 23
+ },
+ "gain from 168 of a known country ResNet-50": {
+  "mean": 0.02685365330689444,
+  "jack_low": 0.02282873022715235,
+  "jack_high": 0.030878576386636526,
+  "jack_t": 13.83655470294575,
+  "jack_p": 2.4645895092057603e-12,
+  "df": 22,
+  "n": 23,
+  "positive": 23
+ },
+ "curve, same tests ViT-B/16": {
+  "tests": 987,
+  "test_locations": 50,
+  "advantage": {
+   "1": 0.1044,
+   "2": 0.0666,
+   "3": 0.0424,
+   "5": 0.03,
+   "8": 0.0108,
+   "15": 0.0059
+  },
+  "animals_with_more_at_3_than_at_15": 6
+ },
+ "small against large ViT-B/16": [
+  {
+   "archive": "105+105",
+   "villages_from_new_country": 84,
+   "villages_from_known_country": 168,
+   "known_country_has": 105,
+   "predicted": 0.01309,
+   "mean": 0.00729,
+   "jack_low": 0.00165,
+   "jack_high": 0.01293,
+   "jack_t": 2.68059,
+   "jack_p": 0.01366,
+   "df": 22,
+   "n": 23,
+   "positive": 23
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 84,
+   "villages_from_known_country": 168,
+   "known_country_has": 126,
+   "predicted": 0.01732,
+   "mean": 0.00694,
+   "jack_low": 0.00149,
+   "jack_high": 0.0124,
+   "jack_t": 2.63825,
+   "jack_p": 0.01501,
+   "df": 22,
+   "n": 23,
+   "positive": 23
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 84,
+   "villages_from_known_country": 168,
+   "known_country_has": 21,
+   "predicted": -0.00085,
+   "mean": -0.00134,
+   "jack_low": -0.00421,
+   "jack_high": 0.00153,
+   "jack_t": -0.96945,
+   "jack_p": 0.34286,
+   "df": 22,
+   "n": 23,
+   "positive": 8
+  },
+  {
+   "archive": "105+105",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 84,
+   "known_country_has": 105,
+   "predicted": 0.00756,
+   "mean": 0.00659,
+   "jack_low": 0.0022,
+   "jack_high": 0.01099,
+   "jack_t": 3.11149,
+   "jack_p": 0.00509,
+   "df": 22,
+   "n": 23,
+   "positive": 23
+  },
+  {
+   "archive": "105+105",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 168,
+   "known_country_has": 105,
+   "predicted": 0.00563,
+   "mean": 0.00159,
+   "jack_low": -0.00309,
+   "jack_high": 0.00628,
+   "jack_t": 0.70535,
+   "jack_p": 0.48799,
+   "df": 22,
+   "n": 23,
+   "positive": 17
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 84,
+   "known_country_has": 126,
+   "predicted": 0.0111,
+   "mean": 0.00608,
+   "jack_low": 0.00203,
+   "jack_high": 0.01012,
+   "jack_t": 3.1167,
+   "jack_p": 0.00502,
+   "df": 22,
+   "n": 23,
+   "positive": 23
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 84,
+   "known_country_has": 63,
+   "predicted": 0.00209,
+   "mean": 0.00315,
+   "jack_low": 4e-05,
+   "jack_high": 0.00627,
+   "jack_t": 2.09811,
+   "jack_p": 0.0476,
+   "df": 22,
+   "n": 23,
+   "positive": 23
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 84,
+   "known_country_has": 21,
+   "predicted": -0.00391,
+   "mean": -0.00115,
+   "jack_low": -0.00333,
+   "jack_high": 0.00103,
+   "jack_t": -1.09158,
+   "jack_p": 0.28683,
+   "df": 22,
+   "n": 23,
+   "positive": 5
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 168,
+   "known_country_has": 126,
+   "predicted": 0.0104,
+   "mean": 0.00193,
+   "jack_low": -0.00259,
+   "jack_high": 0.00645,
+   "jack_t": 0.8847,
+   "jack_p": 0.38589,
+   "df": 22,
+   "n": 23,
+   "positive": 18
+  },
+  {
+   "archive": "126+63+21",
+   "villages_from_new_country": 42,
+   "villages_from_known_country": 168,
+   "known_country_has": 21,
+   "predicted": -0.00777,
+   "mean": -0.00636,
+   "jack_low": -0.00909,
+   "jack_high": -0.00362,
+   "jack_t": -4.82134,
+   "jack_p": 8e-05,
+   "df": 22,
+   "n": 23,
+   "positive": 0
+  }
+ ],
+ "gain from 42 of a new country ViT-B/16": {
+  "mean": 0.014506048833018372,
+  "jack_low": 0.009784845888999957,
+  "jack_high": 0.019227251777036786,
+  "jack_t": 6.372042115794308,
+  "jack_p": 2.063376335487809e-06,
+  "df": 22,
+  "n": 23,
+  "positive": 23
+ },
+ "gain from 168 of a known country ViT-B/16": {
+  "mean": 0.012911997393544195,
+  "jack_low": 0.009818650117051703,
+  "jack_high": 0.016005344670036687,
+  "jack_t": 8.656591469963033,
+  "jack_p": 1.5552676682946396e-08,
+  "df": 22,
+  "n": 23,
+  "positive": 23
+ },
+ "hospital agreement": {
+  "ResNet-50": {
+   "advantages": [
+    0.9817759830068911,
+    1.0644183958804523
+   ],
+   "gains": [
+    -4.29415085979094,
+    1.6456693715822188
+   ]
+  },
+  "ViT-B/16": {
+   "advantages": [
+    0.9793719737648636,
+    0.9626335255437292
+   ],
+   "gains": [
+    -0.4145262167426933,
+    1.37778384095098
+   ]
+  },
+  "both": {
+   "advantages": [
+    0.9813849748924384,
+    0.99053504493974
+   ],
+   "gains": [
+    -1.4895695315871373,
+    1.4901885866664017
+   ]
+  }
+ },
+ "hospital forecast ResNet-50": {
+  "B": 0.090385,
+  "H1": 0.036892,
+  "H2": 0.031973,
+  "H3": 0.051873,
+  "W": 1.410258,
+  "advantage": {
+   "1": 0.036892,
+   "2": 0.019676,
+   "3": 0.012297,
+   "5": 0.007378,
+   "8": 0.004919
+  },
+  "archives_sha256": "f1e4abcb4ae9923d8d89336fe48b3556cafc6f47216afbae96291dacdeea12d1",
+  "cancers": 18,
+  "gain_new": {
+   "1": 0.063754,
+   "2": 0.041717,
+   "3": 0.03424,
+   "5": 0.028338,
+   "8": 0.02519
+  },
+  "gain_return": {
+   "1": 0.026862,
+   "2": 0.022042,
+   "3": 0.021943,
+   "5": 0.020959,
+   "8": 0.020271
+  },
+  "r2_of_line": 0.9974,
+  "recall_of_archives": {
+   "1": 0.111748,
+   "2": 0.153302,
+   "3": 0.172436,
+   "5": 0.182704,
+   "8": 0.190593
+  },
+  "recall_of_small_archives": {
+   "1": 0.05972,
+   "3": 0.099108
+  }
+ },
+ "hospital curve ResNet-50": {
+  "1": {
+   "recall": 0.111748,
+   "forecast_new": 0.063754,
+   "gain_new": 0.078263,
+   "forecast_return": 0.026862,
+   "gain_return": 0.03903,
+   "forecast": 0.036892,
+   "mean": 0.039233,
+   "low": 0.026767,
+   "high": 0.051699,
+   "site_low": 0.033738,
+   "site_high": 0.045074,
+   "t": 6.640244,
+   "p": 4e-06,
+   "positive": 18,
+   "n": 18
+  },
+  "2": {
+   "recall": 0.153302,
+   "forecast_new": 0.041717,
+   "gain_new": 0.068076,
+   "forecast_return": 0.022042,
+   "gain_return": 0.045585,
+   "forecast": 0.019676,
+   "mean": 0.022491,
+   "low": 0.014525,
+   "high": 0.030458,
+   "site_low": 0.017523,
+   "site_high": 0.028086,
+   "t": 5.956562,
+   "p": 1.6e-05,
+   "positive": 17,
+   "n": 18
+  },
+  "3": {
+   "recall": 0.172436,
+   "forecast_new": 0.03424,
+   "gain_new": 0.060582,
+   "forecast_return": 0.021943,
+   "gain_return": 0.048613,
+   "forecast": 0.012297,
+   "mean": 0.01197,
+   "low": 0.004286,
+   "high": 0.019654,
+   "site_low": 0.007204,
+   "site_high": 0.017073,
+   "t": 3.286669,
+   "p": 0.004354,
+   "positive": 14,
+   "n": 18
+  },
+  "5": {
+   "recall": 0.182704,
+   "forecast_new": 0.028338,
+   "gain_new": 0.056988,
+   "forecast_return": 0.020959,
+   "gain_return": 0.050311,
+   "forecast": 0.007378,
+   "mean": 0.006677,
+   "low": -0.000663,
+   "high": 0.014017,
+   "site_low": 0.002197,
+   "site_high": 0.011869,
+   "t": 1.919299,
+   "p": 0.071892,
+   "positive": 9,
+   "n": 18
+  },
+  "8": {
+   "recall": 0.190593,
+   "forecast_new": 0.02519,
+   "gain_new": 0.053054,
+   "forecast_return": 0.020271,
+   "gain_return": 0.049181,
+   "forecast": 0.004919,
+   "mean": 0.003873,
+   "low": -0.002922,
+   "high": 0.010669,
+   "site_low": -0.000934,
+   "site_high": 0.009325,
+   "t": 1.202594,
+   "p": 0.245616,
+   "positive": 9,
+   "n": 18
+  }
+ },
+ "hospital H1 ResNet-50": {
+  "mean": 0.03923295189197577,
+  "low": 0.023546281144762666,
+  "high": 0.054919622639188884,
+  "site_low": 0.03194859680457273,
+  "site_high": 0.046333935808457245,
+  "t": 6.640243534245204,
+  "p": 4.174423313069376e-06,
+  "positive": 18,
+  "n": 18,
+  "forecast": 0.036892,
+  "verdict": "CONFIRMED"
+ },
+ "hospital H2 ResNet-50": {
+  "mean": 0.035359661858513254,
+  "low": 0.01954715032596323,
+  "high": 0.05117217339106328,
+  "site_low": 0.029120510768069926,
+  "site_high": 0.04207379032226172,
+  "t": 5.937054709942439,
+  "p": 1.623749911040097e-05,
+  "positive": 18,
+  "n": 18,
+  "forecast": 0.031973,
+  "verdict": "CONFIRMED"
+ },
+ "hospital H3 ResNet-50": {
+  "mean": 0.039815108836066065,
+  "low": 0.013451620903539876,
+  "high": 0.06617859676859225,
+  "site_low": 0.027187908592283497,
+  "site_high": 0.05397966592467106,
+  "t": 4.009671951945759,
+  "p": 0.0009079789685853275,
+  "positive": 17,
+  "n": 18,
+  "forecast": 0.051873,
+  "verdict": "CONFIRMED"
+ },
+ "hospital recall ResNet-50": {
+  "patients21_of_1": 0.15077822905282293,
+  "patients15_of_8": 0.190593337888889,
+  "archives_rise_in": 18,
+  "cancers": 18
+ },
+ "hospital forecast ViT-B/16": {
+  "B": 0.147081,
+  "H1": 0.060033,
+  "H2": 0.052029,
+  "H3": 0.101187,
+  "W": 1.414204,
+  "advantage": {
+   "1": 0.060033,
+   "2": 0.032018,
+   "3": 0.020011,
+   "5": 0.012007,
+   "8": 0.008004
+  },
+  "archives_sha256": "511ce59da07169a073d6773e96165c813b59cada7df2c9c793af8d23ad2b5045",
+  "cancers": 18,
+  "gain_new": {
+   "1": 0.08697,
+   "2": 0.051111,
+   "3": 0.038944,
+   "5": 0.029339,
+   "8": 0.024216
+  },
+  "gain_return": {
+   "1": 0.026937,
+   "2": 0.019093,
+   "3": 0.018933,
+   "5": 0.017332,
+   "8": 0.016211
+  },
+  "r2_of_line": 0.9951,
+  "recall_of_archives": {
+   "1": 0.102262,
+   "2": 0.179223,
+   "3": 0.207623,
+   "5": 0.219508,
+   "8": 0.229168
+  },
+  "recall_of_small_archives": {
+   "1": 0.050902,
+   "3": 0.133275
+  }
+ },
+ "hospital curve ViT-B/16": {
+  "1": {
+   "recall": 0.102262,
+   "forecast_new": 0.08697,
+   "gain_new": 0.096368,
+   "forecast_return": 0.026937,
+   "gain_return": 0.040082,
+   "forecast": 0.060033,
+   "mean": 0.056286,
+   "low": 0.038028,
+   "high": 0.074545,
+   "site_low": 0.046831,
+   "site_high": 0.066134,
+   "t": 6.504051,
+   "p": 5e-06,
+   "positive": 18,
+   "n": 18
+  },
+  "2": {
+   "recall": 0.179223,
+   "forecast_new": 0.051111,
+   "gain_new": 0.068587,
+   "forecast_return": 0.019093,
+   "gain_return": 0.034028,
+   "forecast": 0.032018,
+   "mean": 0.034559,
+   "low": 0.021133,
+   "high": 0.047984,
+   "site_low": 0.028448,
+   "site_high": 0.041695,
+   "t": 5.430877,
+   "p": 4.5e-05,
+   "positive": 16,
+   "n": 18
+  },
+  "3": {
+   "recall": 0.207623,
+   "forecast_new": 0.038944,
+   "gain_new": 0.058026,
+   "forecast_return": 0.018933,
+   "gain_return": 0.038207,
+   "forecast": 0.020011,
+   "mean": 0.019818,
+   "low": 0.00882,
+   "high": 0.030817,
+   "site_low": 0.014722,
+   "site_high": 0.025088,
+   "t": 3.801708,
+   "p": 0.001426,
+   "positive": 15,
+   "n": 18
+  },
+  "5": {
+   "recall": 0.219508,
+   "forecast_new": 0.029339,
+   "gain_new": 0.053846,
+   "forecast_return": 0.017332,
+   "gain_return": 0.04351,
+   "forecast": 0.012007,
+   "mean": 0.010337,
+   "low": 0.000257,
+   "high": 0.020416,
+   "site_low": 0.004692,
+   "site_high": 0.015965,
+   "t": 2.163553,
+   "p": 0.045032,
+   "positive": 10,
+   "n": 18
+  },
+  "8": {
+   "recall": 0.229168,
+   "forecast_new": 0.024216,
+   "gain_new": 0.049851,
+   "forecast_return": 0.016211,
+   "gain_return": 0.045373,
+   "forecast": 0.008004,
+   "mean": 0.004478,
+   "low": -0.003629,
+   "high": 0.012585,
+   "site_low": -0.001256,
+   "site_high": 0.010481,
+   "t": 1.165367,
+   "p": 0.259962,
+   "positive": 11,
+   "n": 18
+  }
+ },
+ "hospital H1 ViT-B/16": {
+  "mean": 0.05628626572243965,
+  "low": 0.03330984859465458,
+  "high": 0.07926268285022472,
+  "site_low": 0.044941638575983475,
+  "site_high": 0.06814833373511177,
+  "t": 6.5040509178063255,
+  "p": 5.40233939375129e-06,
+  "positive": 18,
+  "n": 18,
+  "forecast": 0.060033,
+  "verdict": "CONFIRMED"
+ },
+ "hospital H2 ViT-B/16": {
+  "mean": 0.05180816741767459,
+  "low": 0.02782949659368402,
+  "high": 0.07578683824166516,
+  "site_low": 0.03876769064980674,
+  "site_high": 0.06549144540930371,
+  "t": 5.736366986129069,
+  "p": 2.4217571001660256e-05,
+  "positive": 18,
+  "n": 18,
+  "forecast": 0.052029,
+  "verdict": "CONFIRMED"
+ },
+ "hospital H3 ViT-B/16": {
+  "mean": 0.08682468750326126,
+  "low": 0.03842590643980844,
+  "high": 0.13522346856671408,
+  "site_low": 0.06752345437076378,
+  "site_high": 0.11307249027166864,
+  "t": 4.762912552745235,
+  "p": 0.00018047069311282724,
+  "positive": 17,
+  "n": 18,
+  "forecast": 0.101187,
+  "verdict": "CONFIRMED"
+ },
+ "hospital recall ViT-B/16": {
+  "patients21_of_1": 0.14234328345666067,
+  "patients15_of_8": 0.2291679709599219,
+  "archives_rise_in": 18,
+  "cancers": 18
+ },
+ "hospitals in hand": {
+  "both": [
+   0.9499808029085747,
+   1.0047729794157088
+  ],
+  "rows": [
+   {
+    "data": "Hospitals",
+    "model": "ResNet-50",
+    "places": 2,
+    "B": 0.08348,
+    "predicted_advantage": 0.018173,
+    "measured_advantage": 0.022491
+   },
+   {
+    "data": "Hospitals",
+    "model": "ResNet-50",
+    "places": 3,
+    "B": 0.089317,
+    "predicted_advantage": 0.012152,
+    "measured_advantage": 0.01197
+   },
+   {
+    "data": "Hospitals",
+    "model": "ResNet-50",
+    "places": 5,
+    "B": 0.089392,
+    "predicted_advantage": 0.007297,
+    "measured_advantage": 0.006677
+   },
+   {
+    "data": "Hospitals",
+    "model": "ResNet-50",
+    "places": 8,
+    "B": 0.090385,
+    "predicted_advantage": 0.004919,
+    "measured_advantage": 0.003873
+   },
+   {
+    "data": "Hospitals",
+    "model": "ViT-B/16",
+    "places": 2,
+    "B": 0.15461,
+    "predicted_advantage": 0.033657,
+    "measured_advantage": 0.034559
+   },
+   {
+    "data": "Hospitals",
+    "model": "ViT-B/16",
+    "places": 3,
+    "B": 0.157263,
+    "predicted_advantage": 0.021396,
+    "measured_advantage": 0.019818
+   },
+   {
+    "data": "Hospitals",
+    "model": "ViT-B/16",
+    "places": 5,
+    "B": 0.150288,
+    "predicted_advantage": 0.012268,
+    "measured_advantage": 0.010337
+   },
+   {
+    "data": "Hospitals",
+    "model": "ViT-B/16",
+    "places": 8,
+    "B": 0.147081,
+    "predicted_advantage": 0.008004,
+    "measured_advantage": 0.004478
+   }
+  ]
+ },
+ "hospital one cancer left out ResNet-50": {
+  "mean": 0.03923295189197577,
+  "cancers": [
+   0.03580355613629422,
+   0.04133116738189855
+  ]
+ },
+ "hospital one cancer left out ViT-B/16": {
+  "mean": 0.05628626572243965,
+  "cancers": [
+   0.051224704023328786,
+   0.058911345443764904
+  ]
+ },
  "effective number of countries, land use": {
   "images": 470086,
   "countries": 207,
