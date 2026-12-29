@@ -1,6 +1,6 @@
 {
-    "title": "Snapdurian_deploy: Code, registered designs, predictions and results",
-    "description": "Code, registered designs, predictions fixed in advance, and results of two studies by Lin Ding Shan: (1) prospective deployment of a leaf-disease detector on durian farms, and (2) the value of new data depends on how many places a model has already seen.",
+    "title": "Snapdurian_deploy: Code, registered designs and results",
+    "description": "Code, registered designs and results of \"Prospective deployment reveals the value of new-site data for agricultural and ecological vision models\" by Lin Ding Shan. The tests of a separate study were registered in the same repository; its files are at https://github.com/xiaolin200206/value-of-new-data (https://doi.org/10.5281/zenodo.25737442).",
     "creators": [
         {
             "name": "Lin, Ding Shan",

@@ -1,20 +1,12 @@
 # Camera traps (WILDS-iWildCam v2.0)
 
-This folder holds one retrospective analysis and the registered tests that followed it. Each registered test has a frozen design and a
-plan that were committed before its models were trained.
+This folder holds one retrospective analysis and one registered test that followed it. The design and the plan of the registered test were committed before its
+models were trained.
 
 | Analysis | Design | Plan | Script | Results |
 |---|---|---|---|---|
 | Two chains of locations (retrospective, not registered) | `design/` | this file | `iwildcam_replication.py`, `iwildcam_controls.py` | `results/` |
 | 870 pairs of locations | `design_pairs/` | `SITEPAIRS_ANALYSIS_PLAN.md` | `iwildcam_sitepairs.py` | `results_pairs/` |
-| Same animals from known places | `design_species/` | `SPECIES_CONTROL_PLAN.md` | `iwildcam_species_control.py` | `results_species/` |
-| Untouched locations | `design_ood/` | `OOD_VALIDATION_PLAN.md` | `iwildcam_ood_validation.py` | `results_ood/` |
-| Narrow and wide archives | `design_places/` | `PLACES_TEST_PLAN.md` | `iwildcam_places_test.py` | `results_places/` |
-| Curve over 1 to 15 places (calibration) | `design_curve/` | `OVERNIGHT_PLAN.md` | `iwildcam_places_curve.py` | `results_curve/` |
-| Second image model and false alarms | `design_overnight/` | `OVERNIGHT_PLAN.md` | `iwildcam_overnight.py` | `results_overnight/` |
-
-The two chains and the 870 pairs belong to study 1 of the [front page](../README.md), the other analyses to study 2. The rest of this file describes the two
-analyses of study 1.
 
 ## Question
 

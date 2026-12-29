@@ -6,12 +6,3 @@ sites/**/*.csv -text
 results/** -text
 
 iwildcam/design_pairs/** -text
-
-iwildcam/design_species/** -text
-iwildcam/design_ood/** -text
-iwildcam/design_places/** -text
-iwildcam/design_curve/** -text
-iwildcam/design_overnight/** -text
-satellite/design_fmow/** -text
-satellite/design_size/** -text
-poverty/design_poverty/** -text
